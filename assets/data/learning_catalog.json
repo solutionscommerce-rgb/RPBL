@@ -1,0 +1,154 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-11-24",
+  "categories": [
+    {
+      "id": "daily-life",
+      "name": "Daily Life with RP",
+      "description": "Practical day-to-day strategies for lighting, mobility, home organisation, work, and independent living with Retinitis Pigmentosa."
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "description": "Step-by-step device setup guides showing zoom, text sizing, contrast, spoken reading, keyboard/touch shortcuts, practical tests, and how to undo changes."
+    },
+    {
+      "id": "using-ai",
+      "name": "Using AI with RP",
+      "description": "Structured AI Powered Mindset tutorials played in-app from original video files, plus links to free external AI tools (no paid AI API built into this release)."
+    },
+    {
+      "id": "diagnosis-treatments",
+      "name": "Diagnosis and Finding Treatments",
+      "description": "Navigating specialist assessment, genetic testing, centre contact, appointment preparation, and understanding approved treatments versus clinical trials."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "setup-mac",
+      "category": "accessibility",
+      "order": 1,
+      "title": "Mac Accessibility Setup for Low Vision",
+      "summary": "Covers Zoom, text size, display contrast, Spoken Content / VoiceOver basics, essential shortcuts, a practical readability test, and how to undo every change.",
+      "os_device_version": "macOS version to be confirmed at recording",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Original Mac setup video file, captions (.vtt), and reviewed transcript from Ansar's content brief."
+    },
+    {
+      "id": "setup-iphone",
+      "category": "accessibility",
+      "order": 2,
+      "title": "iPhone Accessibility Setup for Low Vision",
+      "summary": "Covers Zoom, Dynamic Type / Larger Text, contrast & smart invert, Spoken Content / VoiceOver basics, shortcuts, practical test, and undo steps.",
+      "os_device_version": "iOS version to be confirmed at recording",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Original iPhone setup video file, captions (.vtt), and reviewed transcript."
+    },
+    {
+      "id": "setup-windows",
+      "category": "accessibility",
+      "order": 3,
+      "title": "Windows Accessibility Setup for Low Vision",
+      "summary": "Covers Magnifier, text scaling, Contrast Themes, Narrator / Read Aloud, keyboard shortcuts, practical test, and undo steps.",
+      "os_device_version": "Windows version to be confirmed at recording",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Original Windows setup video file, captions (.vtt), and reviewed transcript."
+    },
+    {
+      "id": "setup-android",
+      "category": "accessibility",
+      "order": 4,
+      "title": "Android Accessibility Setup for Low Vision",
+      "summary": "Covers Magnification, display & font size, high-contrast text, Select to Speak / TalkBack basics, shortcuts, practical test, and undo steps.",
+      "os_device_version": "Android version to be confirmed at recording",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Original Android setup video file, captions (.vtt), and reviewed transcript."
+    },
+    {
+      "id": "ai-powered-mindset-series",
+      "category": "using-ai",
+      "order": 1,
+      "title": "AI Powered Mindset - Full Tutorial Sequence",
+      "summary": "All AI Powered Mindset tutorials plus selected relevant lessons in a clear learning sequence, played directly in-app from original video files rather than sending learners to YouTube.",
+      "os_device_version": "Cross-platform",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Complete tutorial inventory, content review, and original video files + captions/transcripts for in-app hosting."
+    },
+    {
+      "id": "diagnosis-genetic-testing-prep",
+      "category": "diagnosis-treatments",
+      "order": 1,
+      "title": "Diagnosis → Genetic Testing → Treatment Preparation (Main Live Session)",
+      "summary": "Explains specialist assessment, genetic testing pathways, contacting inherited retinal disease centres, preparing questions, and the difference between approved treatments and clinical trials.",
+      "os_device_version": "Live session recording",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Confirmation of Rachid's main live session recording/ID plus reviewed captions and transcript."
+    },
+    {
+      "id": "treatment-trial-explainers",
+      "category": "diagnosis-treatments",
+      "order": 2,
+      "title": "Accessible Treatment & Clinical Trial Explainers",
+      "summary": "Plain-language, accessible explanatory videos linked to individual treatment and clinical trial entries as reviewed assets become available.",
+      "os_device_version": "Editorial video series",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Reviewed treatment and clinical trial explanatory video assets."
+    },
+    {
+      "id": "daily-life-foundations",
+      "category": "daily-life",
+      "order": 1,
+      "title": "Daily Life with RP - Practical Lessons",
+      "summary": "Curated lessons on lighting, glare control, orientation, home organisation, and daily routines with RP.",
+      "os_device_version": "General",
+      "status": "pending_asset",
+      "video_url": null,
+      "captions_vtt_url": null,
+      "transcript": null,
+      "missing_input": "Reviewed lesson videos and transcripts for the Daily Life with RP track."
+    }
+  ],
+  "external_free_ai_links": [
+    {
+      "name": "Be My Eyes (Be My AI)",
+      "url": "https://www.bemyeyes.com/",
+      "note": "Free visual assistance app for blind and low-vision users (external service)."
+    },
+    {
+      "name": "Seeing AI (Microsoft)",
+      "url": "https://www.seeingai.com/",
+      "note": "Free mobile app that narrates text, documents, and surroundings (external service)."
+    },
+    {
+      "name": "Google Gemini (Free Web)",
+      "url": "https://gemini.google.com/",
+      "note": "External free web AI assistant for summarising text or drafting emails."
+    },
+    {
+      "name": "ChatGPT (Free Web)",
+      "url": "https://chatgpt.com/",
+      "note": "External free web AI assistant (no API integration in RP Beyond Limits)."
+    }
+  ]
+}

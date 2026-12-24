@@ -1,0 +1,82 @@
+RP Beyond Limits — Workbook Reconciliation Report
+============================================================
+Workbook: Global RP Directory.xlsx
+Snapshot date: 2026-09-15
+
+
+--- Directory ---
+Total rows in worksheet: 762
+Expected meaningful rows: 762
+Accounted: 762
+Unaccounted: 0
+
+--- Clinical Trials ---
+Total rows in worksheet: 275
+Expected meaningful rows: 275
+Accounted: 275
+Unaccounted: 0
+
+--- Trial Site Contacts ---
+Total rows in worksheet: 927
+Expected meaningful rows: 927
+Accounted: 927
+Unaccounted: 0
+
+--- Country Coverage ---
+Total rows in worksheet: 250
+Expected meaningful rows: 250
+Accounted: 250
+Unaccounted: 0
+
+--- GOOGLE MAPS SEARCH LOG ---
+Total rows in worksheet: 203
+Expected meaningful rows: 203
+Accounted: 203
+Unaccounted: 0
+
+--- Candidate Review ---
+Total rows in worksheet: 598
+Expected meaningful rows: 598
+Accounted: 598
+Unaccounted: 0
+
+--- Previous Research ---
+Total rows in worksheet: 74
+Expected meaningful rows: 74
+Accounted: 74
+Unaccounted: 0
+
+--- Related Trial Leads ---
+Total rows in worksheet: 45
+Expected meaningful rows: 45
+Accounted: 45
+Unaccounted: 0
+
+============================================================
+SUMMARY
+============================================================
+Total meaningful source rows across all worksheets: 3134
+Total accounted (staged in import_rows): 3134
+Unaccounted: 0
+
+Per-sheet breakdown:
+  Directory:            762 expected, 762 accounted, 0 unaccounted
+  Clinical Trials:      275 expected, 275 accounted, 0 unaccounted
+  Trial Site Contacts:   927 expected, 927 accounted, 0 unaccounted
+  Country Coverage:      250 expected, 250 accounted, 0 unaccounted
+  Maps Search Log:       203 expected, 203 accounted, 0 unaccounted
+  Candidate Review:      598 expected, 598 accounted, 0 unaccounted
+  Previous Research:     74 expected, 74 accounted, 0 unaccounted
+  Related Trial Leads:   45 expected, 45 accounted, 0 unaccounted
+
+Taxonomy counts:
+  Unique countries in Directory: 251
+  Unique regions: 7
+  Unique source categories: 304
+  Unique provider types: 246
+  Unique provider groups: 7
+
+Directory entries inserted into directory_entries:
+  762 (excluding duplicate Record IDs skipped: 0)
+
+Status: ALL ROWS ACCOUNTED — ZERO SILENT DATA LOSS

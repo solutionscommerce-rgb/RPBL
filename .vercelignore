@@ -1,0 +1,28 @@
+# Server-only and Hostinger LAMP files
+config
+database
+docs
+scripts
+admin/**/*.php
+admin/includes
+admin/views
+admin/cron
+admin/api
+*.php
+*.sql
+*.py
+*.log
+.htaccess
+.env
+.env.*
+package.json
+package-lock.json
+README.md
+
+# Development files
+.git
+.gitignore
+.vercel
+node_modules
+sanity/node_modules
+sanity/.sanity

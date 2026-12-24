@@ -1,0 +1,31 @@
+# RP Beyond Limits — Admin CMS .htaccess
+# Protects admin area and enforces security
+
+# Deny direct PHP execution of includes/ views
+<FilesMatch "\.(json|lock|md|sql)$">
+  Require all denied
+</FilesMatch>
+
+# Block access to includes/ directory entirely
+RedirectMatch 403 ^/admin/includes/.*$
+
+# Block direct access to view PHP files
+RedirectMatch 403 ^/admin/views/.*$
+
+# Block uploads dir (used for xlsx uploads)
+RedirectMatch 403 ^/admin/uploads/.*$
+
+# Security headers (in addition to public/.htaccess)
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "no-referrer"
+</IfModule>
+
+# Disable directory listing
+Options -Indexes
+
+# Block dotfiles
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>

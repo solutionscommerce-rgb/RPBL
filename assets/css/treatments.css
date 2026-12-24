@@ -1,0 +1,22 @@
+.treatment-hero .container { display:block; }
+.treatment-hero h1 { max-width:22ch; }
+.treatment-hero p { max-width:62ch; }
+.treatment-section { padding-top:var(--sp-6); padding-bottom:var(--sp-6); }
+.treatment-filters { display:flex; flex-wrap:wrap; gap:var(--sp-2); margin:var(--sp-4) 0; }
+.treatment-filters [aria-pressed="true"] { background:var(--navy-800); color:#fff; border-color:var(--navy-800); }
+[data-theme="dark"] .treatment-filters [aria-pressed="true"] { background:var(--gold-400); color:#111; border-color:var(--gold-400); }
+.treatment-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:var(--sp-4); }
+.treatment-card { border-top:4px solid var(--gold-500); }
+.treatment-status { font-weight:800; color:var(--text); }
+.treatment-card dl { display:grid; grid-template-columns:auto 1fr; gap:8px 20px; }
+.treatment-card dt { font-weight:700; }
+.treatment-card dd { margin:0; overflow-wrap:anywhere; }
+[data-text-size="xlarge"] .treatment-card dl,
+[data-text-size="xxlarge"] .treatment-card dl { grid-template-columns:1fr; gap:4px; }
+[data-text-size="xlarge"] .treatment-card dt,
+[data-text-size="xxlarge"] .treatment-card dt { margin-top:8px; }
+@media(max-width:640px) { .treatment-card dl { grid-template-columns:1fr; gap:4px; } .treatment-card dt { margin-top:6px; } }
+[data-curated-trials] { margin-bottom:var(--sp-5); }
+[data-curated-trials] .table-wrap { overflow-x:auto; }
+[data-curated-trials] th, [data-curated-trials] td { min-width:110px; vertical-align:top; overflow-wrap:anywhere; }
+@media(max-width:480px) { .bottom-nav a { padding-left:2px; padding-right:2px; } .bottom-nav span { font-size:clamp(10.5px, 0.68rem, 14px); } }

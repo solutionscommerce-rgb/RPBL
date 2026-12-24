@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Profile | RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RP Beyond">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Manage your RP Beyond Limits sign-in, session status, and account privacy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css?v=34">
+<link rel="stylesheet" href="/assets/css/mobile-access.css?v=34">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="header-row-main">
+    <div class="container">
+      <a class="brand" href="/" aria-label="RP Beyond Limits home">
+        <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+        <span>RP BEYOND LIMITS</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="/settings/" aria-label="Accessibility settings" title="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="header-row-a11y" role="region" aria-label="Accessibility and vision controls">
+    <div class="container">
+      <span class="a11y-bar-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Vision Controls</span>
+      <div class="a11y-bar-controls">
+        <button type="button" class="a11y-pill" name="theme" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="a11y-label-full">Dark Mode</span><span class="a11y-label-short">Dark</span></button>
+        <button type="button" class="a11y-pill" name="textSize" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Toggle larger text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg><span class="a11y-label-full">Text Size</span><span class="a11y-label-short">Text +</span></button>
+        <button type="button" class="a11y-pill" name="contrast" data-a11y-toggle="contrast" data-a11y-value="high" aria-label="Toggle high contrast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg><span class="a11y-label-full">High Contrast</span><span class="a11y-label-short">Contrast</span></button>
+        <button type="button" class="a11y-pill" name="invert" data-a11y-toggle="invert" data-a11y-value="smart" aria-label="Toggle smart colour inversion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg><span class="a11y-label-full">Smart Invert</span><span class="a11y-label-short">Invert</span></button>
+      <button type="button" class="a11y-pill" data-tts-trigger aria-expanded="false" aria-controls="rpbl-tts-panel" aria-label="Read Aloud Off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="a11y-label-full">Read Aloud Off</span><span class="a11y-label-short">Read Off</span></button></div>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Today</a></li><li><a href="/treatments/">Treatments</a></li><li><a href="/discover/trials/">Trials</a></li><li><a href="/eligibility/">Eligibility</a></li><li><a href="/learn/">Learn</a></li><li><a href="/discover/">Find specialists</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/tools/">Daily Living Tools</a></li><li><a href="/saved/">Saved pages</a></li><li><a href="/organize/">Profile</a></li><li><a href="/settings/">Accessibility settings</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li><li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li></ul></div>
+
+<main id="main">
+<section class="container">
+  <h1>Profile</h1>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:68ch">Sign in with minimal steps, with no mandatory profile or health questionnaire at entry. Signing in never makes your account visible publicly.</p>
+
+  <div class="card-grid card-grid-2" style="align-items:start">
+    <!-- Left: Sign In / Create Account -->
+    <div class="card">
+      <div class="tab-bar" role="tablist" aria-label="Account mode" style="margin-bottom:var(--sp-4)">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-auth-tab="signin">Sign in</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-auth-tab="register">Create account</button>
+      </div>
+
+      <div id="auth-feedback" role="status" aria-live="polite" hidden></div>
+
+      <div id="signed-in-panel" hidden>
+        <div class="alert alert-success" style="margin-bottom:var(--sp-3)">
+          <strong>Signed in as <span id="signed-in-name"></span></strong><br>
+          <span class="card-meta" id="signed-in-meta"></span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:var(--sp-2)">
+          <a class="btn btn-primary btn-sm" id="signed-in-admin-link" href="/admin/" hidden>Open Admin Console</a>
+          <button type="button" class="btn btn-secondary btn-sm" id="auth-logout-btn">Sign out</button>
+        </div>
+      </div>
+
+      <form id="login-form" aria-label="Email sign in">
+        <div class="form-group">
+          <label for="auth-email">Email address</label>
+          <input id="auth-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="auth-password">Password</label>
+          <input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="Enter your password">
+        </div>
+        <div class="form-group" id="auth-name-wrap" hidden>
+          <label for="auth-name">Display name (optional)</label>
+          <input id="auth-name" name="name" type="text" autocomplete="name" placeholder="How you would like to be addressed">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="auth-submit-btn">Sign in</button>
+      </form>
+
+      <hr style="border:0;border-top:1px solid var(--border);margin:var(--sp-4) 0">
+      <p style="font-weight:700;margin:0 0 var(--sp-2);font-size:0.92rem;color:var(--text-muted)">Or continue with a connected provider:</p>
+      <div style="display:flex;flex-direction:column;gap:var(--sp-2)">
+        <button type="button" class="btn btn-secondary btn-block" disabled aria-disabled="true">Continue with Google (OAuth backend pending)</button>
+        <button type="button" class="btn btn-secondary btn-block" disabled aria-disabled="true">Continue with Apple (OAuth backend pending)</button>
+        <button type="button" class="btn btn-secondary btn-block" disabled aria-disabled="true">Continue with Facebook (OAuth backend pending)</button>
+      </div>
+    </div>
+
+    <!-- Right: Session & Privacy Status -->
+    <div class="card">
+      <h2 style="margin-top:0">Session &amp; Privacy Status</h2>
+      <div class="alert alert-info" style="margin-bottom:var(--sp-3)" id="session-status-box">
+        <strong>Current session:</strong> <span id="session-status-text">Checking session…</span><br>
+        <span id="conn-status-line" style="font-size:0.9rem"></span>
+      </div>
+      <ul style="padding-left:1.25rem;color:var(--text-muted);margin:0 0 var(--sp-4)">
+        <li style="margin-bottom:var(--sp-2)"><strong>No forced questionnaire:</strong> You can browse Search, Treatments, Learn, and Top Picks without creating an account.</li>
+        <li style="margin-bottom:var(--sp-2)"><strong>Separate visibility:</strong> Signing in does not make you visible in Community. Public visibility is always a separate opt-in, off by default.</li>
+        <li style="margin-bottom:var(--sp-2)"><strong>Backend authentication:</strong> Live user authentication and cross-device sync are managed through the RP Beyond Limits Backend &amp; Admin console.</li>
+      </ul>
+      <div style="display:flex;flex-wrap:wrap;gap:var(--sp-2)">
+        <a class="btn btn-secondary btn-sm" href="/settings/">Display &amp; Accessibility Settings</a>
+        <a class="btn btn-ghost btn-sm" href="/admin/">Admin &amp; Backend Console →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var mode = "signin";
+  var form = document.getElementById("login-form");
+  var signedInPanel = document.getElementById("signed-in-panel");
+  var signedInName = document.getElementById("signed-in-name");
+  var signedInMeta = document.getElementById("signed-in-meta");
+  var signedInAdminLink = document.getElementById("signed-in-admin-link");
+  var logoutBtn = document.getElementById("auth-logout-btn");
+  var tabBar = document.querySelector("[aria-label='Account mode']");
+  var fb = document.getElementById("auth-feedback");
+  var nameWrap = document.getElementById("auth-name-wrap");
+  var submitBtn = document.getElementById("auth-submit-btn");
+  var connLine = document.getElementById("conn-status-line");
+  var sessionText = document.getElementById("session-status-text");
+  var sessionBox = document.getElementById("session-status-box");
+
+  function esc(s) {
+    return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+
+  function updateConn() {
+    if (connLine) connLine.textContent = navigator.onLine ? "Connection: Online." : "Connection: Offline.";
+  }
+  updateConn();
+  window.addEventListener("online", updateConn);
+  window.addEventListener("offline", updateConn);
+
+  function renderSession(data) {
+    var user = data && data.authenticated ? data.user : null;
+    if (user) {
+      if (form) form.hidden = true;
+      if (tabBar) tabBar.hidden = true;
+      if (signedInPanel) signedInPanel.hidden = false;
+      if (signedInName) signedInName.textContent = user.displayName || user.email;
+      if (signedInMeta) signedInMeta.textContent = user.email + " (" + (user.role || "member") + ")";
+      if (signedInAdminLink) signedInAdminLink.hidden = !["owner", "editor", "reviewer", "support"].includes(user.role);
+      if (sessionText) sessionText.textContent = "Signed in as " + (user.displayName || user.email) + " (" + (user.role || "member") + ").";
+      if (sessionBox) sessionBox.className = "alert alert-success";
+    } else {
+      if (form) form.hidden = false;
+      if (tabBar) tabBar.hidden = false;
+      if (signedInPanel) signedInPanel.hidden = true;
+      if (sessionText) {
+        var ready = data && data.configured && data.configured.fullAuth;
+        sessionText.textContent = ready
+          ? "Signed out (Guest mode). Backend authentication active via Vercel + Sanity.io."
+          : "Signed out (Guest mode). Sanity.io / Session environment variables still need to be configured on Vercel to enable sign-in.";
+      }
+      if (sessionBox) sessionBox.className = "alert alert-info";
+    }
+  }
+
+  function checkSession() {
+    fetch("/api/auth", { credentials: "same-origin", headers: { "Accept": "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(renderSession)
+      .catch(function () {
+        if (sessionText) sessionText.textContent = "Signed out (Guest mode).";
+      });
+  }
+
+  document.querySelectorAll("[data-auth-tab]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      mode = btn.getAttribute("data-auth-tab");
+      document.querySelectorAll("[data-auth-tab]").forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-selected", String(on));
+      });
+      if (nameWrap) nameWrap.hidden = (mode !== "register");
+      if (submitBtn) submitBtn.textContent = (mode === "register") ? "Create account" : "Sign in";
+      if (fb) fb.hidden = true;
+    });
+  });
+
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!fb || !submitBtn) return;
+      var fd = new FormData(form);
+      submitBtn.disabled = true;
+      fetch("/api/auth", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          action: mode === "register" ? "register" : "login",
+          email: String(fd.get("email") || "").trim(),
+          password: String(fd.get("password") || ""),
+          displayName: String(fd.get("name") || "").trim()
+        })
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, data: d }; }); })
+        .then(function (res) {
+          submitBtn.disabled = false;
+          fb.hidden = false;
+          if (res.ok && res.data && res.data.authenticated) {
+            fb.className = "alert alert-success";
+            fb.textContent = mode === "register" ? "Account created and signed in." : "Signed in cleanly.";
+            form.reset();
+            renderSession(res.data);
+          } else {
+            fb.className = res.status === 503 ? "alert alert-warning" : "alert alert-error";
+            fb.innerHTML = esc((res.data && res.data.message) || "Could not sign in.") +
+              (res.status === 503 ? ' Configure Vercel + Sanity.io keys via the <a href="/admin/">Admin &amp; Backend Console</a>.' : "");
+          }
+        })
+        .catch(function () {
+          submitBtn.disabled = false;
+          fb.hidden = false;
+          fb.className = "alert alert-error";
+          fb.textContent = "Network error while contacting /api/auth. Please try again.";
+        });
+    });
+  }
+
+  if (logoutBtn) {
+    logoutBtn.addEventListener("click", function () {
+      fetch("/api/auth", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ action: "logout" })
+      }).then(function () {
+        if (fb) fb.hidden = true;
+        checkSession();
+      });
+    });
+  }
+
+  checkSession();
+})();
+</script>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+<div class="container"><aside class="noncommercial-policy" aria-label="Noncommercial treatment policy"><p>RP Beyond Limits is not for commercial purpose. We do not take sponsored placements or affiliate commissions.</p><a href="/about/transparency/">How we make money: We don’t from treatments · How we choose Top 10</a></aside></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>RP Beyond Limits</h4>
+        <p style="color:rgba(255,255,255,0.75);font-size:0.9rem">A global directory of Retinitis Pigmentosa specialists, clinical trials, and practical accessibility tools for people with low vision.</p>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem">© 2026 RP Beyond Limits.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/today/">Today</a></li>
+          <li><a href="/discover/">Search Specialists</a></li>
+          <li><a href="/discover/trials/">Treatments &amp; Clinical Trials</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li><a href="/top-picks/">Top Picks</a></li>
+          <li><a href="/tools/">Daily Living Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account &amp; Support</h4>
+        <ul>
+          <li><a href="/organize/">Profile</a></li>
+          <li><a href="/settings/">Accessibility Settings</a></li>
+          <li><a href="/about/contact/">Help &amp; Contact</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/about/privacy/">Privacy</a></li>
+          <li><a href="/about/accessibility/">Accessibility Statement</a></li>
+          <li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li>
+          <li><a href="/admin/">Admin Console</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;margin-top:var(--sp-5)">Listing is informational only. It does not imply endorsement or treatment recommendation. Always verify details directly with the provider.</p>
+  </div>
+</footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
+<script src="/assets/js/source-policy.js?v=34" defer></script>
+<script src="/assets/js/touch-reader.js?v=34" defer></script>
+<script src="/assets/js/offline-pages.js?v=34" defer></script>
+<script src="/assets/js/app.js?v=34" defer></script>
+</body>
+</html>

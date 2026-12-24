@@ -1,0 +1,16 @@
+{
+  "treatments": [
+    {
+      "name": "Luxturna (voretigene neparvovec-rzyl)",
+      "status": "Approved",
+      "regulator": "FDA",
+      "country": "United States",
+      "gene": "RPE65 (confirmed biallelic mutations)",
+      "approvedUse": "Confirmed biallelic RPE65 mutation-associated retinal dystrophy. Patients must have viable retinal cells, as determined by the treating physician.",
+      "summary": "Ask your inherited retinal disease specialist about genetic confirmation and referral to a treatment centre. This approval does not apply to every RP gene.",
+      "lastVerified": "2026-12-22",
+      "sourceUrl": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna",
+      "published": true
+    }
+  ]
+}

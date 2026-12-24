@@ -1,0 +1,127 @@
+# ============================================================
+# RP Beyond Limits — Public .htaccess
+# Hostinger Standard shared hosting (Apache + mod_rewrite)
+# ============================================================
+
+# ---- Default charset
+AddDefaultCharset UTF-8
+
+# ---- Pretty URL rewrites
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS (Hostinger provides free SSL)
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Remove trailing .html extension
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^([^\.]+)$ $1.html [L]
+
+  # Resource detail: /discover/resource/SLUG -> /discover/resource/index.html?slug=SLUG
+  RewriteRule ^discover/resource/([^/]+)/?$ /discover/resource/index.html?slug=$1 [L,QSA]
+
+  # Video player page: /learn/video/ and /learn/video -> serve index.html (query string preserved)
+  RewriteRule ^learn/video/?$ /learn/video/index.html [L,QSA]
+
+  # Clinical Trials index: /discover/trials/ -> serve index.html directly (must come BEFORE NCT-ID rule)
+  RewriteRule ^discover/trials/?$ /discover/trials/index.html [L]
+
+  # Trial detail: /discover/trials/NCT... -> /discover/trials/detail/index.html?nct=NCT...
+  RewriteRule ^discover/trials/(NCT[A-Za-z0-9]+)/?$ /discover/trials/detail/index.html?nct=$1 [L,QSA]
+
+  # Trial detail for non-NCT (e.g. slug): fallback
+  # (NCT IDs always start with NCT)
+
+  # Country browse: /discover/country/COUNTRY -> /discover/index.html?country=COUNTRY
+  RewriteRule ^discover/country/([^/]+)/?$ /discover/index.html?country=$1 [L,QSA]
+
+  # Category browse: /discover/category/CATEGORY -> /discover/index.html?category=CATEGORY
+  RewriteRule ^discover/category/([^/]+)/?$ /discover/index.html?category=$1 [L,QSA]
+
+  # ---- Public JSON API (proxy to /admin/api/*.php) ----
+  # GET /api/directory            -> /admin/api/directory.php
+  # GET /api/resource/SLUG        -> /admin/api/resource.php?slug=SLUG
+  # GET /api/trials               -> /admin/api/trials.php
+  # GET /api/trials/NCT...        -> /admin/api/trial_detail.php?nct=...
+  # GET /api/filters              -> /admin/api/filters.php
+  # GET /api/saved                -> /admin/api/saved.php
+  # POST /api/analytics           -> /admin/api/analytics.php
+  # POST /api/support             -> /admin/api/support.php
+  RewriteRule ^api/directory/?$ /admin/api/directory.php [L,QSA]
+  RewriteRule ^api/resource/([^/]+)/?$ /admin/api/resource.php?slug=$1 [L,QSA]
+  RewriteRule ^api/trials/?$ /admin/api/trials.php [L,QSA]
+  RewriteRule ^api/trials/(NCT[A-Za-z0-9]+)/?$ /admin/api/trial_detail.php?nct=$1 [L,QSA]
+  RewriteRule ^api/filters/?$ /admin/api/filters.php [L,QSA]
+  RewriteRule ^api/saved/?$ /admin/api/saved.php [L,QSA]
+  RewriteRule ^api/analytics/?$ /admin/api/analytics.php [L,QSA]
+  RewriteRule ^api/support/?$ /admin/api/support.php [L,QSA]
+  RewriteRule ^api/featured_videos/?$ /admin/api/featured_videos.php [L,QSA]
+
+  # ---- Admin AJAX endpoints (CMS-only, require auth + CSRF) ----
+  # These are called from admin pages with data-action / data-url attributes
+  # POST /admin/api/candidate_action  -> candidate_action.php
+  # POST /admin/api/lead_action      -> lead_action.php
+  # POST /admin/api/taxonomy_action  -> taxonomy_action.php
+  # (These are direct paths, no rewrite needed — admin/api/*.php is served directly)
+
+  # ---- Block direct HTTP access to sensitive directories ----
+  # config/ — contains config.php with DB credentials
+  # database/ — contains schema.sql + data.sql
+  # scripts/ — contains build_data.py (Python ETL)
+  # docs/ — internal docs (not for public browsing)
+  RewriteRule ^(config|database|scripts|docs)(/|$) - [F,L]
+</IfModule>
+
+# ---- Security headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), camera=(self), microphone=(), payment=()"
+  Header set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+  # Basic CSP — permissive enough for embedded YouTube + CDN + Google Fonts
+  Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.youtube.com https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; img-src 'self' data: https:; media-src 'self' https://www.youtube.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https:; font-src 'self' data: https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'"
+</IfModule>
+
+# ---- Cache static assets (browser + intermediate caches)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 hour"
+  ExpiresByType application/javascript "access plus 1 hour"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType application/manifest+json "access plus 7 days"
+  # Static JSON data — long cache (regenerated when user re-runs build_data.py)
+  <FilesMatch "\.json$">
+    ExpiresDefault "access plus 1 day"
+  </FilesMatch>
+</IfModule>
+
+# ---- Compress (HTML, CSS, JS, JSON, XML, SVG)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/xml application/xml application/manifest+json
+</IfModule>
+
+# ---- Directory listing off
+Options -Indexes
+
+# ---- Protect sensitive files
+<FilesMatch "(^\.|composer\.(json|lock)|\.sql$|\.env)">
+  Require all denied
+</FilesMatch>
+
+# ---- Force no-cache for service worker (must always be fresh)
+<Files "sw.js">
+  Header set Cache-Control "no-store, no-cache, must-revalidate"
+  Header set Pragma "no-cache"
+</Files>
+
+# ---- Error documents
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html

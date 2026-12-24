@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin &amp; Backend Management | RP Beyond Limits</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a237e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RP Beyond">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css?v=34">
+<style>
+  .admin-shell {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--sp-5);
+    align-items: start;
+  }
+  @media (min-width: 960px) {
+    .admin-shell { grid-template-columns: 260px 1fr; }
+  }
+  .admin-sidebar {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: var(--sp-4);
+    box-shadow: var(--shadow-1);
+    position: sticky;
+    top: calc(var(--header-total-h, 108px) + 16px);
+  }
+  .admin-nav-btn {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 14px;
+    margin-bottom: 6px;
+    border-radius: var(--r-md);
+    border: 1.5px solid transparent;
+    background: transparent;
+    color: var(--text);
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .admin-nav-btn:hover { background: var(--surface-2); border-color: var(--border); }
+  .admin-nav-btn.is-active {
+    background: var(--navy-800);
+    color: #ffffff;
+    border-color: var(--navy-800);
+  }
+  [data-theme="dark"] .admin-nav-btn.is-active {
+    background: var(--gold-500);
+    color: #0d1452;
+  }
+  .admin-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+    gap: var(--sp-3);
+    margin-bottom: var(--sp-5);
+  }
+  .admin-kpi {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-top: 4px solid var(--gold-500);
+    border-radius: var(--r-md);
+    padding: var(--sp-4);
+  }
+  .admin-kpi strong {
+    display: block;
+    font-size: 1.7rem;
+    color: var(--navy-800);
+    line-height: 1.1;
+  }
+  [data-theme="dark"] .admin-kpi strong { color: var(--gold-400); }
+  .admin-kpi span { font-size: 0.84rem; color: var(--text-muted); font-weight: 600; }
+  .admin-panel {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--r-lg);
+    padding: var(--sp-5);
+    box-shadow: var(--shadow-1);
+  }
+  .admin-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--sp-4);
+  }
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .admin-table th, .admin-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  .admin-table th {
+    background: var(--surface-2);
+    font-weight: 700;
+    color: var(--navy-800);
+  }
+  [data-theme="dark"] .admin-table th { color: var(--gold-400); }
+  .admin-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    gap: var(--sp-3);
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to admin workspace</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="brand" href="/" aria-label="RP Beyond Limits home">
+      <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+      <span>RP BEYOND LIMITS · ADMIN</span>
+    </a>
+    <nav class="primary-nav" aria-label="Admin quick links">
+      <ul>
+        <li><a href="/">Public Home</a></li>
+        <li><a href="/discover/">Search</a></li>
+        <li><a href="/discover/trials/">Trials</a></li>
+        <li><a href="/learn/">Learn</a></li>
+        <li><a href="/top-picks/">Top Picks</a></li>
+        <li><a href="/organize/">Profile</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Switch to dark mode" title="Dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <a class="icon-btn" href="/settings/" aria-label="Settings" title="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l-.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="container">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--sp-3);margin-bottom:var(--sp-4)">
+    <div>
+      <h1 style="margin:0 0 4px">User &amp; Backend Management Console</h1>
+      <p style="margin:0;color:var(--text-muted)">Powered by Vercel Serverless Auth + Sanity.io CMS, with subdomain support at <code>admin.rpbeyondlimits.com</code> and <code>studio.rpbeyondlimits.com</code>.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <a class="btn btn-secondary btn-sm" href="https://www.rpbeyondlimits.com/">← View Live Site</a>
+      <button type="button" class="btn btn-primary btn-sm" id="admin-reload-all" hidden>Refresh Live Data</button>
+      <button type="button" class="btn btn-ghost btn-sm" id="admin-logout-btn" hidden>Sign out</button>
+    </div>
+  </div>
+
+  <!-- Server-Verified Admin Sign-In Gate -->
+  <section id="admin-auth-gate" class="card" style="max-width:520px;margin:var(--sp-4) auto var(--sp-6)">
+    <h2 style="margin-top:0">Staff &amp; Owner Sign-In</h2>
+    <p class="card-meta" style="margin-top:0">Sign in with a Sanity Staff/Owner account or your Vercel <code>ADMIN_ACCESS_PASSWORD</code> to manage users, roles, support tickets, and CMS content.</p>
+    <div id="admin-auth-status" class="alert alert-info" style="margin-bottom:var(--sp-3)">Checking backend configuration…</div>
+    <form id="admin-login-form">
+      <div class="form-group">
+        <label for="admin-email">Staff / Owner email</label>
+        <input id="admin-email" name="email" type="email" autocomplete="email" placeholder="owner@rpbeyondlimits.com">
+      </div>
+      <div class="form-group">
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" required placeholder="Enter password">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" id="admin-login-btn">Sign in to Admin Console</button>
+    </form>
+  </section>
+
+  <div id="admin-workspace" hidden>
+  <div class="admin-kpi-grid" aria-live="polite">
+    <div class="admin-kpi"><strong id="kpi-dir">-</strong><span>Directory Resources</span></div>
+    <div class="admin-kpi"><strong id="kpi-rp">-</strong><span>Verified RP/IRD Centres</span></div>
+    <div class="admin-kpi"><strong id="kpi-trials">-</strong><span>Clinical Trials</span></div>
+    <div class="admin-kpi"><strong id="kpi-videos">-</strong><span>Videos &amp; Playlists</span></div>
+    <div class="admin-kpi"><strong id="kpi-picks">-</strong><span>Top Picks Products</span></div>
+    <div class="admin-kpi"><strong id="kpi-countries">-</strong><span>Countries Covered</span></div>
+  </div>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar" aria-label="Admin sections">
+      <p style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted);margin:0 0 10px">Management Modules</p>
+      <button type="button" class="admin-nav-btn is-active" data-admin-tab="overview"><span>Overview &amp; Site Map</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="users"><span>Users &amp; Auth Roles</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="directory"><span>Directory &amp; Specialists</span><span class="chip" id="nav-cnt-dir">-</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="trials"><span>Treatments &amp; Trials</span><span class="chip" id="nav-cnt-trials">-</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="learn"><span>Learning Centre</span><span class="chip" id="nav-cnt-learn">-</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="picks"><span>Top Picks &amp; Tools</span><span class="chip" id="nav-cnt-picks">-</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="support"><span>Support &amp; Contact API</span></button>
+      <button type="button" class="admin-nav-btn" data-admin-tab="backend"><span>Sanity.io &amp; Subdomains</span></button>
+    </aside>
+
+    <section class="admin-panel" aria-live="polite">
+      <!-- 1. OVERVIEW -->
+      <div id="tab-overview" class="admin-tab-panel">
+        <h2 style="margin-top:0">Connected Website Sections &amp; Data Sources</h2>
+        <p style="color:var(--text-muted)">Every public page and data asset is linked below. On Vercel static hosting, edits made in this console can be exported as ready-to-deploy JSON files; on PHP/MySQL hosting, live database writes run via the PHP CMS.</p>
+        <div class="admin-links-grid">
+          <div class="card" style="padding:var(--sp-4)"><h3>Home &amp; Today</h3><p class="card-meta">Landing journey &amp; App Overview</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/">Home ↗</a><a class="btn btn-secondary btn-sm" href="/today/">Today ↗</a></div></div>
+          <div class="card" style="padding:var(--sp-4)"><h3>Search Directory</h3><p class="card-meta"><code>assets/data/directory.json</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/discover/">Search ↗</a><a class="btn btn-ghost btn-sm" href="/assets/data/directory.json" target="_blank" rel="noopener noreferrer">JSON</a></div></div>
+          <div class="card" style="padding:var(--sp-4)"><h3>Treatments &amp; Trials</h3><p class="card-meta"><code>treatments_catalog.json</code> + <code>trials.json</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/discover/trials/">Trials ↗</a><a class="btn btn-ghost btn-sm" href="/assets/data/treatments_catalog.json" target="_blank" rel="noopener noreferrer">JSON</a></div></div>
+          <div class="card" style="padding:var(--sp-4)"><h3>Learning Centre</h3><p class="card-meta"><code>learning_catalog.json</code> + <code>videos.json</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/learn/">Learn ↗</a><a class="btn btn-ghost btn-sm" href="/assets/data/learning_catalog.json" target="_blank" rel="noopener noreferrer">JSON</a></div></div>
+          <div class="card" style="padding:var(--sp-4)"><h3>Top Picks &amp; Tools</h3><p class="card-meta"><code>top_picks.json</code> + <code>daily_living_tools.json</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/top-picks/">Top Picks ↗</a><a class="btn btn-secondary btn-sm" href="/tools/">Tools ↗</a></div></div>
+          <div class="card" style="padding:var(--sp-4)"><h3>Login &amp; Support</h3><p class="card-meta"><code>/organize/</code> &amp; <code>/api/support</code></p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-secondary btn-sm" href="/organize/">Login ↗</a><a class="btn btn-secondary btn-sm" href="/about/contact/">Contact ↗</a></div></div>
+        </div>
+      </div>
+
+      <!-- 2. USERS & AUTH -->
+      <div id="tab-users" class="admin-tab-panel" hidden>
+        <div class="admin-toolbar">
+          <h2 style="margin:0">User &amp; Role Management (Sanity.io)</h2>
+          <span class="chip" id="admin-session-badge">Not signed in</span>
+        </div>
+        <div id="admin-users-banner" class="alert alert-info mb-4">Loading user directory from Sanity.io…</div>
+
+        <details class="card mb-4" style="padding:var(--sp-4)">
+          <summary style="font-weight:700;cursor:pointer">+ Create New User / Staff Account (Owner only)</summary>
+          <form id="admin-create-user-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:var(--sp-3);margin-top:var(--sp-3)">
+            <input name="email" type="email" required placeholder="User email *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="displayName" placeholder="Display name" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="password" type="password" minlength="8" required placeholder="Initial password (8+ chars) *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <select name="role" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+              <option value="member">Member (Standard User)</option>
+              <option value="editor">Editor (CMS &amp; Directory)</option>
+              <option value="reviewer">Reviewer (Medical Verification)</option>
+              <option value="support">Support (Contact Inbox)</option>
+              <option value="owner">Owner (Full Admin)</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-sm">Create Account</button>
+          </form>
+        </details>
+
+        <div class="table-wrap mb-5">
+          <table class="admin-table">
+            <thead><tr><th>User</th><th>Role</th><th>Status</th><th>Last Login</th><th>Actions</th></tr></thead>
+            <tbody id="admin-users-tbody"></tbody>
+          </table>
+        </div>
+
+        <h3>Configured Backend Roles (5-Role RBAC Schema)</h3>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Role</th><th>Scope</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Owner</strong></td><td>Full system, user accounts, role changes, Sanity CMS, audit &amp; settings</td><td><span class="badge badge-success">Active via Vercel + Sanity</span></td></tr>
+              <tr><td><strong>Editor</strong></td><td>Directory entries, RP specialist verification, Learning Centre, Top Picks</td><td><span class="badge badge-info">Sanity Studio + Admin</span></td></tr>
+              <tr><td><strong>Reviewer</strong></td><td>Medical &amp; treatment updates verification before publication</td><td><span class="badge badge-info">Sanity Studio + Admin</span></td></tr>
+              <tr><td><strong>Support</strong></td><td>Contact inbox, accessibility barrier reports, ticket status</td><td><span class="badge badge-info">Sanity + /api/support</span></td></tr>
+              <tr><td><strong>Member</strong></td><td>Signed-in public user account via <code>/organize/</code></td><td><span class="badge badge-info">/api/auth</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3. DIRECTORY & SPECIALISTS -->
+      <div id="tab-directory" class="admin-tab-panel" hidden>
+        <div class="admin-toolbar">
+          <h2 style="margin:0">Directory &amp; RP Specialists Manager</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-export-directory">Download directory.json</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-bottom:var(--sp-4)">
+          <input id="admin-dir-search" type="search" placeholder="Filter by hospital, specialist, city, or country…" style="flex:1 1 240px;padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm);background:var(--bg);color:var(--text)">
+          <label style="display:inline-flex;align-items:center;gap:6px;font-weight:600"><input type="checkbox" id="admin-dir-verified-only"> Verified RP/IRD Centres only</label>
+        </div>
+
+        <details class="card mb-4" style="padding:var(--sp-4)">
+          <summary style="font-weight:700;cursor:pointer">+ Add New Verified RP / IRD Specialist Entry (Draft in Browser → Export JSON)</summary>
+          <form id="admin-add-dir-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--sp-3);margin-top:var(--sp-3)">
+            <input name="organization_name" required placeholder="Hospital / Clinic Name *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="country" required placeholder="Country *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="city" placeholder="City" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="public_phone" placeholder="Public Phone" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="public_email" type="email" placeholder="Public Email" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="website" type="url" required placeholder="Official Source / Website URL *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="public_address" placeholder="Street Address" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <button type="submit" class="btn btn-primary btn-sm">Add to Working Dataset</button>
+          </form>
+        </details>
+
+        <p class="card-meta" id="admin-dir-summary"></p>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Organisation</th><th>Location</th><th>Status</th><th>Contact</th><th>Link</th></tr></thead>
+            <tbody id="admin-dir-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 4. TREATMENTS & TRIALS -->
+      <div id="tab-trials" class="admin-tab-panel" hidden>
+        <div class="admin-toolbar">
+          <h2 style="margin:0">Treatments &amp; Clinical Trials Manager</h2>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-export-treatments">Download treatments_catalog.json</button>
+        </div>
+        <details class="card mb-4" style="padding:var(--sp-4)">
+          <summary style="font-weight:700;cursor:pointer">+ Add Verified Latest Update (Draft → Export treatments_catalog.json)</summary>
+          <form id="admin-add-update-form" style="display:grid;gap:var(--sp-2);margin-top:var(--sp-3);max-width:600px">
+            <input name="headline" required placeholder="Factual update headline *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <textarea name="significance" required rows="2" placeholder="Why this matters for RP patients *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)"></textarea>
+            <input name="source_label" required placeholder="Source organisation (e.g., FDA, EMA, ClinicalTrials.gov) *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <input name="source_url" type="url" required placeholder="Official Source URL *" style="padding:10px;border:1.5px solid var(--border-strong);border-radius:var(--r-sm)">
+            <button type="submit" class="btn btn-primary btn-sm" style="justify-self:start">Add Verified Update</button>
+          </form>
+        </details>
+        <div class="alert alert-info"><strong>Today treatment cards and Top 10 trials:</strong> Use Today: Treatment Cards and Top 10: Curated Trials in <a href="https://studio.rpbeyondlimits.com" target="_blank" rel="noopener noreferrer">Sanity Studio</a>. Verify all required fields before publishing. Editorial instructions: docs/TODAY-EDITORIAL.md.</div><div id="admin-trials-summary" class="mb-4"></div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>NCT ID</th><th>Study Title</th><th>Status</th><th>Phase</th><th>Sponsor</th></tr></thead>
+            <tbody id="admin-trials-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 5. LEARNING CENTRE -->
+      <div id="tab-learn" class="admin-tab-panel" hidden>
+        <div class="admin-toolbar">
+          <h2 style="margin:0">Learning Centre Manager</h2>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-export-learning">Download learning_catalog.json</button>
+        </div>
+        <p class="card-meta" id="admin-learn-summary"></p>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Lesson</th><th>Track</th><th>Status</th><th>Missing Input / Asset</th></tr></thead>
+            <tbody id="admin-learn-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 6. TOP PICKS & TOOLS -->
+      <div id="tab-picks" class="admin-tab-panel" hidden>
+        <div class="admin-toolbar">
+          <h2 style="margin:0">Top Picks &amp; Daily Living Tools Manager</h2>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-export-picks">Download top_picks.json</button>
+        </div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Product / Marketplace</th><th>Category</th><th>Availability</th><th>Official Link</th></tr></thead>
+            <tbody id="admin-picks-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 7. SUPPORT & CONTACT API -->
+      <div id="tab-support" class="admin-tab-panel" hidden>
+        <h2 style="margin-top:0">Support Inbox &amp; Contact API</h2>
+        <p style="color:var(--text-muted)">Submissions from <code>/about/contact/</code> automatically save as <code>supportTicket</code> documents in Sanity.io (when configured) and/or forward to <code>SUPPORT_WEBHOOK_URL</code>.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:var(--sp-3)">
+          <button type="button" class="btn btn-primary btn-sm" id="btn-test-support-api">Run Live /api/support Check</button>
+          <a class="btn btn-secondary btn-sm" href="/about/contact/">Open Help &amp; Contact Page ↗</a>
+        </div>
+        <div id="support-api-result" class="alert alert-info mb-4">Click "Run Live /api/support Check" to verify current delivery backend status.</div>
+        <h3>Recent Support Tickets (Sanity.io)</h3>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Subject</th><th>From</th><th>Status</th><th>Received</th><th>Update</th></tr></thead>
+            <tbody id="admin-tickets-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 8. SANITY.IO & SUBDOMAINS -->
+      <div id="tab-backend" class="admin-tab-panel" hidden>
+        <h2 style="margin-top:0">Vercel + Sanity.io + Free GoDaddy Subdomains Setup</h2>
+        <p style="color:var(--text-muted)">All subdomains work <strong>free of charge</strong> on your existing GoDaddy DNS plan using CNAME records pointed to Vercel &amp; Sanity.</p>
+
+        <h3>1. Live Backend Environment Checklist (Vercel Project Settings)</h3>
+        <div class="table-wrap mb-4">
+          <table class="admin-table">
+            <thead><tr><th>Variable</th><th>Purpose</th><th>Status</th></tr></thead>
+            <tbody id="admin-env-status-tbody">
+              <tr><td colspan="3">Checking…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2. Free GoDaddy Subdomain DNS Records</h3>
+        <div class="table-wrap mb-4">
+          <table class="admin-table">
+            <thead><tr><th>Subdomain</th><th>GoDaddy Type &amp; Value</th><th>Role</th></tr></thead>
+            <tbody>
+              <tr><td><code>www.rpbeyondlimits.com</code></td><td><code>CNAME www → 85ee62168766c2c4.vercel-dns-017.com.</code></td><td>Public Web App (Live)</td></tr>
+              <tr><td><code>admin.rpbeyondlimits.com</code></td><td><code>CNAME admin → 85ee62168766c2c4.vercel-dns-017.com.</code></td><td>Staff &amp; User Admin Panel (Attached in Vercel)</td></tr>
+              <tr><td><code>studio.rpbeyondlimits.com</code></td><td><code>CNAME studio → cname.vercel-dns.com.</code> (or Sanity Studio deploy)</td><td>Sanity.io Studio CMS (from <code>/sanity</code> directory)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="alert alert-info">
+          <strong>Sanity Studio Package Included:</strong> Full Sanity v3 Studio schemas live in <code>/sanity/</code> (<code>specialistCentre</code>, <code>treatmentUpdate</code>, <code>learningLesson</code>, <code>topPick</code>, <code>userAccount</code>, <code>supportTicket</code>). Create a free Sanity.io project at <code>sanity.io/manage</code>, add its ID &amp; Editor API token in Vercel, and deploy <code>/sanity</code> to <code>studio.rpbeyondlimits.com</code>.
+        </div>
+      </div>
+    </section>
+  </div>
+  </div>
+</main>
+
+<script src="/assets/js/app.js?v=34" defer></script>
+<script>
+(function () {
+  var state = {
+    directoryDoc: null,
+    trialsDoc: null,
+    treatmentsDoc: null,
+    learningDoc: null,
+    videosDoc: null,
+    picksDoc: null
+  };
+
+  function esc(s) {
+    return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function safeUrl(u) {
+    if (!u) return "";
+    var s = String(u).trim();
+    if (s.indexOf("/") === 0 && s.indexOf("//") !== 0) return s;
+    try {
+      var p = new URL(s);
+      return (p.protocol === "https:" || p.protocol === "http:") ? p.href : "";
+    } catch (e) { return ""; }
+  }
+
+  function downloadJson(filename, obj) {
+    var blob = new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  // Sidebar tab switching
+  document.querySelectorAll("[data-admin-tab]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var target = btn.getAttribute("data-admin-tab");
+      document.querySelectorAll("[data-admin-tab]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      document.querySelectorAll(".admin-tab-panel").forEach(function (p) { p.hidden = (p.id !== "tab-" + target); });
+    });
+  });
+
+  function renderDirectoryTable() {
+    if (!state.directoryDoc) return;
+    var items = state.directoryDoc.items || [];
+    var q = (document.getElementById("admin-dir-search").value || "").trim().toLowerCase();
+    var verOnly = document.getElementById("admin-dir-verified-only").checked;
+    var filtered = items.filter(function (r) {
+      if (verOnly && !r.rp_specialist_verified) return false;
+      if (q) {
+        var hay = ((r.organization_name || "") + " " + (r.city || "") + " " + (r.country || "") + " " + (r.source_category || "")).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+    document.getElementById("admin-dir-summary").textContent = "Showing first " + Math.min(50, filtered.length) + " of " + filtered.length + " matching records (out of " + items.length + " total).";
+    document.getElementById("admin-dir-tbody").innerHTML = filtered.slice(0, 50).map(function (r) {
+      return "<tr>" +
+        "<td><strong>" + esc(r.organization_name) + "</strong><br><span class=\"card-meta\">" + esc(r.source_category || r.provider_group) + "</span></td>" +
+        "<td>" + esc([r.city, r.country].filter(Boolean).join(", ")) + "</td>" +
+        "<td>" + (r.rp_specialist_verified ? '<span class="badge badge-success">Verified RP/IRD</span>' : '<span class="badge badge-neutral">General</span>') + "</td>" +
+        "<td>" + esc(r.public_phone || r.public_email || "-") + "</td>" +
+        "<td><a href=\"/discover/resource/?slug=" + encodeURIComponent(r.slug) + "\" target=\"_blank\">View ↗</a></td>" +
+      "</tr>";
+    }).join("");
+  }
+
+  function renderAll() {
+    var dirItems = (state.directoryDoc && state.directoryDoc.items) || [];
+    var rpCount = dirItems.filter(function (r) { return !!r.rp_specialist_verified; }).length;
+    var countries = new Set(dirItems.map(function (r) { return r.country; }).filter(Boolean));
+    var trialItems = (state.trialsDoc && state.trialsDoc.items) || [];
+    var vidCount = (state.videosDoc && state.videosDoc.items) ? state.videosDoc.items.length : 0;
+    var plCount = (state.videosDoc && state.videosDoc.playlists) ? state.videosDoc.playlists.length : 0;
+    var picksItems = (state.picksDoc && state.picksDoc.items) || [];
+    var lessons = (state.learningDoc && state.learningDoc.lessons) || [];
+
+    document.getElementById("kpi-dir").textContent = String(dirItems.length);
+    document.getElementById("kpi-rp").textContent = String(rpCount);
+    document.getElementById("kpi-trials").textContent = String(trialItems.length);
+    document.getElementById("kpi-videos").textContent = vidCount + " / " + plCount;
+    document.getElementById("kpi-picks").textContent = String(picksItems.length);
+    document.getElementById("kpi-countries").textContent = String(countries.size);
+
+    document.getElementById("nav-cnt-dir").textContent = String(dirItems.length);
+    document.getElementById("nav-cnt-trials").textContent = String(trialItems.length);
+    document.getElementById("nav-cnt-learn").textContent = String(lessons.length);
+    document.getElementById("nav-cnt-picks").textContent = String(picksItems.length);
+
+    renderDirectoryTable();
+
+    // Trials table
+    if (state.treatmentsDoc) {
+      var apps = (state.treatmentsDoc.approved_treatments || []).length;
+      var aws = (state.treatmentsDoc.awaiting_decision || []).length;
+      var ups = (state.treatmentsDoc.latest_updates || []).length;
+      document.getElementById("admin-trials-summary").innerHTML =
+        '<div class="alert alert-info"><strong>Treatments Catalog:</strong> ' + apps + ' Approved · ' + aws + ' Awaiting Regulator Decision · ' + ups + ' Latest Verified Updates · ' + trialItems.length + ' Clinical Trials.</div>';
+    }
+    document.getElementById("admin-trials-tbody").innerHTML = trialItems.slice(0, 40).map(function (t) {
+      return "<tr><td><a href=\"/discover/trials/detail/?nct=" + encodeURIComponent(t.nct_id) + "\" target=\"_blank\">" + esc(t.nct_id) + "</a></td><td>" + esc(t.study_title) + "</td><td>" + esc(t.overall_status) + "</td><td>" + esc(t.phase || "-") + "</td><td>" + esc(t.lead_sponsor || "-") + "</td></tr>";
+    }).join("");
+
+    // Learning table
+    document.getElementById("admin-learn-summary").textContent = lessons.length + " planned/original in-app lessons · " + plCount + " real playlists · " + vidCount + " channel videos.";
+    document.getElementById("admin-learn-tbody").innerHTML = lessons.map(function (l) {
+      return "<tr><td><strong>" + esc(l.title) + "</strong></td><td>" + esc(l.category) + "</td><td><span class=\"status-pill-pending\">" + esc(l.status) + "</span></td><td>" + esc(l.missing_input || "Ready") + "</td></tr>";
+    }).join("");
+
+    // Top Picks table
+    document.getElementById("admin-picks-tbody").innerHTML = picksItems.map(function (p) {
+      var firstUrl = (p.links && p.links[0]) ? safeUrl(p.links[0].url) : "";
+      var firstLink = firstUrl ? '<a href="' + esc(firstUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(p.links[0].label) + ' ↗</a>' : "-";
+      return "<tr><td><strong>" + esc(p.name) + "</strong></td><td>" + esc(p.category) + "</td><td>" + esc(p.region_note) + "</td><td>" + firstLink + "</td></tr>";
+    }).join("");
+  }
+
+  function loadAll() {
+    Promise.all([
+      fetch("/assets/data/directory.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/assets/data/trials.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/assets/data/treatments_catalog.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/assets/data/learning_catalog.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/assets/data/videos.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch("/assets/data/top_picks.json").then(function (r) { return r.json(); }).catch(function () { return null; })
+    ]).then(function (res) {
+      state.directoryDoc = res[0];
+      state.trialsDoc = res[1];
+      state.treatmentsDoc = res[2];
+      state.learningDoc = res[3];
+      state.videosDoc = res[4];
+      state.picksDoc = res[5];
+      renderAll();
+    });
+  }
+
+  document.getElementById("admin-reload-all").addEventListener("click", loadAll);
+  document.getElementById("admin-dir-search").addEventListener("input", renderDirectoryTable);
+  document.getElementById("admin-dir-verified-only").addEventListener("change", renderDirectoryTable);
+
+  document.getElementById("btn-export-directory").addEventListener("click", function () {
+    if (state.directoryDoc) downloadJson("directory.json", state.directoryDoc);
+  });
+  document.getElementById("btn-export-treatments").addEventListener("click", function () {
+    if (state.treatmentsDoc) downloadJson("treatments_catalog.json", state.treatmentsDoc);
+  });
+  document.getElementById("btn-export-learning").addEventListener("click", function () {
+    if (state.learningDoc) downloadJson("learning_catalog.json", state.learningDoc);
+  });
+  document.getElementById("btn-export-picks").addEventListener("click", function () {
+    if (state.picksDoc) downloadJson("top_picks.json", state.picksDoc);
+  });
+
+  document.getElementById("admin-add-dir-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!state.directoryDoc) return;
+    var fd = new FormData(e.target);
+    var nextId = (state.directoryDoc.items || []).reduce(function (m, r) { return Math.max(m, parseInt(r.id, 10) || 0); }, 2000) + 1;
+    var name = String(fd.get("organization_name") || "").trim();
+    var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 64) + "-" + nextId;
+      var webUrl = safeUrl(fd.get("website"));
+      if (!webUrl) return;
+      state.directoryDoc.items.unshift({
+        id: nextId,
+        record_id: "RP-ADMIN-" + nextId,
+        slug: slug,
+        organization_name: name,
+        country: String(fd.get("country") || "").trim(),
+        city: String(fd.get("city") || "").trim(),
+        public_phone: String(fd.get("public_phone") || "").trim(),
+        public_email: String(fd.get("public_email") || "").trim(),
+        public_address: String(fd.get("public_address") || "").trim(),
+        website: webUrl,
+        primary_source_url: webUrl,
+      provider_group: "Clinical care or genetics",
+      source_category: "RP / IRD Specialist Centre",
+      rp_specialist_verified: true,
+      record_origin: "verified_ird_centre",
+      checked_date: new Date().toISOString().slice(0, 10)
+    });
+    state.directoryDoc.total = state.directoryDoc.items.length;
+    e.target.reset();
+    renderAll();
+    fetch("/api/admin_manage", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "create_specialist",
+        organization_name: name,
+        country: String(fd.get("country") || "").trim(),
+        city: String(fd.get("city") || "").trim(),
+        public_phone: String(fd.get("public_phone") || "").trim(),
+        public_email: String(fd.get("public_email") || "").trim(),
+        public_address: String(fd.get("public_address") || "").trim(),
+        website: webUrl
+      })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (window.RPBL && window.RPBL.announce) {
+        window.RPBL.announce(d.ok ? "Saved to Sanity.io and local export dataset." : "Added to local export draft (Sanity env not connected).");
+      }
+    }).catch(function () {});
+  });
+
+  document.getElementById("admin-add-update-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!state.treatmentsDoc) return;
+    var fd = new FormData(e.target);
+    state.treatmentsDoc.latest_updates = state.treatmentsDoc.latest_updates || [];
+    var srcUrl = safeUrl(fd.get("source_url"));
+    if (!srcUrl) return;
+    state.treatmentsDoc.latest_updates.unshift({
+      date: new Date().toISOString().slice(0, 10),
+      headline: String(fd.get("headline") || "").trim(),
+      significance: String(fd.get("significance") || "").trim(),
+      source_label: String(fd.get("source_label") || "").trim(),
+      source_url: srcUrl,
+      related_entry: "Treatments & Clinical Trials"
+    });
+    e.target.reset();
+    renderAll();
+    fetch("/api/admin_manage", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "create_update",
+        headline: String(fd.get("headline") || "").trim(),
+        significance: String(fd.get("significance") || "").trim(),
+        source_label: String(fd.get("source_label") || "").trim(),
+        source_url: srcUrl
+      })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (window.RPBL && window.RPBL.announce) {
+        window.RPBL.announce(d.ok ? "Update saved to Sanity.io and local export dataset." : "Added update to local export draft (Sanity env not connected).");
+      }
+    }).catch(function () {});
+  });
+
+  document.getElementById("btn-test-support-api").addEventListener("click", function () {
+    var box = document.getElementById("support-api-result");
+    box.textContent = "Testing /api/support…";
+    fetch("/api/support", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ name: "Admin Test", email: "admin@example.com", subject: "Health check", message: "Checking /api/support delivery status." })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        box.className = r.ok ? "alert alert-success" : "alert alert-warning";
+        box.innerHTML = "<strong>HTTP " + r.status + ":</strong> " + esc(d.message || d.error || "Response received.");
+      });
+    }).catch(function () {
+      box.className = "alert alert-error";
+      box.textContent = "Could not reach /api/support.";
+    });
+  });
+
+  function loadAdminBackend() {
+    fetch("/api/admin_manage", { credentials: "same-origin", headers: { "Accept": "application/json" } })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, data: d }; }); })
+      .then(function (res) {
+        var banner = document.getElementById("admin-users-banner");
+        var usersTbody = document.getElementById("admin-users-tbody");
+        var ticketsTbody = document.getElementById("admin-tickets-tbody");
+        if (!res.ok || !res.data) return;
+        var d = res.data;
+        var badge = document.getElementById("admin-session-badge");
+        if (badge && d.sessionUser) badge.textContent = (d.sessionUser.email || "") + " (" + (d.sessionUser.role || "") + ")";
+        if (banner) {
+          if (d.sanityConfigured) {
+            banner.className = "alert alert-success mb-4";
+            banner.textContent = "Connected to Sanity.io: " + (d.counts.users || 0) + " users, " + (d.counts.tickets || 0) + " support tickets, " + (d.counts.specialists || 0) + " CMS centres.";
+          } else {
+            banner.className = "alert alert-warning mb-4";
+            banner.textContent = d.message || "Sanity.io credentials not configured on Vercel yet.";
+          }
+        }
+        if (usersTbody) {
+          var users = d.users || [];
+          usersTbody.innerHTML = users.length ? users.map(function (u) {
+            var isSusp = u.status === "suspended";
+            return "<tr>" +
+              "<td><strong>" + esc(u.displayName || u.email) + "</strong><br><span class=\"card-meta\">" + esc(u.email) + "</span></td>" +
+              "<td><select class=\"filter-select\" data-role-user=\"" + esc(u._id) + "\" style=\"width:auto;min-height:36px;padding:4px 8px\">" +
+                ["member", "support", "reviewer", "editor", "owner"].map(function (rl) {
+                  return "<option value=\"" + rl + "\"" + (u.role === rl ? " selected" : "") + ">" + rl + "</option>";
+                }).join("") +
+              "</select></td>" +
+              "<td><span class=\"badge " + (isSusp ? "badge-warning" : "badge-success") + "\">" + esc(u.status || "active") + "</span></td>" +
+              "<td>" + esc(u.lastLoginAt ? u.lastLoginAt.slice(0, 10) : "-") + "</td>" +
+              "<td><button type=\"button\" class=\"btn btn-secondary btn-sm\" data-toggle-user=\"" + esc(u._id) + "\" data-next-status=\"" + (isSusp ? "active" : "suspended") + "\">" + (isSusp ? "Activate" : "Suspend") + "</button></td>" +
+            "</tr>";
+          }).join("") : "<tr><td colspan=\"5\" class=\"card-meta\">No Sanity userAccount documents yet (or SANITY_PROJECT_ID not configured).</td></tr>";
+
+          usersTbody.querySelectorAll("[data-role-user]").forEach(function (sel) {
+            sel.addEventListener("change", function () {
+              fetch("/api/admin_manage", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ action: "update_user_role", userId: sel.getAttribute("data-role-user"), role: sel.value })
+              }).then(function () { loadAdminBackend(); });
+            });
+          });
+          usersTbody.querySelectorAll("[data-toggle-user]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              fetch("/api/admin_manage", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ action: "update_user_status", userId: btn.getAttribute("data-toggle-user"), status: btn.getAttribute("data-next-status") })
+              }).then(function () { loadAdminBackend(); });
+            });
+          });
+        }
+        if (ticketsTbody) {
+          var tix = d.tickets || [];
+          ticketsTbody.innerHTML = tix.length ? tix.map(function (t) {
+            return "<tr>" +
+              "<td><strong>" + esc(t.subject) + "</strong><br><span class=\"card-meta\">" + esc((t.message || "").slice(0, 120)) + "</span></td>" +
+              "<td>" + esc(t.name) + "<br><span class=\"card-meta\">" + esc(t.email) + "</span></td>" +
+              "<td><span class=\"chip\">" + esc(t.status || "new") + "</span></td>" +
+              "<td>" + esc(t.receivedAt ? t.receivedAt.slice(0, 10) : "-") + "</td>" +
+              "<td><select class=\"filter-select\" data-ticket-status=\"" + esc(t._id) + "\" style=\"width:auto;min-height:36px;padding:4px 8px\">" +
+                ["new", "in_progress", "resolved"].map(function (st) {
+                  return "<option value=\"" + st + "\"" + (t.status === st ? " selected" : "") + ">" + st + "</option>";
+                }).join("") +
+              "</select></td>" +
+            "</tr>";
+          }).join("") : "<tr><td colspan=\"5\" class=\"card-meta\">No support tickets in Sanity.io yet.</td></tr>";
+
+          ticketsTbody.querySelectorAll("[data-ticket-status]").forEach(function (sel) {
+            sel.addEventListener("change", function () {
+              fetch("/api/admin_manage", {
+                method: "POST",
+                credentials: "same-origin",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ action: "update_ticket_status", ticketId: sel.getAttribute("data-ticket-status"), status: sel.value })
+              }).then(function () { loadAdminBackend(); });
+            });
+          });
+        }
+      });
+  }
+
+  function renderEnvStatus(cfg) {
+    var tbody = document.getElementById("admin-env-status-tbody");
+    if (!tbody || !cfg) return;
+    var rows = [
+      ["SESSION_SECRET", "HMAC cookie signing key (24+ chars)", !!cfg.session],
+      ["SANITY_PROJECT_ID &amp; SANITY_API_TOKEN", "Sanity.io CMS, User Accounts &amp; Support Tickets", !!cfg.sanity],
+      ["ADMIN_ACCESS_PASSWORD", "Owner bootstrap login for Admin Console", !!cfg.adminBootstrap]
+    ];
+    tbody.innerHTML = rows.map(function (r) {
+      return "<tr><td><code>" + r[0] + "</code></td><td>" + r[1] + "</td><td>" +
+        (r[2] ? '<span class="badge badge-success">Configured</span>' : '<span class="status-pill-pending">Missing in Vercel Env</span>') + "</td></tr>";
+    }).join("");
+  }
+
+  function checkAdminGate() {
+    var gate = document.getElementById("admin-auth-gate");
+    var ws = document.getElementById("admin-workspace");
+    var statusBox = document.getElementById("admin-auth-status");
+    var reloadBtn = document.getElementById("admin-reload-all");
+    var logoutBtn = document.getElementById("admin-logout-btn");
+
+    fetch("/api/auth", { credentials: "same-origin", headers: { "Accept": "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (auth) {
+        renderEnvStatus(auth.configured || {});
+        var user = auth && auth.authenticated ? auth.user : null;
+        var isStaff = user && ["owner", "editor", "reviewer", "support"].indexOf(user.role) !== -1;
+        if (isStaff) {
+          if (gate) gate.hidden = true;
+          if (ws) ws.hidden = false;
+          if (reloadBtn) reloadBtn.hidden = false;
+          if (logoutBtn) logoutBtn.hidden = false;
+          loadAll();
+          loadAdminBackend();
+        } else {
+          if (gate) gate.hidden = false;
+          if (ws) ws.hidden = true;
+          if (reloadBtn) reloadBtn.hidden = true;
+          if (logoutBtn) logoutBtn.hidden = true;
+          if (statusBox) {
+            if (user) {
+              statusBox.className = "alert alert-warning";
+              statusBox.textContent = "Signed in as " + user.email + " (" + user.role + "), which is not a staff/owner role.";
+            } else if (auth.configured && (auth.configured.adminBootstrap || auth.configured.fullAuth)) {
+              statusBox.className = "alert alert-info";
+              statusBox.textContent = "Backend authentication is active. Please sign in to unlock the Admin Console.";
+            } else {
+              statusBox.className = "alert alert-warning";
+              statusBox.innerHTML = "<strong>Setup required:</strong> Add <code>SESSION_SECRET</code> and either <code>ADMIN_ACCESS_PASSWORD</code> or Sanity.io keys (<code>SANITY_PROJECT_ID</code>, <code>SANITY_API_TOKEN</code>) in Vercel Project Settings → Environment Variables to unlock admin sign-in.";
+            }
+          }
+        }
+      })
+      .catch(function () {
+        if (statusBox) {
+          statusBox.className = "alert alert-error";
+          statusBox.textContent = "Could not reach /api/auth.";
+        }
+      });
+  }
+
+  document.getElementById("admin-login-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var fd = new FormData(e.target);
+    var statusBox = document.getElementById("admin-auth-status");
+    fetch("/api/auth", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        action: "login",
+        email: String(fd.get("email") || "").trim(),
+        password: String(fd.get("password") || "")
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (res.ok && res.data && res.data.authenticated) {
+          e.target.reset();
+          checkAdminGate();
+        } else {
+          statusBox.className = "alert alert-error";
+          statusBox.textContent = (res.data && res.data.message) || "Sign-in failed.";
+        }
+      });
+  });
+
+  document.getElementById("admin-logout-btn").addEventListener("click", function () {
+    fetch("/api/auth", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: "logout" })
+    }).then(function () { checkAdminGate(); });
+  });
+
+  var cuForm = document.getElementById("admin-create-user-form");
+  if (cuForm) {
+    cuForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fd = new FormData(e.target);
+      fetch("/api/admin_manage", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "create_user",
+          email: String(fd.get("email") || "").trim(),
+          displayName: String(fd.get("displayName") || "").trim(),
+          password: String(fd.get("password") || ""),
+          role: String(fd.get("role") || "member")
+        })
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d.ok) {
+          e.target.reset();
+          loadAdminBackend();
+        } else if (window.RPBL && window.RPBL.announce) {
+          window.RPBL.announce(d.message || "Could not create user.");
+        }
+      });
+    });
+  }
+
+  checkAdminGate();
+})();
+</script>
+</body>
+</html>

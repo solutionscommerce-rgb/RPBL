@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Watch | RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RP Beyond">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Watch educational videos about Retinitis Pigmentosa from the RP Beyond Limits YouTube channel.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css?v=34">
+<style>
+  .video-hero {
+    background: linear-gradient(135deg, #0d1452 0%, #1a237e 60%, #0d3a6e 100%);
+    padding: var(--sp-6) 0 var(--sp-5);
+    color: #fff;
+  }
+  .video-player-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto var(--sp-5);
+    aspect-ratio: 16/9;
+    background: #000;
+    border-radius: var(--r-lg);
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  }
+  .video-player-wrap iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+  }
+  .video-meta {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .video-actions {
+    display: flex;
+    gap: var(--sp-3);
+    flex-wrap: wrap;
+    margin-top: var(--sp-4);
+  }
+  .video-not-found {
+    text-align: center;
+    padding: var(--sp-8) var(--sp-4);
+  }
+  .video-not-found .big-icon {
+    font-size: 3rem;
+    margin-bottom: var(--sp-3);
+  }
+  .related-section {
+    margin-top: var(--sp-7);
+    padding-top: var(--sp-5);
+    border-top: 1px solid var(--border);
+  }
+  @media (max-width: 640px) {
+    .video-hero {
+      padding: var(--sp-4) 0;
+    }
+    .video-player-wrap {
+      border-radius: var(--r-md);
+      margin-bottom: var(--sp-4);
+    }
+    .video-actions .btn {
+      flex: 1 1 100%;
+      justify-content: center;
+    }
+  }
+</style>
+<link rel="stylesheet" href="/assets/css/mobile-access.css?v=34">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="header-row-main">
+    <div class="container">
+      <a class="brand" href="/" aria-label="RP Beyond Limits home">
+        <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+        <span>RP BEYOND LIMITS</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="/settings/" aria-label="Accessibility settings" title="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="header-row-a11y" role="region" aria-label="Accessibility and vision controls">
+    <div class="container">
+      <span class="a11y-bar-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Vision Controls</span>
+      <div class="a11y-bar-controls">
+        <button type="button" class="a11y-pill" name="theme" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="a11y-label-full">Dark Mode</span><span class="a11y-label-short">Dark</span></button>
+        <button type="button" class="a11y-pill" name="textSize" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Toggle larger text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg><span class="a11y-label-full">Text Size</span><span class="a11y-label-short">Text +</span></button>
+        <button type="button" class="a11y-pill" name="contrast" data-a11y-toggle="contrast" data-a11y-value="high" aria-label="Toggle high contrast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg><span class="a11y-label-full">High Contrast</span><span class="a11y-label-short">Contrast</span></button>
+        <button type="button" class="a11y-pill" name="invert" data-a11y-toggle="invert" data-a11y-value="smart" aria-label="Toggle smart colour inversion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg><span class="a11y-label-full">Smart Invert</span><span class="a11y-label-short">Invert</span></button>
+      <button type="button" class="a11y-pill" data-tts-trigger aria-expanded="false" aria-controls="rpbl-tts-panel" aria-label="Read Aloud Off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="a11y-label-full">Read Aloud Off</span><span class="a11y-label-short">Read Off</span></button></div>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Today</a></li><li><a href="/treatments/">Treatments</a></li><li><a href="/discover/trials/">Trials</a></li><li><a href="/eligibility/">Eligibility</a></li><li><a href="/learn/">Learn</a></li><li><a href="/discover/">Find specialists</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/tools/">Daily Living Tools</a></li><li><a href="/saved/">Saved pages</a></li><li><a href="/organize/">Profile</a></li><li><a href="/settings/">Accessibility settings</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li><li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li></ul></div>
+
+<main id="main">
+
+<section class="video-hero" id="video-hero">
+  <div class="container">
+    <nav aria-label="Breadcrumb" style="margin-bottom:var(--sp-4)">
+      <a href="/learn/" style="color:rgba(255,255,255,0.75);font-size:0.9rem">Back to Learning Centre</a>
+    </nav>
+    <div id="video-title-area" style="margin-bottom:var(--sp-4)">
+      <h1 id="video-title" style="color:#fff;font-size:clamp(1.3rem,4vw,2rem);line-height:1.3;margin-bottom:var(--sp-2)">RP Beyond Limits: Video</h1>
+      <p id="video-description" style="color:rgba(255,255,255,0.8);max-width:65ch;margin:0"></p>
+    </div>
+  </div>
+</section>
+
+<section class="container" style="padding-top:var(--sp-6)">
+  <div id="video-player-area">
+    <div class="state" style="text-align:center;padding:var(--sp-8) 0">
+      <div class="spinner"></div>
+      <h3>Loading video...</h3>
+    </div>
+  </div>
+
+  <div class="related-section" id="related-videos-section" hidden>
+    <div class="section-header">
+      <h2>More videos</h2>
+      <a href="/learn/" class="btn btn-ghost">All videos</a>
+    </div>
+    <div class="card-grid" id="related-videos"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+<div class="container"><aside class="noncommercial-policy" aria-label="Noncommercial treatment policy"><p>RP Beyond Limits is not for commercial purpose. We do not take sponsored placements or affiliate commissions.</p><a href="/about/transparency/">How we make money: We don’t from treatments · How we choose Top 10</a></aside></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>RP Beyond Limits</h4>
+        <p style="color:rgba(255,255,255,0.75);font-size:0.9rem">A global directory of Retinitis Pigmentosa specialists, clinical trials, and practical accessibility tools for people with low vision.</p>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem">© 2026 RP Beyond Limits.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/today/">Today</a></li>
+          <li><a href="/discover/">Search Specialists</a></li>
+          <li><a href="/discover/trials/">Treatments &amp; Clinical Trials</a></li>
+          <li><a href="/learn/">Learn</a></li>
+          <li><a href="/top-picks/">Top Picks</a></li>
+          <li><a href="/tools/">Daily Living Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account &amp; Support</h4>
+        <ul>
+          <li><a href="/organize/">Profile</a></li>
+          <li><a href="/settings/">Accessibility Settings</a></li>
+          <li><a href="/about/contact/">Help &amp; Contact</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/about/privacy/">Privacy</a></li>
+          <li><a href="/about/accessibility/">Accessibility Statement</a></li>
+          <li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li>
+          <li><a href="/admin/">Admin Console</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;margin-top:var(--sp-5)">Listing is informational only. It does not imply endorsement or treatment recommendation. Always verify details directly with the provider.</p>
+  </div>
+</footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
+<script src="/assets/js/source-policy.js?v=34" defer></script>
+<script src="/assets/js/touch-reader.js?v=34" defer></script>
+<script src="/assets/js/offline-pages.js?v=34" defer></script>
+<script src="/assets/js/app.js?v=34" defer></script>
+<script>
+(function () {
+  "use strict";
+
+  function esc(s) {
+    if (!s) return "";
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function getVideoId() {
+    return new URLSearchParams(window.location.search).get("v") || "";
+  }
+  function getLessonId() {
+    return new URLSearchParams(window.location.search).get("lesson") || "";
+  }
+
+  function renderNativeLesson(lesson) {
+    var area = document.getElementById("video-player-area");
+    var titleEl = document.getElementById("video-title");
+    var descEl = document.getElementById("video-description");
+    if (!lesson || lesson.status !== "published" || !lesson.video_url) {
+      titleEl.textContent = lesson ? lesson.title : "Lesson not yet published";
+      descEl.textContent = lesson ? (lesson.summary || "") : "";
+      area.innerHTML =
+        '<div class="alert alert-warning" style="max-width:760px;margin:0 auto">' +
+          '<span class="status-pill-pending">Video asset pending</span>' +
+          '<h2 style="margin-top:var(--sp-3)">This lesson is not available for playback yet</h2>' +
+          '<p>' + esc(lesson && lesson.missing_input ? lesson.missing_input : "Original video file, captions, and transcript are still pending.") + '</p>' +
+          '<a class="btn btn-primary" href="/learn/">← Back to Learning Centre</a>' +
+        '</div>';
+      return;
+    }
+    document.title = lesson.title + " | RP Beyond Limits";
+    titleEl.textContent = lesson.title;
+    descEl.textContent = (lesson.summary || "") + (lesson.os_device_version ? " (" + lesson.os_device_version + ")" : "");
+    area.innerHTML =
+      '<div class="video-player-wrap">' +
+        '<video id="in-app-video" controls playsinline preload="metadata" style="width:100%;height:100%;display:block;background:#000">' +
+          '<source src="' + esc(lesson.video_url) + '">' +
+          (lesson.captions_vtt_url ? '<track kind="captions" src="' + esc(lesson.captions_vtt_url) + '" srclang="en" label="English" default>' : '') +
+          'Your browser does not support in-app video playback.' +
+        '</video>' +
+      '</div>' +
+      '<div class="video-meta">' +
+        '<div class="video-actions" style="align-items:center">' +
+          '<label for="playback-speed" style="font-weight:600">Playback speed:</label>' +
+          '<select id="playback-speed" class="filter-select" style="width:auto">' +
+            '<option value="0.75">0.75x</option><option value="1" selected>1x (Normal)</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option>' +
+          '</select>' +
+          '<a class="btn btn-secondary" href="/learn/">← Back to Learning Centre</a>' +
+        '</div>' +
+        (lesson.transcript ? '<details class="card mt-4"><summary style="font-weight:700;cursor:pointer">Read full transcript</summary><div style="margin-top:var(--sp-3);white-space:pre-wrap">' + esc(lesson.transcript) + '</div></details>' : '<p class="card-meta mt-4">Transcript will appear here once supplied with the lesson.</p>') +
+      '</div>';
+    var vid = document.getElementById("in-app-video");
+    var spd = document.getElementById("playback-speed");
+    if (vid && spd) {
+      spd.addEventListener("change", function () { vid.playbackRate = parseFloat(spd.value) || 1; });
+    }
+  }
+
+  function isValidYouTubeId(id) {
+    return /^[A-Za-z0-9_\-]{11}$/.test(id);
+  }
+
+  function renderPlayer(videoId, videoData) {
+    var area = document.getElementById("video-player-area");
+    var titleEl = document.getElementById("video-title");
+    var descEl = document.getElementById("video-description");
+
+    var title = (videoData && videoData.title) ? videoData.title : "RP Beyond Limits Video";
+    var description = (videoData && videoData.description) ? videoData.description : "";
+    var ytUrl = (videoData && videoData.url) ? videoData.url : "https://www.youtube.com/watch?v=" + videoId;
+
+    document.title = title + " | RP Beyond Limits";
+    titleEl.textContent = title;
+    descEl.textContent = description;
+
+    var metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", description || title);
+
+    var embedUrl = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId);
+    var dateStr = (videoData && videoData.published_at)
+      ? new Date(videoData.published_at).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" })
+      : "";
+
+    area.innerHTML =
+      '<div class="video-player-wrap">' +
+        '<iframe src="' + esc(embedUrl) + '?autoplay=1&amp;rel=0&amp;modestbranding=1"' +
+        ' title="' + esc(title) + '"' +
+        ' allow="autoplay; encrypted-media; picture-in-picture; fullscreen"' +
+        ' allowfullscreen></iframe>' +
+      '</div>' +
+      '<div class="video-meta">' +
+        (dateStr ? '<p class="card-meta" style="margin-bottom:var(--sp-3)">Published ' + esc(dateStr) + '</p>' : "") +
+        '<div class="video-actions">' +
+          '<a class="btn btn-primary" href="' + esc(ytUrl) + '" target="_blank" rel="noopener" id="watch-yt-btn">Watch on YouTube</a>' +
+          '<a class="btn btn-ghost" href="/learn/" id="back-learn-btn">More videos</a>' +
+        '</div>' +
+      '</div>';
+  }
+
+  function renderNotFound() {
+    var area = document.getElementById("video-player-area");
+    var titleEl = document.getElementById("video-title");
+    document.title = "Video not found | RP Beyond Limits";
+    titleEl.textContent = "Video not found";
+    area.innerHTML =
+      '<div class="video-not-found">' +
+        '<div class="big-icon">&#128250;</div>' +
+        '<h2>Video not found</h2>' +
+        '<p>We could not find this video. It may have been removed or the link may be incorrect.</p>' +
+        '<div class="video-actions" style="justify-content:center">' +
+          '<a class="btn btn-primary" href="/learn/" id="learn-back-btn">Back to Learning Centre</a>' +
+          '<a class="btn btn-secondary" href="https://www.youtube.com/@RPBeyondLimits" target="_blank" rel="noopener" id="channel-btn">Open YouTube channel</a>' +
+        '</div>' +
+      '</div>';
+  }
+
+  function renderRelated(allVideos, currentId) {
+    var section = document.getElementById("related-videos-section");
+    var grid = document.getElementById("related-videos");
+    if (!section || !grid) return;
+
+    var related = allVideos.filter(function (v) {
+      return v.youtube_id !== currentId;
+    }).slice(0, 6);
+
+    if (related.length === 0) return;
+
+    grid.innerHTML = related.map(function (v) {
+      var thumb = v.thumbnail || ("https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube_id) + "/hqdefault.jpg");
+      return '<a class="card" href="/learn/video/?v=' + encodeURIComponent(v.youtube_id) + '" style="text-decoration:none;color:inherit" id="related-' + esc(v.youtube_id) + '">' +
+        '<div style="aspect-ratio:16/9;overflow:hidden;border-radius:var(--r-md);background:var(--surface-2);margin-bottom:var(--sp-3)">' +
+          '<img src="' + esc(thumb) + '" alt="' + esc(v.title) + '" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">' +
+        '</div>' +
+        '<h3 style="font-size:1rem;line-height:1.35;margin:0 0 var(--sp-1)">' + esc(v.title) + '</h3>' +
+        (v.video_type ? '<span class="chip" style="font-size:0.78rem">' + esc(v.video_type) + '</span>' : "") +
+      '</a>';
+    }).join("");
+
+    section.hidden = false;
+  }
+
+  function init() {
+    var lessonId = getLessonId();
+    if (lessonId) {
+      fetch("/assets/data/learning_catalog.json", { headers: { "Accept": "application/json" } })
+        .then(function (r) { return r.json(); })
+        .then(function (cat) {
+          var found = (cat.lessons || []).find(function (l) { return l.id === lessonId; });
+          renderNativeLesson(found || null);
+        })
+        .catch(function () { renderNativeLesson(null); });
+      return;
+    }
+
+    var videoId = getVideoId();
+
+    if (!videoId || !isValidYouTubeId(videoId)) {
+      renderNotFound();
+      return;
+    }
+
+    function loadVideoData() {
+      return fetch("/api/featured_videos", { headers: { "Accept": "application/json" } })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+        .catch(function () {
+          return fetch("/assets/data/videos.json", { headers: { "Accept": "application/json" } })
+            .then(function (r) { return r.ok ? r.json() : { items: [] }; });
+        });
+    }
+
+    loadVideoData()
+      .then(function (data) {
+        var allVideos = (data && data.items) ? data.items : [];
+        var videoData = null;
+        for (var i = 0; i < allVideos.length; i++) {
+          if (allVideos[i].youtube_id === videoId) { videoData = allVideos[i]; break; }
+        }
+        renderPlayer(videoId, videoData);
+        renderRelated(allVideos, videoId);
+      })
+      .catch(function () {
+        renderPlayer(videoId, null);
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>

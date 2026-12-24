@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RP Beyond Limits">
+  <rect width="64" height="64" rx="12" fill="#1a237e"/>
+  <ellipse cx="32" cy="28" rx="18" ry="10" fill="#fff"/>
+  <circle cx="32" cy="28" r="5" fill="#1a237e"/>
+  <path d="M 8 50 Q 32 70 56 38" stroke="#c9a227" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M 6 60 Q 32 80 60 48" stroke="#c9a227" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <polygon points="52,16 54,22 60,22 55,26 57,32 52,28 47,32 49,26 44,22 50,22" fill="#c9a227"/>
+</svg>

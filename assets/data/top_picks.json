@@ -1,0 +1,343 @@
+{
+  "version": "1.1",
+  "updated_at": "2026-12-14",
+  "disclaimer": "RP Beyond Limits does not hold stock, process checkout, or share your health data with sellers. Links open official manufacturer or specialist low-vision marketplaces in a new tab where you can verify live pricing, regional shipping, and return policies.",
+  "categories": [
+    {
+      "id": "all",
+      "label": "All Top Picks (18)"
+    },
+    {
+      "id": "mobility",
+      "label": "Mobility (3)"
+    },
+    {
+      "id": "glare-lighting",
+      "label": "Glare & Lighting (3)"
+    },
+    {
+      "id": "magnification",
+      "label": "Magnification (3)"
+    },
+    {
+      "id": "home-daily",
+      "label": "Home & Daily Tasks (3)"
+    },
+    {
+      "id": "free-apps",
+      "label": "Free Assistive Apps (3)"
+    },
+    {
+      "id": "marketplaces",
+      "label": "Specialist Marketplaces (3)"
+    }
+  ],
+  "items": [
+    {
+      "id": "ambutech-folding-cane",
+      "name": "Ambutech Folding White Mobility Cane",
+      "category": "mobility",
+      "icon": "cane",
+      "accent": "#1a237e",
+      "tagline": "Lightweight graphite and aluminum folding mobility canes with interchangeable roller, ceramic, and marshmallow tips.",
+      "rp_benefit": "Widely recommended by Orientation and Mobility (O&M) specialists and low-vision communities for reducing wrist fatigue and preventing trip hazards in dim light or narrow peripheral fields.",
+      "region_note": "Available internationally via Ambutech and authorised low-vision distributors (US, Canada, UK, EU, Australia).",
+      "pricing_note": "Typically $30 to $65 depending on shaft material and tip; verify current price on the official store.",
+      "links": [
+        {
+          "label": "Ambutech Official Store",
+          "url": "https://ambutech.com/"
+        }
+      ]
+    },
+    {
+      "id": "wewalk-smart-cane-2",
+      "name": "WeWALK Smart Cane 2",
+      "category": "mobility",
+      "icon": "smartcane",
+      "accent": "#0d47a1",
+      "tagline": "Smart mobility handle paired with an Ambutech graphite shaft, ultrasonic head-level obstacle detection, and tactile voice navigation.",
+      "rp_benefit": "Praised in AppleVis and blind-community reviews for detecting overhead obstacles like low tree branches and street signs that ground canes miss, plus hands-free turn-by-turn transit guidance.",
+      "region_note": "Ships internationally from WeWALK (US, UK, EU, and global regions).",
+      "pricing_note": "Premium assistive device (higher cost than a standard cane); check live pricing and funding options on WeWALK.",
+      "links": [
+        {
+          "label": "WeWALK Official Site",
+          "url": "https://wewalk.io/"
+        }
+      ]
+    },
+    {
+      "id": "nfb-free-white-cane",
+      "name": "NFB Free White Cane Program",
+      "category": "mobility",
+      "icon": "cane",
+      "accent": "#1b5e20",
+      "tagline": "Durable fiberglass straight and folding white canes provided at no cost to blind and low-vision residents in the United States.",
+      "rp_benefit": "Consistently top-rated in community reviews as a sturdy, no-cost primary or backup mobility cane for anyone adjusting to night blindness or progressive peripheral vision loss.",
+      "region_note": "Free for eligible US residents through the National Federation of the Blind Tools for Independence program.",
+      "pricing_note": "Free for qualifying US applicants; check eligibility and delivery details directly with NFB.",
+      "links": [
+        {
+          "label": "NFB Tools for Independence",
+          "url": "https://nfb.org/programs-services/tools-for-independence"
+        }
+      ]
+    },
+    {
+      "id": "noir-insight-glare-filters",
+      "name": "NoIR InSight Low Vision Glare Filter Sunglasses",
+      "category": "glare-lighting",
+      "icon": "glasses",
+      "accent": "#b45309",
+      "tagline": "Medical-grade absorptive filter eyewear engineered to block specific blue and UV wavelengths and reduce harsh photophobia.",
+      "rp_benefit": "Clinical gold standard used by low-vision optometrists for Retinitis Pigmentosa; helps shorten dark-to-light adaptation time and sharpen contrast outdoors without over-darkening.",
+      "region_note": "Ships in the US and internationally through NoIR and authorised eye-care clinics.",
+      "pricing_note": "Check tint options (amber, plum, orange, grey) and live pricing directly on NoIR InSight.",
+      "links": [
+        {
+          "label": "NoIR InSight Official",
+          "url": "https://www.noirinsight.com/"
+        }
+      ]
+    },
+    {
+      "id": "cocoons-low-vision-fitovers",
+      "name": "Cocoons Low Vision Fitover Filter Sunglasses",
+      "category": "glare-lighting",
+      "icon": "glasses",
+      "accent": "#92400e",
+      "tagline": "Wrap-around ballistic nylon fitover sunglasses with top and side shields designed to wear comfortably over prescription glasses.",
+      "rp_benefit": "Highly reviewed by RP patients for blocking stray peripheral glare from above and the sides, with adjustable Flex2Fit temples and contrast-boosting filter tints.",
+      "region_note": "Available across North America, Europe, and international optical distributors.",
+      "pricing_note": "Verify frame sizing over your prescription glasses and current pricing on Cocoons.",
+      "links": [
+        {
+          "label": "Cocoons Official Site",
+          "url": "https://cocoons.com/"
+        }
+      ]
+    },
+    {
+      "id": "ottlite-clearsun-task-lamps",
+      "name": "OttLite ClearSun Low-Glare LED Desk & Task Lamps",
+      "category": "glare-lighting",
+      "icon": "lamp",
+      "accent": "#0f766e",
+      "tagline": "High-CRI (95+) balanced-spectrum LED reading and task lamps with flexible necks and multi-level touch dimming.",
+      "rp_benefit": "Frequently recommended in low-vision reading reviews for boosting text contrast on paper and crafts while minimising flicker and harsh overhead glare.",
+      "region_note": "Widely available in North America and internationally via OttLite and authorised retailers.",
+      "pricing_note": "Desk and clamp models span budget to mid-range; check current models on OttLite.",
+      "links": [
+        {
+          "label": "OttLite Official Store",
+          "url": "https://ottlite.com/"
+        }
+      ]
+    },
+    {
+      "id": "eschenbach-mobilux-led",
+      "name": "Eschenbach Mobilux LED Pocket Magnifier",
+      "category": "magnification",
+      "icon": "magnifier",
+      "accent": "#1e3a8a",
+      "tagline": "German-engineered optical handheld magnifier with built-in bright LED illumination and snap-on warm or cool light filters.",
+      "rp_benefit": "Top-reviewed optical pocket magnifier for crisp, distortion-free spot reading of medication labels, receipts, and menus without needing to charge a screen.",
+      "region_note": "Available globally through Eschenbach Vision and regional low-vision clinics.",
+      "pricing_note": "Varies by magnification power (3x to 12.5x); confirm best power with your low-vision optometrist.",
+      "links": [
+        {
+          "label": "Eschenbach Vision Official",
+          "url": "https://www.eschenbach-vision.com/"
+        }
+      ]
+    },
+    {
+      "id": "freedom-scientific-ruby",
+      "name": "Freedom Scientific RUBY Handheld Video Magnifier",
+      "category": "magnification",
+      "icon": "magnifier",
+      "accent": "#1d4ed8",
+      "tagline": "Portable electronic video magnifier with large tactile colour-coded buttons, flip-out handle, freeze-frame, and high-contrast reading modes.",
+      "rp_benefit": "Consistently rated the easiest handheld video magnifier in low-vision reviews thanks to physical tactile controls and crisp inverted high-contrast text (yellow on black or white on black).",
+      "region_note": "Available across the US, UK, Canada, Europe, and global Freedom Scientific distributors.",
+      "pricing_note": "Mid-to-high assistive tech investment; check local rehabilitation grants, VA/charity schemes, or refurbished stock.",
+      "links": [
+        {
+          "label": "Freedom Scientific RUBY",
+          "url": "https://www.freedomscientific.com/products/lowvision/ruby/"
+        }
+      ]
+    },
+    {
+      "id": "humanware-explore-5",
+      "name": "HumanWare Explore 5 Handheld Video Magnifier",
+      "category": "magnification",
+      "icon": "magnifier",
+      "accent": "#312e81",
+      "tagline": "Pocket-sized 5-inch HD electronic magnifier with crisp near and distance viewing, built-in folding stand, and customizable contrast palettes.",
+      "rp_benefit": "Praised in low-vision community reviews for combining pocket portability with sharp HD text magnification and high-contrast colour modes for menus, mail, and signs.",
+      "region_note": "Sold internationally via HumanWare and certified low-vision distributors.",
+      "pricing_note": "Check current regional pricing and rehabilitation funding eligibility on HumanWare.",
+      "links": [
+        {
+          "label": "HumanWare Official Site",
+          "url": "https://www.humanware.com/"
+        }
+      ]
+    },
+    {
+      "id": "rnib-penfriend-3",
+      "name": "RNIB PenFriend 3 Audio Labeller",
+      "category": "home-daily",
+      "icon": "dots",
+      "accent": "#6d28d9",
+      "tagline": "Handheld voice-recording pen that reads back your own audio notes whenever you touch its self-adhesive tactile labels.",
+      "rp_benefit": "Top-reviewed independent living aid for labelling pantry tins, spice jars, medicine boxes, and clothing colours by voice when contrast and small print become hard to read.",
+      "region_note": "Available via RNIB Shop (UK and international shipping) and US low-vision retailers.",
+      "pricing_note": "Check current starter kit price and extra label packs on RNIB Shop or LS&S.",
+      "links": [
+        {
+          "label": "RNIB Shop (PenFriend)",
+          "url": "https://shop.rnib.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "reizen-talking-watches",
+      "name": "Reizen Talking & Atomic Watches",
+      "category": "home-daily",
+      "icon": "watch",
+      "accent": "#4338ca",
+      "tagline": "Clear one-button voice-announced time and date watches, including atomic self-setting and high-contrast dial models.",
+      "rp_benefit": "Reliably reviewed for quick, eyes-free time checks in dark rooms or outdoors when glare or night blindness makes standard watch faces unreadable.",
+      "region_note": "Available via US and UK specialist low-vision retailers.",
+      "pricing_note": "Affordable everyday aid; verify current styles and shipping directly with the seller.",
+      "links": [],
+      "source_note": "Direct manufacturer source pending verification. No product purchase link is published."
+    },
+    {
+      "id": "tactile-bump-dots",
+      "name": "High-Visibility Tactile Bump Dots",
+      "category": "home-daily",
+      "icon": "dots",
+      "accent": "#7c3aed",
+      "tagline": "Self-adhesive raised silicone dots in bright contrasting colours (yellow, orange, black, white) for marking everyday controls.",
+      "rp_benefit": "One of the highest-rated low-cost home adaptations for marking microwave start keys, stove dials, washing machines, and remotes by touch in dim lighting.",
+      "region_note": "Inexpensive and widely stocked by RNIB Shop, LS&S, and MaxiAids worldwide.",
+      "pricing_note": "Typically under $10 per multi-pack; verify current pack sizes on specialist stores.",
+      "links": [
+        {
+          "label": "RNIB Shop",
+          "url": "https://shop.rnib.org.uk/"
+        },
+        {
+          "label": "LS&S Tactile Markers",
+          "url": "https://lssproducts.com/"
+        }
+      ]
+    },
+    {
+      "id": "be-my-eyes",
+      "name": "Be My Eyes (with Be My AI)",
+      "category": "free-apps",
+      "icon": "app",
+      "accent": "#0369a1",
+      "tagline": "Free iOS and Android app connecting you to sighted volunteers on live video or instant AI photo descriptions.",
+      "rp_benefit": "Consistently ranked a top essential app by RP users for navigating dimly lit spaces, reading expiry dates, checking thermostat screens, or getting real-time human help.",
+      "region_note": "Free worldwide on iOS and Android in over 180 languages.",
+      "pricing_note": "Free to download and use.",
+      "links": [
+        {
+          "label": "Be My Eyes Official",
+          "url": "https://www.bemyeyes.com/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-seeing-ai",
+      "name": "Microsoft Seeing AI",
+      "category": "free-apps",
+      "icon": "app",
+      "accent": "#0284c7",
+      "tagline": "Free talking camera app for iOS and Android that reads short text, full documents, product barcodes, currency, colours, and scenes.",
+      "rp_benefit": "Widely praised in low-vision reviews for instant document reading, automatic flashlight support in dim rooms, and scene narration that helps compensate for tunnel vision.",
+      "region_note": "Free worldwide on iOS and Android.",
+      "pricing_note": "Free with no subscription required.",
+      "links": [
+        {
+          "label": "Microsoft Seeing AI Official",
+          "url": "https://www.seeingai.com/"
+        }
+      ]
+    },
+    {
+      "id": "google-lookout",
+      "name": "Google Lookout (Android)",
+      "category": "free-apps",
+      "icon": "app",
+      "accent": "#047857",
+      "tagline": "Free official Google accessibility app for Android offering Text, Documents, Food Labels, Currency, Images, and Explore modes.",
+      "rp_benefit": "Highly rated by Android users with RP for fast, ad-free label reading and Explore mode, which speaks out nearby objects to help offset narrowed peripheral vision.",
+      "region_note": "Free worldwide on Android via Google Play.",
+      "pricing_note": "Free with no ads or paywalls.",
+      "links": [
+        {
+          "label": "Google Play (Lookout)",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal"
+        }
+      ]
+    },
+    {
+      "id": "rnib-shop-uk",
+      "name": "RNIB Shop (UK Specialist Marketplace)",
+      "category": "marketplaces",
+      "icon": "store",
+      "accent": "#1e40af",
+      "tagline": "Official online store of the Royal National Institute of Blind People offering vetted canes, lighting, talking kitchen aids, and magnifiers.",
+      "rp_benefit": "Trusted UK charity marketplace with VAT-exempt pricing options for eligible UK residents and clear accessibility product descriptions.",
+      "region_note": "UK primary store with international shipping options on many items.",
+      "pricing_note": "Browse live product prices and UK VAT-relief eligibility directly on RNIB Shop.",
+      "links": [
+        {
+          "label": "Visit RNIB Shop",
+          "url": "https://shop.rnib.org.uk/"
+        }
+      ]
+    },
+    {
+      "id": "lss-products-us",
+      "name": "LS&S: Learning, Sight & Sound (US Marketplace)",
+      "category": "marketplaces",
+      "icon": "store",
+      "accent": "#1e3a8a",
+      "tagline": "Long-standing US low-vision and hearing specialist retailer stocking magnifiers, filter eyewear, talking clocks, and tactile home aids.",
+      "rp_benefit": "Well-reviewed North American one-stop catalog for comparing verified low-vision aids, glare filters, and daily living tools.",
+      "region_note": "US-based retailer shipping across North America and selected international destinations.",
+      "pricing_note": "Check current catalog pricing and shipping directly on LS&S.",
+      "links": [
+        {
+          "label": "Visit LS&S Products",
+          "url": "https://lssproducts.com/"
+        }
+      ]
+    },
+    {
+      "id": "maxiaids-global",
+      "name": "MaxiAids (Global Low-Vision Marketplace)",
+      "category": "marketplaces",
+      "icon": "store",
+      "accent": "#172554",
+      "tagline": "Extensive assistive-technology catalog covering Ambutech canes, talking watches, tactile kitchen tools, lighting, and magnifiers.",
+      "rp_benefit": "Widely used by O&M specialists and patients to compare everyday low-vision adaptations across multiple price tiers.",
+      "region_note": "US-based with worldwide shipping options.",
+      "pricing_note": "Verify current item prices and international shipping rates directly on MaxiAids.",
+      "links": [
+        {
+          "label": "Visit MaxiAids",
+          "url": "https://www.maxiaids.com/"
+        }
+      ]
+    }
+  ]
+}

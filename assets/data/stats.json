@@ -1,0 +1,47 @@
+{
+  "directory_count": 762,
+  "countries_count": 161,
+  "clinical_trials_count": 275,
+  "trial_sites_count": 927,
+  "regions": [
+    {
+      "name": "Africa",
+      "count": 108
+    },
+    {
+      "name": "Americas",
+      "count": 136
+    },
+    {
+      "name": "Asia",
+      "count": 212
+    },
+    {
+      "name": "Europe",
+      "count": 203
+    },
+    {
+      "name": "International",
+      "count": 1
+    },
+    {
+      "name": "North America",
+      "count": 37
+    },
+    {
+      "name": "Oceania",
+      "count": 65
+    }
+  ],
+  "generated_at": "2026-09-18T12:20:41",
+  "source": "Global RP Directory.xlsx",
+  "total_resources": 1242,
+  "total_countries": 161,
+  "verified_rp_centres": 498,
+  "directory_total": 1264,
+  "countries_total": 161,
+  "verified_rp_countries": 47,
+  "named_specialists_count": 56,
+  "centres_with_named_specialists": 35,
+  "patient_organisations_count": 64
+}

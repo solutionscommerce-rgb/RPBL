@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "editorial_owner": "Editorial owner to be assigned (reviewed before publication)",
+  "review_cadence": "Weekly checks plus prompt verified major updates",
+  "global_coverage_note": "This page does not represent complete global regulatory coverage. Always confirm local approval, availability, and individual eligibility with a qualified inherited retinal disease specialist.",
+  "approved_treatments": [
+    {
+      "id": "luxturna-rpe65",
+      "name": "Luxturna (voretigene neparvovec-rzyl)",
+      "gene_condition": "Confirmed biallelic RPE65 mutation-associated retinal dystrophy (including RPE65-associated RP / LCA)",
+      "status_label": "Approved in specific jurisdictions (e.g., US FDA 2017; EU EMA 2018)",
+      "eligibility": "Requires genetic confirmation of biallelic RPE65 mutations and sufficient viable retinal cells as determined by a treating retinal specialist. Only a small percentage of people with RP have biallelic RPE65 mutations.",
+      "sponsor_company": "Spark Therapeutics (US) / Novartis (outside US)",
+      "locations": "Designated certified ocular gene therapy treatment centres in countries where regulatory approval and reimbursement are established. Not available in all countries.",
+      "funding_disclosed": "Commercial gene therapy; public/insurer coverage varies widely by country and health plan.",
+      "results_and_limitations": "Clinical trials showed improved functional vision in low-light navigation (multi-luminance mobility testing) for eligible biallelic RPE65 patients. It does not apply to other RP genes, requires retinal surgery, and long-term durability continues to be monitored.",
+      "how_to_access": "1) Obtain clinical evaluation by an inherited retinal disease (IRD) specialist. 2) Complete accredited genetic testing confirming biallelic RPE65 mutations. 3) Request referral to a certified treatment centre. 4) Confirm country-specific insurance or national health coverage directly with the centre and payer.",
+      "centres_contacts": "Use the Find Specialists & Local Help directory to locate certified IRD centres in your country, or ask your ophthalmologist for an IRD genetics referral.",
+      "cost_coverage": "Country- and currency-specific out-of-pocket costs and national reimbursement rules change frequently and are not verified for every country here (unknowns explicit - confirm directly with your certified centre and insurer/health authority).",
+      "registry_links": [
+        {
+          "label": "FDA Approved Cellular & Gene Therapy Products (Luxturna)",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
+        },
+        {
+          "label": "EMA Luxturna EPAR",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna"
+        }
+      ],
+      "last_verified": "2026-11-24 (baseline regulatory facts; local country pricing/reimbursement pending editorial verification)"
+    }
+  ],
+  "awaiting_decision": [],
+  "latest_updates": [],
+  "drafts": [
+    {
+      "id": "mco-010-mogenry",
+      "name": "MCO-010 (sonpiretigene isteparvovec / Mogenry)",
+      "gene_condition": "Advanced Retinitis Pigmentosa (mutation-agnostic optogenetic therapy)",
+      "status_label": "FDA BLA accepted for review (awaiting regulatory decision; approval is not guaranteed)",
+      "eligibility": "Evaluated in adults with advanced RP in the Phase 2b/3 RESTORE and REMAIN studies. Final eligibility, if approved, is determined solely by the regulator and treating IRD specialist.",
+      "sponsor_company": "Nanoscope Therapeutics",
+      "locations": "United States (FDA BLA review) and Japan (priority review designation). Not commercially approved or available yet.",
+      "funding_disclosed": "Industry-sponsored clinical program (Nanoscope Therapeutics).",
+      "results_and_limitations": "Multi-year RESTORE/REMAIN follow-up reported visual acuity improvements in studied participants with a favourable safety profile. Regulatory review is ongoing and does not guarantee approval or local availability.",
+      "registry_links": [
+        {
+          "label": "ClinicalTrials.gov (NCT04945772)",
+          "url": "https://clinicaltrials.gov/study/NCT04945772"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "published": false,
+      "draft_reason": "Client must provide BLA filing date, named regulator, and official filing source. Prior acceptance claim is unverified."
+    }
+  ],
+  "draft_updates": [
+    {
+      "date": "2026-12-10",
+      "category": "Regulatory Review",
+      "headline": "FDA accepts BLA filing for MCO-010 (Mogenry) optogenetic therapy in advanced RP",
+      "significance": "The U.S. FDA accepted and filed Nanoscope Therapeutics' Biologics License Application for MCO-010, a mutation-agnostic optogenetic therapy for adults with advanced RP, with a regulatory decision anticipated in 2027. Awaiting review does not guarantee approval.",
+      "source_label": "ClinicalTrials.gov (NCT04945772)",
+      "source_url": "https://clinicaltrials.gov/study/NCT04945772",
+      "related_entry": "/discover/trials/detail/?nct=NCT04945772",
+      "related_label": "View trial details"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "Phase 3 Trial",
+      "headline": "OCU400 modifier gene therapy completes enrolment in Phase 3 liMeliGhT RP study",
+      "significance": "Ocugen's gene-agnostic Phase 3 liMeliGhT trial (NCT06388200) completed enrolment of 140 participants across more than 25 RP-associated gene mutations and is active (not recruiting). An adult Expanded Access Program (NCT06574997) is also listed on ClinicalTrials.gov.",
+      "source_label": "ClinicalTrials.gov (NCT06388200)",
+      "source_url": "https://clinicaltrials.gov/study/NCT06388200",
+      "related_entry": "/discover/trials/detail/?nct=NCT06388200",
+      "related_label": "View trial details"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "Phase 2/3 Trial",
+      "headline": "Laru-zova (AGTC-501) reports positive pivotal VISTA results for RPGR X-linked RP",
+      "significance": "Beacon Therapeutics announced that its pivotal Phase 2/3 VISTA study (NCT04850118) for RPGR-associated X-linked Retinitis Pigmentosa met its primary endpoint, supporting planned regulatory applications.",
+      "source_label": "ClinicalTrials.gov (NCT04850118)",
+      "source_url": "https://clinicaltrials.gov/study/NCT04850118",
+      "related_entry": "/discover/trials/detail/?nct=NCT04850118",
+      "related_label": "View trial details"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Credible RP News",
+      "headline": "Ongoing RP research, genetic testing updates, and oral neuroprotection trials",
+      "significance": "Track peer-reviewed Retinitis Pigmentosa breakthroughs, upcoming Phase 3 studies (including Nacuity NPI-001), and clinical research updates directly from Foundation Fighting Blindness and the U.S. National Eye Institute (NIH).",
+      "source_label": "Foundation Fighting Blindness News",
+      "source_url": "https://www.fightingblindness.org/news",
+      "secondary_label": "NIH National Eye Institute (RP)",
+      "secondary_url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinitis-pigmentosa",
+      "related_entry": "/discover/trials/",
+      "related_label": "Explore all 275 trials"
+    }
+  ]
+}

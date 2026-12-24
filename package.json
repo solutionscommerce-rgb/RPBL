@@ -1,0 +1,11 @@
+{
+  "name": "rp-beyond-limits",
+  "version": "1.0.0",
+  "description": "Global RP resource directory + accessibility hub + Clinical Trials Explorer",
+  "private": true,
+  "scripts": {
+    "test:today": "node scripts/test-today.js",
+    "test:accessibility": "node scripts/test-accessibility-pwa.js",
+    "test": "node scripts/test-today.js && node scripts/test-accessibility-pwa.js"
+  }
+}

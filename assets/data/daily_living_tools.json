@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "status": "awaiting_product_research_table",
+  "updated_at": "2026-11-24",
+  "editorial_policy": {
+    "target_physical_count": 10,
+    "target_digital_count": 10,
+    "excluded_items": [
+      "Rejected $739 magnifier (excluded per editorial review)"
+    ],
+    "commerce_policy": "RP Beyond Limits holds no stock and runs no checkout. Links go to official sellers or downloads. Sellers handle payment, delivery, and returns. Health-profile information is never sent to sellers.",
+    "affiliation_policy": "No affiliate links are active in this release. Any future affiliations will be clearly disclosed."
+  },
+  "physical_categories": [
+    "Mobility and Getting Around",
+    "Reading and Magnification",
+    "Lighting and Glare Control",
+    "Home and Daily Tasks",
+    "Technology and Wearables",
+    "Night Vision Aids"
+  ],
+  "physical_products": [],
+  "digital_tools": []
+}

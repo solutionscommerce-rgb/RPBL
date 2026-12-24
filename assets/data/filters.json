@@ -1,0 +1,3760 @@
+{
+  "countries": [
+    {
+      "name": "United States",
+      "count": 300
+    },
+    {
+      "name": "Germany",
+      "count": 100
+    },
+    {
+      "name": "United Kingdom",
+      "count": 78
+    },
+    {
+      "name": "Canada",
+      "count": 58
+    },
+    {
+      "name": "Australia",
+      "count": 57
+    },
+    {
+      "name": "India",
+      "count": 57
+    },
+    {
+      "name": "Pakistan",
+      "count": 53
+    },
+    {
+      "name": "South Africa",
+      "count": 52
+    },
+    {
+      "name": "Italy",
+      "count": 47
+    },
+    {
+      "name": "Bangladesh",
+      "count": 45
+    },
+    {
+      "name": "France",
+      "count": 35
+    },
+    {
+      "name": "Egypt",
+      "count": 34
+    },
+    {
+      "name": "China",
+      "count": 15
+    },
+    {
+      "name": "Netherlands",
+      "count": 14
+    },
+    {
+      "name": "Spain",
+      "count": 13
+    },
+    {
+      "name": "United Arab Emirates",
+      "count": 13
+    },
+    {
+      "name": "Brazil",
+      "count": 11
+    },
+    {
+      "name": "Switzerland",
+      "count": 11
+    },
+    {
+      "name": "Russia",
+      "count": 10
+    },
+    {
+      "name": "Belgium",
+      "count": 9
+    },
+    {
+      "name": "Denmark",
+      "count": 9
+    },
+    {
+      "name": "Israel",
+      "count": 9
+    },
+    {
+      "name": "Austria",
+      "count": 7
+    },
+    {
+      "name": "Türkiye",
+      "count": 7
+    },
+    {
+      "name": "Finland",
+      "count": 5
+    },
+    {
+      "name": "Ireland",
+      "count": 5
+    },
+    {
+      "name": "Japan",
+      "count": 5
+    },
+    {
+      "name": "Mexico",
+      "count": 5
+    },
+    {
+      "name": "Norway",
+      "count": 5
+    },
+    {
+      "name": "Poland",
+      "count": 5
+    },
+    {
+      "name": "Argentina",
+      "count": 4
+    },
+    {
+      "name": "Indonesia",
+      "count": 4
+    },
+    {
+      "name": "Nepal",
+      "count": 4
+    },
+    {
+      "name": "New Zealand",
+      "count": 4
+    },
+    {
+      "name": "South Korea",
+      "count": 4
+    },
+    {
+      "name": "Sweden",
+      "count": 4
+    },
+    {
+      "name": "Taiwan",
+      "count": 4
+    },
+    {
+      "name": "Colombia",
+      "count": 3
+    },
+    {
+      "name": "Czechia",
+      "count": 3
+    },
+    {
+      "name": "Estonia",
+      "count": 3
+    },
+    {
+      "name": "Hong Kong",
+      "count": 3
+    },
+    {
+      "name": "Hungary",
+      "count": 3
+    },
+    {
+      "name": "Nigeria",
+      "count": 3
+    },
+    {
+      "name": "Portugal",
+      "count": 3
+    },
+    {
+      "name": "Puerto Rico",
+      "count": 3
+    },
+    {
+      "name": "Singapore",
+      "count": 3
+    },
+    {
+      "name": "Thailand",
+      "count": 3
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "count": 2
+    },
+    {
+      "name": "Bhutan",
+      "count": 2
+    },
+    {
+      "name": "Bulgaria",
+      "count": 2
+    },
+    {
+      "name": "Fiji",
+      "count": 2
+    },
+    {
+      "name": "Iceland",
+      "count": 2
+    },
+    {
+      "name": "Iran",
+      "count": 2
+    },
+    {
+      "name": "Iraq",
+      "count": 2
+    },
+    {
+      "name": "Jordan",
+      "count": 2
+    },
+    {
+      "name": "Kenya",
+      "count": 2
+    },
+    {
+      "name": "Kyrgyzstan",
+      "count": 2
+    },
+    {
+      "name": "Lebanon",
+      "count": 2
+    },
+    {
+      "name": "Lithuania",
+      "count": 2
+    },
+    {
+      "name": "Malaysia",
+      "count": 2
+    },
+    {
+      "name": "Morocco",
+      "count": 2
+    },
+    {
+      "name": "Saudi Arabia",
+      "count": 2
+    },
+    {
+      "name": "Slovakia",
+      "count": 2
+    },
+    {
+      "name": "Slovenia",
+      "count": 2
+    },
+    {
+      "name": "Tajikistan",
+      "count": 2
+    },
+    {
+      "name": "Afghanistan",
+      "count": 1
+    },
+    {
+      "name": "Albania",
+      "count": 1
+    },
+    {
+      "name": "American Samoa",
+      "count": 1
+    },
+    {
+      "name": "Andorra",
+      "count": 1
+    },
+    {
+      "name": "Bahamas",
+      "count": 1
+    },
+    {
+      "name": "Bahrain",
+      "count": 1
+    },
+    {
+      "name": "Barbados",
+      "count": 1
+    },
+    {
+      "name": "Belarus",
+      "count": 1
+    },
+    {
+      "name": "Belize",
+      "count": 1
+    },
+    {
+      "name": "Benin",
+      "count": 1
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "count": 1
+    },
+    {
+      "name": "Botswana",
+      "count": 1
+    },
+    {
+      "name": "Brunei",
+      "count": 1
+    },
+    {
+      "name": "Burundi",
+      "count": 1
+    },
+    {
+      "name": "Cambodia",
+      "count": 1
+    },
+    {
+      "name": "Cameroon",
+      "count": 1
+    },
+    {
+      "name": "Chad",
+      "count": 1
+    },
+    {
+      "name": "Chile",
+      "count": 1
+    },
+    {
+      "name": "Cook Islands",
+      "count": 1
+    },
+    {
+      "name": "Costa Rica",
+      "count": 1
+    },
+    {
+      "name": "Croatia",
+      "count": 1
+    },
+    {
+      "name": "Cuba",
+      "count": 1
+    },
+    {
+      "name": "Dominica",
+      "count": 1
+    },
+    {
+      "name": "El Salvador",
+      "count": 1
+    },
+    {
+      "name": "Ethiopia",
+      "count": 1
+    },
+    {
+      "name": "Gambia",
+      "count": 1
+    },
+    {
+      "name": "Ghana",
+      "count": 1
+    },
+    {
+      "name": "Global",
+      "count": 1
+    },
+    {
+      "name": "Greece",
+      "count": 1
+    },
+    {
+      "name": "Grenada",
+      "count": 1
+    },
+    {
+      "name": "Guam",
+      "count": 1
+    },
+    {
+      "name": "Guatemala",
+      "count": 1
+    },
+    {
+      "name": "Honduras",
+      "count": 1
+    },
+    {
+      "name": "Jamaica",
+      "count": 1
+    },
+    {
+      "name": "Kazakhstan",
+      "count": 1
+    },
+    {
+      "name": "Kiribati",
+      "count": 1
+    },
+    {
+      "name": "Kosovo",
+      "count": 1
+    },
+    {
+      "name": "Kuwait",
+      "count": 1
+    },
+    {
+      "name": "Laos",
+      "count": 1
+    },
+    {
+      "name": "Latvia",
+      "count": 1
+    },
+    {
+      "name": "Liechtenstein",
+      "count": 1
+    },
+    {
+      "name": "Luxembourg",
+      "count": 1
+    },
+    {
+      "name": "Madagascar",
+      "count": 1
+    },
+    {
+      "name": "Maldives",
+      "count": 1
+    },
+    {
+      "name": "Mali",
+      "count": 1
+    },
+    {
+      "name": "Malta",
+      "count": 1
+    },
+    {
+      "name": "Marshall Islands",
+      "count": 1
+    },
+    {
+      "name": "Mauritius",
+      "count": 1
+    },
+    {
+      "name": "Micronesia",
+      "count": 1
+    },
+    {
+      "name": "Moldova",
+      "count": 1
+    },
+    {
+      "name": "Monaco",
+      "count": 1
+    },
+    {
+      "name": "Mongolia",
+      "count": 1
+    },
+    {
+      "name": "Montenegro",
+      "count": 1
+    },
+    {
+      "name": "Myanmar",
+      "count": 1
+    },
+    {
+      "name": "Namibia",
+      "count": 1
+    },
+    {
+      "name": "Nauru",
+      "count": 1
+    },
+    {
+      "name": "Niger",
+      "count": 1
+    },
+    {
+      "name": "North Korea",
+      "count": 1
+    },
+    {
+      "name": "North Macedonia",
+      "count": 1
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "count": 1
+    },
+    {
+      "name": "Oman",
+      "count": 1
+    },
+    {
+      "name": "Palau",
+      "count": 1
+    },
+    {
+      "name": "Palestine",
+      "count": 1
+    },
+    {
+      "name": "Papua New Guinea",
+      "count": 1
+    },
+    {
+      "name": "Paraguay",
+      "count": 1
+    },
+    {
+      "name": "Peru",
+      "count": 1
+    },
+    {
+      "name": "Philippines",
+      "count": 1
+    },
+    {
+      "name": "Qatar",
+      "count": 1
+    },
+    {
+      "name": "Romania",
+      "count": 1
+    },
+    {
+      "name": "Rwanda",
+      "count": 1
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "count": 1
+    },
+    {
+      "name": "Saint Lucia",
+      "count": 1
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "count": 1
+    },
+    {
+      "name": "Samoa",
+      "count": 1
+    },
+    {
+      "name": "San Marino",
+      "count": 1
+    },
+    {
+      "name": "Serbia",
+      "count": 1
+    },
+    {
+      "name": "Solomon Islands",
+      "count": 1
+    },
+    {
+      "name": "Sri Lanka",
+      "count": 1
+    },
+    {
+      "name": "Syria",
+      "count": 1
+    },
+    {
+      "name": "Tanzania",
+      "count": 1
+    },
+    {
+      "name": "Timor-Leste",
+      "count": 1
+    },
+    {
+      "name": "Togo",
+      "count": 1
+    },
+    {
+      "name": "Tonga",
+      "count": 1
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "count": 1
+    },
+    {
+      "name": "Tunisia",
+      "count": 1
+    },
+    {
+      "name": "Turkmenistan",
+      "count": 1
+    },
+    {
+      "name": "Tuvalu",
+      "count": 1
+    },
+    {
+      "name": "Uganda",
+      "count": 1
+    },
+    {
+      "name": "Ukraine",
+      "count": 1
+    },
+    {
+      "name": "United States Virgin Islands",
+      "count": 1
+    },
+    {
+      "name": "Uruguay",
+      "count": 1
+    },
+    {
+      "name": "Uzbekistan",
+      "count": 1
+    },
+    {
+      "name": "Vanuatu",
+      "count": 1
+    },
+    {
+      "name": "Vietnam",
+      "count": 1
+    },
+    {
+      "name": "Yemen",
+      "count": 1
+    },
+    {
+      "name": "Zimbabwe",
+      "count": 1
+    }
+  ],
+  "regions": [
+    {
+      "name": "Europe",
+      "count": 401
+    },
+    {
+      "name": "Asia",
+      "count": 267
+    },
+    {
+      "name": "North America",
+      "count": 251
+    },
+    {
+      "name": "Americas",
+      "count": 151
+    },
+    {
+      "name": "Africa",
+      "count": 112
+    },
+    {
+      "name": "Oceania",
+      "count": 78
+    },
+    {
+      "name": "South America",
+      "count": 2
+    },
+    {
+      "name": "International",
+      "count": 1
+    },
+    {
+      "name": "Middle East",
+      "count": 1
+    }
+  ],
+  "provider_groups": [
+    {
+      "name": "Clinical care or genetics",
+      "count": 798
+    },
+    {
+      "name": "Rehabilitation, referral or advocacy",
+      "count": 167
+    },
+    {
+      "name": "Products and accessible services",
+      "count": 142
+    },
+    {
+      "name": "Funding, loans or benefits",
+      "count": 67
+    },
+    {
+      "name": "RP/IRD patient organization",
+      "count": 64
+    },
+    {
+      "name": "Medical & Clinical Specialists",
+      "count": 21
+    },
+    {
+      "name": "Other support",
+      "count": 4
+    },
+    {
+      "name": "Research centre",
+      "count": 1
+    }
+  ],
+  "provider_types": [
+    {
+      "name": "RP Clinical Trial Site (ClinicalTrials.gov)",
+      "count": 429
+    },
+    {
+      "name": "Verified RP / IRD Specialist Centre",
+      "count": 51
+    },
+    {
+      "name": "Patient-facing facility",
+      "count": 37
+    },
+    {
+      "name": "Inherited Retinal Disease Specialist Centre",
+      "count": 18
+    },
+    {
+      "name": "Regional patient-support group",
+      "count": 14
+    },
+    {
+      "name": "Registered charity",
+      "count": 13
+    },
+    {
+      "name": "Private specialist eye-hospital branch",
+      "count": 11
+    },
+    {
+      "name": "University or tertiary eye clinic",
+      "count": 11
+    },
+    {
+      "name": "Community vision or primary eye-care centre",
+      "count": 8
+    },
+    {
+      "name": "National blindness nonprofit branch",
+      "count": 8
+    },
+    {
+      "name": "Private specialist clinic",
+      "count": 8
+    },
+    {
+      "name": "Vision rehabilitation nonprofit",
+      "count": 8
+    },
+    {
+      "name": "Blindness services nonprofit",
+      "count": 6
+    },
+    {
+      "name": "Government social-grant office",
+      "count": 6
+    },
+    {
+      "name": "Eye center",
+      "count": 5
+    },
+    {
+      "name": "Nonprofit eye hospital",
+      "count": 5
+    },
+    {
+      "name": "Private eye-hospital branch",
+      "count": 5
+    },
+    {
+      "name": "Academic ophthalmology service",
+      "count": 4
+    },
+    {
+      "name": "Charity and disability provider",
+      "count": 4
+    },
+    {
+      "name": "Registered charity branch",
+      "count": 4
+    },
+    {
+      "name": "Specialist eye center",
+      "count": 4
+    },
+    {
+      "name": "State blindness association",
+      "count": 4
+    },
+    {
+      "name": "Tertiary eye hospital / research site",
+      "count": 4
+    },
+    {
+      "name": "Blindness-support organization",
+      "count": 3
+    },
+    {
+      "name": "Hospital Retina Department (Confirm RP/IRD Expertise)",
+      "count": 3
+    },
+    {
+      "name": "NHS specialist eye hospital",
+      "count": 3
+    },
+    {
+      "name": "Nonprofit low-vision and blindness rehabilitation center",
+      "count": 3
+    },
+    {
+      "name": "Private ophthalmology clinic",
+      "count": 3
+    },
+    {
+      "name": "Public specialist eye hospital",
+      "count": 3
+    },
+    {
+      "name": "Specialist low-vision retail centre",
+      "count": 3
+    },
+    {
+      "name": "Specialist supplier",
+      "count": 3
+    },
+    {
+      "name": "Specialty eye hospital branch",
+      "count": 3
+    },
+    {
+      "name": "Academic ophthalmology clinic",
+      "count": 2
+    },
+    {
+      "name": "Academic tertiary eye institute",
+      "count": 2
+    },
+    {
+      "name": "Assistive-technology company",
+      "count": 2
+    },
+    {
+      "name": "Assistive-technology supplier and training provider",
+      "count": 2
+    },
+    {
+      "name": "Blind SA member organization",
+      "count": 2
+    },
+    {
+      "name": "Blindness support NGO",
+      "count": 2
+    },
+    {
+      "name": "Eye hospital / retina referral",
+      "count": 2
+    },
+    {
+      "name": "Guide-dog and orientation-and-mobility nonprofit",
+      "count": 2
+    },
+    {
+      "name": "Nonprofit disability provider",
+      "count": 2
+    },
+    {
+      "name": "Nonprofit specialist eye hospital",
+      "count": 2
+    },
+    {
+      "name": "Optometry eye-care centre",
+      "count": 2
+    },
+    {
+      "name": "Private ophthalmology and retinal practice",
+      "count": 2
+    },
+    {
+      "name": "Private specialist eye hospital",
+      "count": 2
+    },
+    {
+      "name": "Provincial clinical genetics program",
+      "count": 2
+    },
+    {
+      "name": "Registered charity and commissioned service",
+      "count": 2
+    },
+    {
+      "name": "Retina clinic",
+      "count": 2
+    },
+    {
+      "name": "Retina specialist / ophthalmologist",
+      "count": 2
+    },
+    {
+      "name": "Specialist eye hospital",
+      "count": 2
+    },
+    {
+      "name": "Specialist eye hospital; ophthalmogenetics clinic",
+      "count": 2
+    },
+    {
+      "name": "State government benefit",
+      "count": 2
+    },
+    {
+      "name": "Tertiary public hospital clinic",
+      "count": 2
+    },
+    {
+      "name": "University rare-eye-disease centre",
+      "count": 2
+    },
+    {
+      "name": "Academic clinical genetics program",
+      "count": 1
+    },
+    {
+      "name": "Academic clinical genetics service",
+      "count": 1
+    },
+    {
+      "name": "Academic medical genetics clinic",
+      "count": 1
+    },
+    {
+      "name": "Academic ophthalmic genetics center",
+      "count": 1
+    },
+    {
+      "name": "Academic ophthalmology center",
+      "count": 1
+    },
+    {
+      "name": "Academic ophthalmology department",
+      "count": 1
+    },
+    {
+      "name": "Academic ophthalmology program",
+      "count": 1
+    },
+    {
+      "name": "Academic pediatric ophthalmology clinic",
+      "count": 1
+    },
+    {
+      "name": "Academic retina center",
+      "count": 1
+    },
+    {
+      "name": "Academic tertiary eye centre",
+      "count": 1
+    },
+    {
+      "name": "Academic vision rehabilitation clinic",
+      "count": 1
+    },
+    {
+      "name": "Academic-affiliated eye center",
+      "count": 1
+    },
+    {
+      "name": "Assistive technology supplier",
+      "count": 1
+    },
+    {
+      "name": "Assistive-product retailer",
+      "count": 1
+    },
+    {
+      "name": "Assistive-technology and training centre",
+      "count": 1
+    },
+    {
+      "name": "Assistive-technology nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Assistive-technology supplier",
+      "count": 1
+    },
+    {
+      "name": "Blindness and low-vision technology supplier",
+      "count": 1
+    },
+    {
+      "name": "Blindness association and referral information service",
+      "count": 1
+    },
+    {
+      "name": "Blindness education and rehabilitation campus",
+      "count": 1
+    },
+    {
+      "name": "Blindness mobility nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Blindness mobility trust",
+      "count": 1
+    },
+    {
+      "name": "Blindness rehabilitation NGO",
+      "count": 1
+    },
+    {
+      "name": "Blindness rehabilitation nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Blindness society",
+      "count": 1
+    },
+    {
+      "name": "Blindness support association",
+      "count": 1
+    },
+    {
+      "name": "Blindness technology manufacturer",
+      "count": 1
+    },
+    {
+      "name": "Blindness training center",
+      "count": 1
+    },
+    {
+      "name": "Charitable eye hospital",
+      "count": 1
+    },
+    {
+      "name": "Charitable specialist eye hospital",
+      "count": 1
+    },
+    {
+      "name": "Charity and registered disability provider",
+      "count": 1
+    },
+    {
+      "name": "Charity low-vision centre",
+      "count": 1
+    },
+    {
+      "name": "Clinical genetics and genomic medicine centre",
+      "count": 1
+    },
+    {
+      "name": "Clinical trial registry",
+      "count": 1
+    },
+    {
+      "name": "Collaborative research registry",
+      "count": 1
+    },
+    {
+      "name": "Commercial assistive-technology supplier and registered provider",
+      "count": 1
+    },
+    {
+      "name": "Community rehabilitation nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Disability employment and training NGO",
+      "count": 1
+    },
+    {
+      "name": "Disability rehabilitation NGO",
+      "count": 1
+    },
+    {
+      "name": "Disability rehabilitation organization",
+      "count": 1
+    },
+    {
+      "name": "Disabled persons organization",
+      "count": 1
+    },
+    {
+      "name": "Disease-specific patient registry",
+      "count": 1
+    },
+    {
+      "name": "Education and independence-support center",
+      "count": 1
+    },
+    {
+      "name": "Eye and dental center",
+      "count": 1
+    },
+    {
+      "name": "Eye clinic",
+      "count": 1
+    },
+    {
+      "name": "Eye hospital",
+      "count": 1
+    },
+    {
+      "name": "Federal clinical-trial search portal",
+      "count": 1
+    },
+    {
+      "name": "Federal registered savings program",
+      "count": 1
+    },
+    {
+      "name": "Federal tax measure",
+      "count": 1
+    },
+    {
+      "name": "Free independent disability counselling service",
+      "count": 1
+    },
+    {
+      "name": "Genetics laboratory",
+      "count": 1
+    },
+    {
+      "name": "Genetics service",
+      "count": 1
+    },
+    {
+      "name": "Genomics laboratory",
+      "count": 1
+    },
+    {
+      "name": "Government aged-care access service",
+      "count": 1
+    },
+    {
+      "name": "Government assistive-device funding portal",
+      "count": 1
+    },
+    {
+      "name": "Government cash allowance scheme",
+      "count": 1
+    },
+    {
+      "name": "Government clinical genetics clinic and laboratory",
+      "count": 1
+    },
+    {
+      "name": "Government disability grant administrator",
+      "count": 1
+    },
+    {
+      "name": "Government disability service and benefit access route",
+      "count": 1
+    },
+    {
+      "name": "Government finance corporation",
+      "count": 1
+    },
+    {
+      "name": "Government helpline",
+      "count": 1
+    },
+    {
+      "name": "Government hospital department",
+      "count": 1
+    },
+    {
+      "name": "Government national rehabilitation institute",
+      "count": 1
+    },
+    {
+      "name": "Government ophthalmology research institute and specialist clinical center",
+      "count": 1
+    },
+    {
+      "name": "Government regional eye institute",
+      "count": 1
+    },
+    {
+      "name": "Government regional rehabilitation centre",
+      "count": 1
+    },
+    {
+      "name": "Government social bank assistance program",
+      "count": 1
+    },
+    {
+      "name": "Government social-protection programme",
+      "count": 1
+    },
+    {
+      "name": "Government tertiary hospital clinic",
+      "count": 1
+    },
+    {
+      "name": "Government veteran support program",
+      "count": 1
+    },
+    {
+      "name": "Government-funded advice and funding service",
+      "count": 1
+    },
+    {
+      "name": "Guide-dog charity",
+      "count": 1
+    },
+    {
+      "name": "Guide-dog nonprofit",
+      "count": 1
+    },
+    {
+      "name": "HSC Northern Ireland service",
+      "count": 1
+    },
+    {
+      "name": "Healthcare credit-card provider",
+      "count": 1
+    },
+    {
+      "name": "Healthcare patient-financing company",
+      "count": 1
+    },
+    {
+      "name": "Healthcare-credit application channel",
+      "count": 1
+    },
+    {
+      "name": "Hospital department",
+      "count": 1
+    },
+    {
+      "name": "Hospital finance-partner referral page",
+      "count": 1
+    },
+    {
+      "name": "Hospital ophthalmology service",
+      "count": 1
+    },
+    {
+      "name": "Hospital specialty program",
+      "count": 1
+    },
+    {
+      "name": "Hospital-based support service",
+      "count": 1
+    },
+    {
+      "name": "Local authority sensory service",
+      "count": 1
+    },
+    {
+      "name": "Low vision clinic and nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Low-vision product manufacturer",
+      "count": 1
+    },
+    {
+      "name": "Low-vision technology manufacturer",
+      "count": 1
+    },
+    {
+      "name": "Multi-specialty eye hospital",
+      "count": 1
+    },
+    {
+      "name": "NHS Wales ophthalmology service",
+      "count": 1
+    },
+    {
+      "name": "NHS eye centre",
+      "count": 1
+    },
+    {
+      "name": "NHS genetics clinic",
+      "count": 1
+    },
+    {
+      "name": "NHS genomic medicine centre",
+      "count": 1
+    },
+    {
+      "name": "NHS hospital service",
+      "count": 1
+    },
+    {
+      "name": "NHS regional eye unit",
+      "count": 1
+    },
+    {
+      "name": "NHS regional genetics service",
+      "count": 1
+    },
+    {
+      "name": "NHS specialist clinic",
+      "count": 1
+    },
+    {
+      "name": "NHS specialist eye centre",
+      "count": 1
+    },
+    {
+      "name": "NHS specialist eye unit",
+      "count": 1
+    },
+    {
+      "name": "NHS tertiary ophthalmology service",
+      "count": 1
+    },
+    {
+      "name": "National Academic Retina Society",
+      "count": 1
+    },
+    {
+      "name": "National blindness federation",
+      "count": 1
+    },
+    {
+      "name": "National blindness organization",
+      "count": 1
+    },
+    {
+      "name": "National charity",
+      "count": 1
+    },
+    {
+      "name": "National consumer organization",
+      "count": 1
+    },
+    {
+      "name": "National disability-development organization",
+      "count": 1
+    },
+    {
+      "name": "National government ophthalmic hospital",
+      "count": 1
+    },
+    {
+      "name": "National low-vision and blindness retailer",
+      "count": 1
+    },
+    {
+      "name": "National medical research council",
+      "count": 1
+    },
+    {
+      "name": "National member organisation",
+      "count": 1
+    },
+    {
+      "name": "National retinal-disease charity",
+      "count": 1
+    },
+    {
+      "name": "National tertiary eye centre",
+      "count": 1
+    },
+    {
+      "name": "National trial registry",
+      "count": 1
+    },
+    {
+      "name": "National umbrella organization",
+      "count": 1
+    },
+    {
+      "name": "National vision-rehabilitation provider",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit blindness and low-vision rehabilitation organization",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit blindness and partial-sight rehabilitation foundation",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit blindness service",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit blindness-prevention and treatment support organization",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit disability service and education organization",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit disability service organization",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit education, rehabilitation and vocational support association",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit occupational-therapy low-vision service and resource centre",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit rehabilitation and optometric service",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit rehabilitation centre",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit service organization",
+      "count": 1
+    },
+    {
+      "name": "Nonprofit tertiary eye hospital and training centre",
+      "count": 1
+    },
+    {
+      "name": "Private clinical genetics and accredited laboratory service",
+      "count": 1
+    },
+    {
+      "name": "Private clinical genetics and laboratory service",
+      "count": 1
+    },
+    {
+      "name": "Private comprehensive ophthalmology and vitreoretinal service",
+      "count": 1
+    },
+    {
+      "name": "Private eye hospital",
+      "count": 1
+    },
+    {
+      "name": "Private genetic counselling network",
+      "count": 1
+    },
+    {
+      "name": "Private genetic counselling practice",
+      "count": 1
+    },
+    {
+      "name": "Private genetic diagnostics laboratory and online test-order service",
+      "count": 1
+    },
+    {
+      "name": "Private medical-retina ophthalmologist",
+      "count": 1
+    },
+    {
+      "name": "Private ophthalmologist with retina competency",
+      "count": 1
+    },
+    {
+      "name": "Private ophthalmology and inherited-retinal-disease practice",
+      "count": 1
+    },
+    {
+      "name": "Private retina ophthalmology practice",
+      "count": 1
+    },
+    {
+      "name": "Private retina practice",
+      "count": 1
+    },
+    {
+      "name": "Private specialist eye institute and surgical hospital",
+      "count": 1
+    },
+    {
+      "name": "Private specialist eye surgery hospital",
+      "count": 1
+    },
+    {
+      "name": "Private vitreoretinal specialist practice",
+      "count": 1
+    },
+    {
+      "name": "Provincial government benefit",
+      "count": 1
+    },
+    {
+      "name": "Provincial government funding program",
+      "count": 1
+    },
+    {
+      "name": "Provincial public drug-coverage program",
+      "count": 1
+    },
+    {
+      "name": "Public clinical genetics service",
+      "count": 1
+    },
+    {
+      "name": "Public genetics service",
+      "count": 1
+    },
+    {
+      "name": "Public health and social care service",
+      "count": 1
+    },
+    {
+      "name": "Public ophthalmogenetics clinic",
+      "count": 1
+    },
+    {
+      "name": "Public specialist eye-care centre",
+      "count": 1
+    },
+    {
+      "name": "Public specialist program",
+      "count": 1
+    },
+    {
+      "name": "Public tertiary eye centre",
+      "count": 1
+    },
+    {
+      "name": "Public tertiary eye institute",
+      "count": 1
+    },
+    {
+      "name": "Public tertiary ophthalmology service",
+      "count": 1
+    },
+    {
+      "name": "Public university clinical genetics service",
+      "count": 1
+    },
+    {
+      "name": "Public university ophthalmology department",
+      "count": 1
+    },
+    {
+      "name": "Public visual-impairment rehabilitation centre",
+      "count": 1
+    },
+    {
+      "name": "Public vocational-rehabilitation benefit",
+      "count": 1
+    },
+    {
+      "name": "Publicly funded independent counselling network",
+      "count": 1
+    },
+    {
+      "name": "Regional government benefit",
+      "count": 1
+    },
+    {
+      "name": "Registered charity and low-vision centre",
+      "count": 1
+    },
+    {
+      "name": "Registered charity clinic",
+      "count": 1
+    },
+    {
+      "name": "Registered disability provider",
+      "count": 1
+    },
+    {
+      "name": "Registered disability provider outlet",
+      "count": 1
+    },
+    {
+      "name": "Registered-credit-provider medical-purpose loan",
+      "count": 1
+    },
+    {
+      "name": "Residential and rehabilitation association",
+      "count": 1
+    },
+    {
+      "name": "Retina eye hospital",
+      "count": 1
+    },
+    {
+      "name": "Retina specialist / vitreoretinal surgeon",
+      "count": 1
+    },
+    {
+      "name": "Retina, cataract and LASIK surgeon",
+      "count": 1
+    },
+    {
+      "name": "Retina-focused eye hospital branch",
+      "count": 1
+    },
+    {
+      "name": "School / rehabilitation resource",
+      "count": 1
+    },
+    {
+      "name": "Specialist eye hospital; ophthalmogenetics network",
+      "count": 1
+    },
+    {
+      "name": "Specialist manufacturer and supplier",
+      "count": 1
+    },
+    {
+      "name": "Specialist optical distributor",
+      "count": 1
+    },
+    {
+      "name": "Specialist supplier and manufacturer",
+      "count": 1
+    },
+    {
+      "name": "Specialist supplier and training provider",
+      "count": 1
+    },
+    {
+      "name": "Specialist supplier branch",
+      "count": 1
+    },
+    {
+      "name": "Specialty eye hospital",
+      "count": 1
+    },
+    {
+      "name": "State blindness rehabilitation agency",
+      "count": 1
+    },
+    {
+      "name": "State public genetics service",
+      "count": 1
+    },
+    {
+      "name": "State vocational rehabilitation agency",
+      "count": 1
+    },
+    {
+      "name": "Statewide blindness services nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Statewide public genetics service",
+      "count": 1
+    },
+    {
+      "name": "Statutory health-insurance benefit",
+      "count": 1
+    },
+    {
+      "name": "Statutory medical-scheme regulator and benefits information service",
+      "count": 1
+    },
+    {
+      "name": "Territory public health pathway",
+      "count": 1
+    },
+    {
+      "name": "Tertiary public hospital service",
+      "count": 1
+    },
+    {
+      "name": "University eye clinic",
+      "count": 1
+    },
+    {
+      "name": "University hospital department",
+      "count": 1
+    },
+    {
+      "name": "University hospital eye centre",
+      "count": 1
+    },
+    {
+      "name": "University hospital ophthalmology department",
+      "count": 1
+    },
+    {
+      "name": "University inherited-retinal research and diagnostic pathway",
+      "count": 1
+    },
+    {
+      "name": "University molecular diagnostics and genetic counselling center",
+      "count": 1
+    },
+    {
+      "name": "University ophthalmology center",
+      "count": 1
+    },
+    {
+      "name": "University ophthalmology department",
+      "count": 1
+    },
+    {
+      "name": "University-affiliated eye research institute",
+      "count": 1
+    },
+    {
+      "name": "Vision healthcare nonprofit",
+      "count": 1
+    },
+    {
+      "name": "Visual-impairment association",
+      "count": 1
+    },
+    {
+      "name": "Vitreo-retinal surgeon",
+      "count": 1
+    }
+  ],
+  "cities_by_country": {
+    "Albania": [
+      {
+        "name": "Tirana",
+        "count": 1
+      }
+    ],
+    "American Samoa": [
+      {
+        "name": "Pago Pago",
+        "count": 1
+      }
+    ],
+    "Andorra": [
+      {
+        "name": "Andorra la Vella",
+        "count": 1
+      }
+    ],
+    "Antigua and Barbuda": [
+      {
+        "name": "St John's",
+        "count": 1
+      }
+    ],
+    "Argentina": [
+      {
+        "name": "Buenos Aires",
+        "count": 2
+      }
+    ],
+    "Australia": [
+      {
+        "name": "Sydney",
+        "count": 10
+      },
+      {
+        "name": "Melbourne",
+        "count": 8
+      },
+      {
+        "name": "Adelaide",
+        "count": 6
+      },
+      {
+        "name": "Brisbane",
+        "count": 6
+      },
+      {
+        "name": "Canberra",
+        "count": 6
+      },
+      {
+        "name": "Perth",
+        "count": 6
+      },
+      {
+        "name": "Australia-wide",
+        "count": 4
+      },
+      {
+        "name": "Darwin",
+        "count": 3
+      },
+      {
+        "name": "East Melbourne",
+        "count": 2
+      },
+      {
+        "name": "Hobart",
+        "count": 2
+      },
+      {
+        "name": "North Adelaide",
+        "count": 1
+      },
+      {
+        "name": "Woolloongabba",
+        "count": 1
+      }
+    ],
+    "Austria": [
+      {
+        "name": "Vienna",
+        "count": 4
+      },
+      {
+        "name": "Graz",
+        "count": 2
+      },
+      {
+        "name": "Linz",
+        "count": 1
+      }
+    ],
+    "Bangladesh": [
+      {
+        "name": "Dhaka",
+        "count": 15
+      },
+      {
+        "name": "Chattogram",
+        "count": 4
+      },
+      {
+        "name": "Khulna",
+        "count": 3
+      },
+      {
+        "name": "Nationwide",
+        "count": 2
+      },
+      {
+        "name": "Rajshahi",
+        "count": 2
+      },
+      {
+        "name": "Savar",
+        "count": 2
+      },
+      {
+        "name": "Chandpur",
+        "count": 1
+      },
+      {
+        "name": "Chapainawabganj",
+        "count": 1
+      },
+      {
+        "name": "Dinajpur",
+        "count": 1
+      },
+      {
+        "name": "Durgapur",
+        "count": 1
+      },
+      {
+        "name": "Fulbaria",
+        "count": 1
+      },
+      {
+        "name": "Gafargaon",
+        "count": 1
+      },
+      {
+        "name": "Ghatail",
+        "count": 1
+      },
+      {
+        "name": "Kushtia",
+        "count": 1
+      },
+      {
+        "name": "Mohanganj",
+        "count": 1
+      },
+      {
+        "name": "Moulvibazar",
+        "count": 1
+      },
+      {
+        "name": "Mymensingh",
+        "count": 1
+      },
+      {
+        "name": "Nakla",
+        "count": 1
+      },
+      {
+        "name": "Naogaon",
+        "count": 1
+      },
+      {
+        "name": "Natore",
+        "count": 1
+      },
+      {
+        "name": "Netrakona",
+        "count": 1
+      },
+      {
+        "name": "Osmaninagar",
+        "count": 1
+      },
+      {
+        "name": "Sreebardi",
+        "count": 1
+      }
+    ],
+    "Belarus": [
+      {
+        "name": "Minsk",
+        "count": 1
+      }
+    ],
+    "Belgium": [
+      {
+        "name": "Ghent",
+        "count": 3
+      },
+      {
+        "name": "Leuven",
+        "count": 3
+      },
+      {
+        "name": "Antwerp",
+        "count": 1
+      },
+      {
+        "name": "Brussels",
+        "count": 1
+      }
+    ],
+    "Belize": [
+      {
+        "name": "Belize City",
+        "count": 1
+      }
+    ],
+    "Benin": [
+      {
+        "name": "Cotonou",
+        "count": 1
+      }
+    ],
+    "Bhutan": [
+      {
+        "name": "Thimphu",
+        "count": 1
+      }
+    ],
+    "Bosnia and Herzegovina": [
+      {
+        "name": "Sarajevo",
+        "count": 1
+      }
+    ],
+    "Botswana": [
+      {
+        "name": "Gaborone",
+        "count": 1
+      }
+    ],
+    "Brazil": [
+      {
+        "name": "São José do Rio Preto",
+        "count": 3
+      },
+      {
+        "name": "São Paulo",
+        "count": 3
+      },
+      {
+        "name": "Belo Horizonte",
+        "count": 2
+      },
+      {
+        "name": "Sao Paulo",
+        "count": 1
+      },
+      {
+        "name": "São Jose Do Rio Preto",
+        "count": 1
+      }
+    ],
+    "Bulgaria": [
+      {
+        "name": "Sofia",
+        "count": 2
+      }
+    ],
+    "Burundi": [
+      {
+        "name": "Kayanza",
+        "count": 1
+      }
+    ],
+    "Cameroon": [
+      {
+        "name": "Yaoundé",
+        "count": 1
+      }
+    ],
+    "Canada": [
+      {
+        "name": "Toronto",
+        "count": 13
+      },
+      {
+        "name": "Montreal",
+        "count": 12
+      },
+      {
+        "name": "Edmonton",
+        "count": 6
+      },
+      {
+        "name": "Nationwide",
+        "count": 6
+      },
+      {
+        "name": "Calgary",
+        "count": 5
+      },
+      {
+        "name": "Ottawa",
+        "count": 4
+      },
+      {
+        "name": "Vancouver",
+        "count": 4
+      },
+      {
+        "name": "Halifax",
+        "count": 2
+      },
+      {
+        "name": "Winnipeg",
+        "count": 2
+      },
+      {
+        "name": "Drummondville",
+        "count": 1
+      },
+      {
+        "name": "New Westminster",
+        "count": 1
+      },
+      {
+        "name": "Sainte-Madeleine",
+        "count": 1
+      },
+      {
+        "name": "Waterloo",
+        "count": 1
+      }
+    ],
+    "China": [
+      {
+        "name": "Beijing",
+        "count": 4
+      },
+      {
+        "name": "Shanghai",
+        "count": 3
+      },
+      {
+        "name": "Guangzhou",
+        "count": 2
+      },
+      {
+        "name": "Chengdu",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen",
+        "count": 1
+      },
+      {
+        "name": "Shijiazhuang",
+        "count": 1
+      },
+      {
+        "name": "Tianjin",
+        "count": 1
+      },
+      {
+        "name": "Wenzhou",
+        "count": 1
+      },
+      {
+        "name": "Wuhan",
+        "count": 1
+      }
+    ],
+    "Colombia": [
+      {
+        "name": "Bogotá",
+        "count": 2
+      },
+      {
+        "name": "Bucaramanga",
+        "count": 1
+      }
+    ],
+    "Costa Rica": [
+      {
+        "name": "San José",
+        "count": 1
+      }
+    ],
+    "Croatia": [
+      {
+        "name": "Zagreb",
+        "count": 1
+      }
+    ],
+    "Cuba": [
+      {
+        "name": "Havana",
+        "count": 1
+      }
+    ],
+    "Czechia": [
+      {
+        "name": "Prague",
+        "count": 3
+      }
+    ],
+    "Denmark": [
+      {
+        "name": "Glostrup Municipality",
+        "count": 5
+      },
+      {
+        "name": "Copenhagen",
+        "count": 2
+      },
+      {
+        "name": "Aarhus",
+        "count": 1
+      },
+      {
+        "name": "Taastrup",
+        "count": 1
+      }
+    ],
+    "Egypt": [
+      {
+        "name": "Cairo",
+        "count": 19
+      },
+      {
+        "name": "Giza",
+        "count": 5
+      },
+      {
+        "name": "Mansoura",
+        "count": 3
+      },
+      {
+        "name": "Alexandria",
+        "count": 2
+      },
+      {
+        "name": "Assiut",
+        "count": 1
+      },
+      {
+        "name": "Hurghada",
+        "count": 1
+      },
+      {
+        "name": "New Cairo",
+        "count": 1
+      },
+      {
+        "name": "Online / branch to select",
+        "count": 1
+      },
+      {
+        "name": "Suez",
+        "count": 1
+      }
+    ],
+    "El Salvador": [
+      {
+        "name": "San Salvador",
+        "count": 1
+      }
+    ],
+    "Estonia": [
+      {
+        "name": "Tallinn",
+        "count": 2
+      },
+      {
+        "name": "Tartu",
+        "count": 1
+      }
+    ],
+    "Ethiopia": [
+      {
+        "name": "Addis Ababa",
+        "count": 1
+      }
+    ],
+    "Fiji": [
+      {
+        "name": "Suva",
+        "count": 2
+      }
+    ],
+    "Finland": [
+      {
+        "name": "Helsinki",
+        "count": 5
+      }
+    ],
+    "France": [
+      {
+        "name": "Paris",
+        "count": 21
+      },
+      {
+        "name": "Montpellier",
+        "count": 3
+      },
+      {
+        "name": "Nantes",
+        "count": 2
+      },
+      {
+        "name": "Nîmes",
+        "count": 2
+      },
+      {
+        "name": "Bordeaux",
+        "count": 1
+      },
+      {
+        "name": "Dijon",
+        "count": 1
+      },
+      {
+        "name": "Reims",
+        "count": 1
+      },
+      {
+        "name": "Strasbourg",
+        "count": 1
+      },
+      {
+        "name": "Vandœuvre-lès-Nancy",
+        "count": 1
+      }
+    ],
+    "Germany": [
+      {
+        "name": "Tübingen",
+        "count": 18
+      },
+      {
+        "name": "Bonn",
+        "count": 8
+      },
+      {
+        "name": "Berlin",
+        "count": 7
+      },
+      {
+        "name": "Hamburg",
+        "count": 7
+      },
+      {
+        "name": "Munich",
+        "count": 7
+      },
+      {
+        "name": "Dresden",
+        "count": 5
+      },
+      {
+        "name": "Nationwide",
+        "count": 5
+      },
+      {
+        "name": "Stuttgart",
+        "count": 4
+      },
+      {
+        "name": "Cologne",
+        "count": 3
+      },
+      {
+        "name": "Düsseldorf",
+        "count": 3
+      },
+      {
+        "name": "Frankfurt am Main",
+        "count": 3
+      },
+      {
+        "name": "Freiburg im Breisgau",
+        "count": 3
+      },
+      {
+        "name": "Leipzig",
+        "count": 3
+      },
+      {
+        "name": "Nuremberg",
+        "count": 3
+      },
+      {
+        "name": "Göttingen",
+        "count": 2
+      },
+      {
+        "name": "Hanover",
+        "count": 2
+      },
+      {
+        "name": "Karlsruhe",
+        "count": 2
+      },
+      {
+        "name": "Aachen",
+        "count": 1
+      },
+      {
+        "name": "Alsbach-Hähnlein",
+        "count": 1
+      },
+      {
+        "name": "Freiburg",
+        "count": 1
+      },
+      {
+        "name": "Heidelberg",
+        "count": 1
+      },
+      {
+        "name": "Kiel",
+        "count": 1
+      },
+      {
+        "name": "Lübeck",
+        "count": 1
+      },
+      {
+        "name": "München",
+        "count": 1
+      },
+      {
+        "name": "Regensburg",
+        "count": 1
+      },
+      {
+        "name": "Schwerte",
+        "count": 1
+      },
+      {
+        "name": "Siegburg",
+        "count": 1
+      },
+      {
+        "name": "Sulzbach",
+        "count": 1
+      },
+      {
+        "name": "Tubingen",
+        "count": 1
+      }
+    ],
+    "Greece": [
+      {
+        "name": "Athens",
+        "count": 1
+      }
+    ],
+    "Guam": [
+      {
+        "name": "Mangilao",
+        "count": 1
+      }
+    ],
+    "Guatemala": [
+      {
+        "name": "Guatemala City",
+        "count": 1
+      }
+    ],
+    "Honduras": [
+      {
+        "name": "Tegucigalpa",
+        "count": 1
+      }
+    ],
+    "Hong Kong": [
+      {
+        "name": "Hong Kong",
+        "count": 3
+      }
+    ],
+    "Hungary": [
+      {
+        "name": "Budapest",
+        "count": 3
+      }
+    ],
+    "India": [
+      {
+        "name": "New Delhi",
+        "count": 13
+      },
+      {
+        "name": "Bengaluru",
+        "count": 7
+      },
+      {
+        "name": "Kolkata",
+        "count": 5
+      },
+      {
+        "name": "Chennai",
+        "count": 4
+      },
+      {
+        "name": "Mumbai",
+        "count": 4
+      },
+      {
+        "name": "Ahmedabad",
+        "count": 3
+      },
+      {
+        "name": "Bhubaneswar",
+        "count": 2
+      },
+      {
+        "name": "Guwahati",
+        "count": 2
+      },
+      {
+        "name": "Hyderabad",
+        "count": 2
+      },
+      {
+        "name": "Amtala",
+        "count": 1
+      },
+      {
+        "name": "Barasat",
+        "count": 1
+      },
+      {
+        "name": "Chandigarh",
+        "count": 1
+      },
+      {
+        "name": "Cuttack",
+        "count": 1
+      },
+      {
+        "name": "Dehradun",
+        "count": 1
+      },
+      {
+        "name": "Lucknow",
+        "count": 1
+      },
+      {
+        "name": "Madurai",
+        "count": 1
+      },
+      {
+        "name": "Multiple cities",
+        "count": 1
+      },
+      {
+        "name": "Nationwide",
+        "count": 1
+      },
+      {
+        "name": "Pune",
+        "count": 1
+      },
+      {
+        "name": "Vijayawada",
+        "count": 1
+      },
+      {
+        "name": "Visakhapatnam",
+        "count": 1
+      }
+    ],
+    "Indonesia": [
+      {
+        "name": "Jakarta",
+        "count": 2
+      },
+      {
+        "name": "Yogyakarta",
+        "count": 2
+      }
+    ],
+    "Iran": [
+      {
+        "name": "Tehran",
+        "count": 2
+      }
+    ],
+    "Iraq": [
+      {
+        "name": "Baghdad",
+        "count": 2
+      }
+    ],
+    "Ireland": [
+      {
+        "name": "Dublin",
+        "count": 5
+      }
+    ],
+    "Israel": [
+      {
+        "name": "Jerusalem",
+        "count": 5
+      },
+      {
+        "name": "Petah Tikva",
+        "count": 1
+      },
+      {
+        "name": "Tel Aviv",
+        "count": 1
+      },
+      {
+        "name": "Tel Litwinsky",
+        "count": 1
+      }
+    ],
+    "Italy": [
+      {
+        "name": "Milan",
+        "count": 10
+      },
+      {
+        "name": "Rome",
+        "count": 10
+      },
+      {
+        "name": "Naples",
+        "count": 5
+      },
+      {
+        "name": "Padova",
+        "count": 4
+      },
+      {
+        "name": "Florence",
+        "count": 3
+      },
+      {
+        "name": "Camposampiero",
+        "count": 2
+      },
+      {
+        "name": "Pavia",
+        "count": 2
+      },
+      {
+        "name": "Brescia",
+        "count": 1
+      },
+      {
+        "name": "Genoa",
+        "count": 1
+      },
+      {
+        "name": "Pisa",
+        "count": 1
+      },
+      {
+        "name": "Roma",
+        "count": 1
+      }
+    ],
+    "Jamaica": [
+      {
+        "name": "Kingston",
+        "count": 1
+      }
+    ],
+    "Japan": [
+      {
+        "name": "Tokyo",
+        "count": 2
+      },
+      {
+        "name": "Kobe",
+        "count": 1
+      },
+      {
+        "name": "Kyoto",
+        "count": 1
+      },
+      {
+        "name": "Meguro-ku",
+        "count": 1
+      }
+    ],
+    "Jordan": [
+      {
+        "name": "Amman",
+        "count": 1
+      }
+    ],
+    "Kenya": [
+      {
+        "name": "Nairobi",
+        "count": 2
+      }
+    ],
+    "Kyrgyzstan": [
+      {
+        "name": "Bishkek",
+        "count": 1
+      }
+    ],
+    "Lebanon": [
+      {
+        "name": "Beirut",
+        "count": 2
+      }
+    ],
+    "Lithuania": [
+      {
+        "name": "Vilnius",
+        "count": 1
+      }
+    ],
+    "Luxembourg": [
+      {
+        "name": "Luxembourg",
+        "count": 1
+      }
+    ],
+    "Madagascar": [
+      {
+        "name": "Antananarivo",
+        "count": 1
+      }
+    ],
+    "Malaysia": [
+      {
+        "name": "Kuala Lumpur",
+        "count": 2
+      }
+    ],
+    "Mali": [
+      {
+        "name": "Bamako",
+        "count": 1
+      }
+    ],
+    "Mexico": [
+      {
+        "name": "Mexico City",
+        "count": 3
+      },
+      {
+        "name": "Mérida",
+        "count": 1
+      },
+      {
+        "name": "Zapopan",
+        "count": 1
+      }
+    ],
+    "Morocco": [
+      {
+        "name": "Rabat",
+        "count": 2
+      }
+    ],
+    "Namibia": [
+      {
+        "name": "Windhoek",
+        "count": 1
+      }
+    ],
+    "Nepal": [
+      {
+        "name": "Kathmandu",
+        "count": 3
+      },
+      {
+        "name": "Pokhara",
+        "count": 1
+      }
+    ],
+    "Netherlands": [
+      {
+        "name": "Nijmegen",
+        "count": 5
+      },
+      {
+        "name": "Amsterdam",
+        "count": 3
+      },
+      {
+        "name": "Rotterdam",
+        "count": 3
+      },
+      {
+        "name": "Utrecht",
+        "count": 1
+      }
+    ],
+    "New Zealand": [
+      {
+        "name": "Auckland",
+        "count": 2
+      }
+    ],
+    "Niger": [
+      {
+        "name": "Niamey",
+        "count": 1
+      }
+    ],
+    "Nigeria": [
+      {
+        "name": "Lagos",
+        "count": 3
+      }
+    ],
+    "North Korea": [
+      {
+        "name": "Pyongyang",
+        "count": 1
+      }
+    ],
+    "North Macedonia": [
+      {
+        "name": "Skopje",
+        "count": 1
+      }
+    ],
+    "Northern Mariana Islands": [
+      {
+        "name": "Saipan",
+        "count": 1
+      }
+    ],
+    "Norway": [
+      {
+        "name": "Oslo",
+        "count": 5
+      }
+    ],
+    "Pakistan": [
+      {
+        "name": "Karachi",
+        "count": 13
+      },
+      {
+        "name": "Lahore",
+        "count": 11
+      },
+      {
+        "name": "Islamabad",
+        "count": 5
+      },
+      {
+        "name": "Peshawar",
+        "count": 5
+      },
+      {
+        "name": "Rawalpindi",
+        "count": 5
+      },
+      {
+        "name": "Faisalabad",
+        "count": 4
+      },
+      {
+        "name": "Quetta",
+        "count": 3
+      },
+      {
+        "name": "Hyderabad",
+        "count": 2
+      },
+      {
+        "name": "Multan",
+        "count": 2
+      },
+      {
+        "name": "Sukkur",
+        "count": 2
+      },
+      {
+        "name": "Bahawalpur",
+        "count": 1
+      }
+    ],
+    "Palestine": [
+      {
+        "name": "Jerusalem",
+        "count": 1
+      }
+    ],
+    "Paraguay": [
+      {
+        "name": "Asunción",
+        "count": 1
+      }
+    ],
+    "Peru": [
+      {
+        "name": "Lima",
+        "count": 1
+      }
+    ],
+    "Poland": [
+      {
+        "name": "Szczecin",
+        "count": 2
+      },
+      {
+        "name": "Lublin",
+        "count": 1
+      },
+      {
+        "name": "Warsaw",
+        "count": 1
+      }
+    ],
+    "Portugal": [
+      {
+        "name": "Coimbra",
+        "count": 2
+      },
+      {
+        "name": "Lisbon",
+        "count": 1
+      }
+    ],
+    "Puerto Rico": [
+      {
+        "name": "Arecibo",
+        "count": 1
+      },
+      {
+        "name": "San Juan",
+        "count": 1
+      }
+    ],
+    "Romania": [
+      {
+        "name": "Bucharest",
+        "count": 1
+      }
+    ],
+    "Russia": [
+      {
+        "name": "Moscow",
+        "count": 10
+      }
+    ],
+    "Rwanda": [
+      {
+        "name": "Kigali",
+        "count": 1
+      }
+    ],
+    "Saint Lucia": [
+      {
+        "name": "Castries",
+        "count": 1
+      }
+    ],
+    "Saint Vincent and the Grenadines": [
+      {
+        "name": "Kingstown",
+        "count": 1
+      }
+    ],
+    "San Marino": [
+      {
+        "name": "San Marino",
+        "count": 1
+      }
+    ],
+    "Saudi Arabia": [
+      {
+        "name": "Riyadh",
+        "count": 2
+      }
+    ],
+    "Serbia": [
+      {
+        "name": "Belgrade",
+        "count": 1
+      }
+    ],
+    "Singapore": [
+      {
+        "name": "Singapore",
+        "count": 3
+      }
+    ],
+    "Slovakia": [
+      {
+        "name": "Bratislava",
+        "count": 2
+      }
+    ],
+    "Slovenia": [
+      {
+        "name": "Ljubljana",
+        "count": 2
+      }
+    ],
+    "South Africa": [
+      {
+        "name": "Cape Town",
+        "count": 10
+      },
+      {
+        "name": "Johannesburg",
+        "count": 8
+      },
+      {
+        "name": "Bloemfontein",
+        "count": 5
+      },
+      {
+        "name": "Durban",
+        "count": 4
+      },
+      {
+        "name": "Online / nationwide",
+        "count": 4
+      },
+      {
+        "name": "Pretoria",
+        "count": 4
+      },
+      {
+        "name": "East London",
+        "count": 3
+      },
+      {
+        "name": "Gqeberha",
+        "count": 3
+      },
+      {
+        "name": "Mbombela",
+        "count": 3
+      },
+      {
+        "name": "Polokwane",
+        "count": 3
+      },
+      {
+        "name": "Centurion",
+        "count": 2
+      },
+      {
+        "name": "Ballito",
+        "count": 1
+      },
+      {
+        "name": "Midrand",
+        "count": 1
+      }
+    ],
+    "South Korea": [
+      {
+        "name": "Seoul",
+        "count": 3
+      },
+      {
+        "name": "Daejeon",
+        "count": 1
+      }
+    ],
+    "Spain": [
+      {
+        "name": "Barcelona",
+        "count": 5
+      },
+      {
+        "name": "Madrid",
+        "count": 5
+      },
+      {
+        "name": "El Palmar",
+        "count": 1
+      },
+      {
+        "name": "Granada",
+        "count": 1
+      },
+      {
+        "name": "Lagos",
+        "count": 1
+      }
+    ],
+    "Sweden": [
+      {
+        "name": "Stockholm",
+        "count": 4
+      }
+    ],
+    "Switzerland": [
+      {
+        "name": "Basel",
+        "count": 4
+      },
+      {
+        "name": "Lausanne",
+        "count": 4
+      },
+      {
+        "name": "Geneva",
+        "count": 1
+      },
+      {
+        "name": "St. Gallen",
+        "count": 1
+      },
+      {
+        "name": "Zurich",
+        "count": 1
+      }
+    ],
+    "Syria": [
+      {
+        "name": "Damascus",
+        "count": 1
+      }
+    ],
+    "Taiwan": [
+      {
+        "name": "Taipei",
+        "count": 4
+      }
+    ],
+    "Tajikistan": [
+      {
+        "name": "Dushanbe",
+        "count": 2
+      }
+    ],
+    "Thailand": [
+      {
+        "name": "Bangkok",
+        "count": 1
+      },
+      {
+        "name": "Bangkok Noi",
+        "count": 1
+      }
+    ],
+    "Togo": [
+      {
+        "name": "Lomé",
+        "count": 1
+      }
+    ],
+    "Trinidad and Tobago": [
+      {
+        "name": "Port of Spain",
+        "count": 1
+      }
+    ],
+    "Turkmenistan": [
+      {
+        "name": "Ashgabat",
+        "count": 1
+      }
+    ],
+    "Türkiye": [
+      {
+        "name": "Ankara",
+        "count": 4
+      },
+      {
+        "name": "Istanbul",
+        "count": 1
+      },
+      {
+        "name": "Kayseri",
+        "count": 1
+      }
+    ],
+    "Ukraine": [
+      {
+        "name": "Kyiv",
+        "count": 1
+      }
+    ],
+    "United Arab Emirates": [
+      {
+        "name": "Dubai",
+        "count": 8
+      },
+      {
+        "name": "Abu Dhabi",
+        "count": 3
+      },
+      {
+        "name": "Sharjah",
+        "count": 2
+      }
+    ],
+    "United Kingdom": [
+      {
+        "name": "London",
+        "count": 20
+      },
+      {
+        "name": "Belfast",
+        "count": 6
+      },
+      {
+        "name": "Oxford",
+        "count": 6
+      },
+      {
+        "name": "Manchester",
+        "count": 5
+      },
+      {
+        "name": "Edinburgh",
+        "count": 4
+      },
+      {
+        "name": "Leeds",
+        "count": 4
+      },
+      {
+        "name": "Glasgow",
+        "count": 3
+      },
+      {
+        "name": "Birmingham",
+        "count": 2
+      },
+      {
+        "name": "Bristol",
+        "count": 2
+      },
+      {
+        "name": "Cardiff",
+        "count": 2
+      },
+      {
+        "name": "Doncaster",
+        "count": 2
+      },
+      {
+        "name": "Liverpool",
+        "count": 2
+      },
+      {
+        "name": "Newcastle upon Tyne",
+        "count": 2
+      },
+      {
+        "name": "Sheffield",
+        "count": 2
+      },
+      {
+        "name": "Swansea",
+        "count": 2
+      },
+      {
+        "name": "Aberdeen",
+        "count": 1
+      },
+      {
+        "name": "Buckingham",
+        "count": 1
+      },
+      {
+        "name": "Burnham",
+        "count": 1
+      },
+      {
+        "name": "Dundee",
+        "count": 1
+      },
+      {
+        "name": "Durham",
+        "count": 1
+      },
+      {
+        "name": "Hitchin",
+        "count": 1
+      },
+      {
+        "name": "Ilkeston",
+        "count": 1
+      },
+      {
+        "name": "Northampton",
+        "count": 1
+      },
+      {
+        "name": "Reedham",
+        "count": 1
+      },
+      {
+        "name": "Rushden",
+        "count": 1
+      },
+      {
+        "name": "Southampton",
+        "count": 1
+      },
+      {
+        "name": "Stanmore",
+        "count": 1
+      },
+      {
+        "name": "Totnes",
+        "count": 1
+      },
+      {
+        "name": "Worcester",
+        "count": 1
+      }
+    ],
+    "United States": [
+      {
+        "name": "Portland",
+        "count": 17
+      },
+      {
+        "name": "Baltimore",
+        "count": 14
+      },
+      {
+        "name": "Boston",
+        "count": 13
+      },
+      {
+        "name": "Miami",
+        "count": 13
+      },
+      {
+        "name": "New York",
+        "count": 11
+      },
+      {
+        "name": "Ann Arbor",
+        "count": 9
+      },
+      {
+        "name": "Los Angeles",
+        "count": 8
+      },
+      {
+        "name": "Philadelphia",
+        "count": 8
+      },
+      {
+        "name": "Madison",
+        "count": 7
+      },
+      {
+        "name": "Atlanta",
+        "count": 6
+      },
+      {
+        "name": "Dallas",
+        "count": 6
+      },
+      {
+        "name": "Salt Lake City",
+        "count": 6
+      },
+      {
+        "name": "San Francisco",
+        "count": 6
+      },
+      {
+        "name": "Phoenix",
+        "count": 5
+      },
+      {
+        "name": "Chicago",
+        "count": 4
+      },
+      {
+        "name": "Denver",
+        "count": 4
+      },
+      {
+        "name": "Houston",
+        "count": 4
+      },
+      {
+        "name": "Irvine",
+        "count": 4
+      },
+      {
+        "name": "La Jolla",
+        "count": 4
+      },
+      {
+        "name": "Nashville",
+        "count": 4
+      },
+      {
+        "name": "Pittsburgh",
+        "count": 4
+      },
+      {
+        "name": "Sacramento",
+        "count": 4
+      },
+      {
+        "name": "Seattle",
+        "count": 4
+      },
+      {
+        "name": "Bethesda",
+        "count": 3
+      },
+      {
+        "name": "Cleveland",
+        "count": 3
+      },
+      {
+        "name": "Durham",
+        "count": 3
+      },
+      {
+        "name": "Gainesville",
+        "count": 3
+      },
+      {
+        "name": "Washington",
+        "count": 3
+      },
+      {
+        "name": "Albuquerque",
+        "count": 2
+      },
+      {
+        "name": "Aurora",
+        "count": 2
+      },
+      {
+        "name": "Bellaire",
+        "count": 2
+      },
+      {
+        "name": "Beverly Hills",
+        "count": 2
+      },
+      {
+        "name": "Honolulu",
+        "count": 2
+      },
+      {
+        "name": "Indianapolis",
+        "count": 2
+      },
+      {
+        "name": "Little Rock",
+        "count": 2
+      },
+      {
+        "name": "McAllen",
+        "count": 2
+      },
+      {
+        "name": "Memphis",
+        "count": 2
+      },
+      {
+        "name": "Milwaukee",
+        "count": 2
+      },
+      {
+        "name": "Online / nationwide",
+        "count": 2
+      },
+      {
+        "name": "Palo Alto",
+        "count": 2
+      },
+      {
+        "name": "Rochester",
+        "count": 2
+      },
+      {
+        "name": "San Antonio",
+        "count": 2
+      },
+      {
+        "name": "St. Louis",
+        "count": 2
+      },
+      {
+        "name": "Stanford",
+        "count": 2
+      },
+      {
+        "name": "Teaneck",
+        "count": 2
+      },
+      {
+        "name": "Anchorage",
+        "count": 1
+      },
+      {
+        "name": "Augusta",
+        "count": 1
+      },
+      {
+        "name": "Austin",
+        "count": 1
+      },
+      {
+        "name": "Bakersfield",
+        "count": 1
+      },
+      {
+        "name": "Baton Rouge",
+        "count": 1
+      },
+      {
+        "name": "Birmingham",
+        "count": 1
+      },
+      {
+        "name": "Blue Springs",
+        "count": 1
+      },
+      {
+        "name": "CDR\n\nColumbia",
+        "count": 1
+      },
+      {
+        "name": "Carmel",
+        "count": 1
+      },
+      {
+        "name": "Cincinnati",
+        "count": 1
+      },
+      {
+        "name": "Clearwater",
+        "count": 1
+      },
+      {
+        "name": "Columbia",
+        "count": 1
+      },
+      {
+        "name": "Columbus",
+        "count": 1
+      },
+      {
+        "name": "Danbury",
+        "count": 1
+      },
+      {
+        "name": "Davis",
+        "count": 1
+      },
+      {
+        "name": "Deerfield Beach",
+        "count": 1
+      },
+      {
+        "name": "Des Moines",
+        "count": 1
+      },
+      {
+        "name": "East Lansing",
+        "count": 1
+      },
+      {
+        "name": "East Setauket",
+        "count": 1
+      },
+      {
+        "name": "Erie",
+        "count": 1
+      },
+      {
+        "name": "Evanston",
+        "count": 1
+      },
+      {
+        "name": "Fairfax",
+        "count": 1
+      },
+      {
+        "name": "Farmers Branch (Dallas metro)",
+        "count": 1
+      },
+      {
+        "name": "Florence",
+        "count": 1
+      },
+      {
+        "name": "Fort Lauderdale",
+        "count": 1
+      },
+      {
+        "name": "Hartford",
+        "count": 1
+      },
+      {
+        "name": "Hilo",
+        "count": 1
+      },
+      {
+        "name": "Hollywood",
+        "count": 1
+      },
+      {
+        "name": "Iowa City",
+        "count": 1
+      },
+      {
+        "name": "Jacksonville",
+        "count": 1
+      },
+      {
+        "name": "Kahului",
+        "count": 1
+      },
+      {
+        "name": "Kailua-Kona",
+        "count": 1
+      },
+      {
+        "name": "Kansas City",
+        "count": 1
+      },
+      {
+        "name": "King of Prussia",
+        "count": 1
+      },
+      {
+        "name": "La Crosse",
+        "count": 1
+      },
+      {
+        "name": "Laramie",
+        "count": 1
+      },
+      {
+        "name": "Laurel",
+        "count": 1
+      },
+      {
+        "name": "Lawrence",
+        "count": 1
+      },
+      {
+        "name": "Lexington",
+        "count": 1
+      },
+      {
+        "name": "Lincoln",
+        "count": 1
+      },
+      {
+        "name": "Littleton (Denver metro)",
+        "count": 1
+      },
+      {
+        "name": "Logan",
+        "count": 1
+      },
+      {
+        "name": "Louisville",
+        "count": 1
+      },
+      {
+        "name": "Minneapolis",
+        "count": 1
+      },
+      {
+        "name": "Minneapolis / Little Canada",
+        "count": 1
+      },
+      {
+        "name": "Morgantown",
+        "count": 1
+      },
+      {
+        "name": "Moscow",
+        "count": 1
+      },
+      {
+        "name": "Newark",
+        "count": 1
+      },
+      {
+        "name": "Newton (Boston metro)",
+        "count": 1
+      },
+      {
+        "name": "Norwell",
+        "count": 1
+      },
+      {
+        "name": "Oak Park",
+        "count": 1
+      },
+      {
+        "name": "Oklahoma City",
+        "count": 1
+      },
+      {
+        "name": "Orange",
+        "count": 1
+      },
+      {
+        "name": "Providence",
+        "count": 1
+      },
+      {
+        "name": "Raleigh",
+        "count": 1
+      },
+      {
+        "name": "Rapid City",
+        "count": 1
+      },
+      {
+        "name": "Reno",
+        "count": 1
+      },
+      {
+        "name": "Richmond",
+        "count": 1
+      },
+      {
+        "name": "Rochester Hills (Detroit metro)",
+        "count": 1
+      },
+      {
+        "name": "Salem",
+        "count": 1
+      },
+      {
+        "name": "San Diego",
+        "count": 1
+      },
+      {
+        "name": "Santa Barbara",
+        "count": 1
+      },
+      {
+        "name": "Schenectady",
+        "count": 1
+      },
+      {
+        "name": "Scottsdale",
+        "count": 1
+      },
+      {
+        "name": "Silver Spring",
+        "count": 1
+      },
+      {
+        "name": "Sioux Falls",
+        "count": 1
+      },
+      {
+        "name": "Springfield",
+        "count": 1
+      },
+      {
+        "name": "St. Paul",
+        "count": 1
+      },
+      {
+        "name": "Stillwater",
+        "count": 1
+      },
+      {
+        "name": "Stuart",
+        "count": 1
+      },
+      {
+        "name": "Suite B\n\nFargo",
+        "count": 1
+      },
+      {
+        "name": "Tallahassee",
+        "count": 1
+      },
+      {
+        "name": "Trenton",
+        "count": 1
+      },
+      {
+        "name": "Waterbury",
+        "count": 1
+      },
+      {
+        "name": "Westbury",
+        "count": 1
+      },
+      {
+        "name": "Westport",
+        "count": 1
+      },
+      {
+        "name": "‘Aiea",
+        "count": 1
+      }
+    ],
+    "United States Virgin Islands": [
+      {
+        "name": "St. Thomas",
+        "count": 1
+      }
+    ],
+    "Uzbekistan": [
+      {
+        "name": "Tashkent",
+        "count": 1
+      }
+    ],
+    "Yemen": [
+      {
+        "name": "Sana'a",
+        "count": 1
+      }
+    ],
+    "Zimbabwe": [
+      {
+        "name": "Bulawayo",
+        "count": 1
+      }
+    ]
+  }
+}
