@@ -55,7 +55,7 @@ async function main(){
  assert.ok((await message({type:'SAVE_PAGE',url:origin+'/admin/',title:'private'})).error);
  assert.ok((await message({type:'SAVE_PAGE',url:'https://external.test/',title:'external'})).error);
  offline=true;
- assert.ok((await (await get('/',true)).text()).includes('Treatment — What can I do today?'));
+ assert.ok((await (await get('/',true)).text()).includes('id="panel-approved"'));
  const blank=await (await get('/eligibility/',true)).text();assert.ok(!blank.includes('checked='));assert.ok(blank.includes('id="eligibility-result" aria-labelledby="result-heading" hidden'));
  const snapshot=await get('/assets/data/today_treatments.json');assert.equal(snapshot.ok,true);assert.ok(snapshot.headers.get('X-RPBL-Offline-Saved'));assert.equal((await snapshot.json()).treatments[0].name,approved.name);
  const api=await get('/api/today');assert.equal(api.status,503);assert.equal(api.headers.get('X-RPBL-Offline'),'true');

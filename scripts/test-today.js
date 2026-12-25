@@ -25,7 +25,7 @@ assert.equal(rules.trial({...trial,recruitmentStatus:'Approved'}),false);
 assert.equal(rules.curated([trial,trial]).length,1);
 const list = Array.from({length:12},(_,i)=>({...trial,nctId:'NCT'+String(i).padStart(8,'0'),position:i%10+1})).reverse();
 const sorted=rules.curated(list);assert.equal(sorted.length,10);assert.ok(sorted.every((t,i)=>i===0||sorted[i-1].position<=t.position));
-const expected=['Today','Treatments','Trials','Eligibility','Learn'];
+const expected=['Treatments','Search','Learn','Top Picks','Profile'];
 for (const file of ['index.html','treatments/index.html','eligibility/index.html','discover/trials/index.html','learn/index.html']) {
  const html=fs.readFileSync(file,'utf8');
  for(const cls of ['primary-nav','bottom-nav']) {
