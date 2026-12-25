@@ -21,6 +21,7 @@
      var cleaned=clean(a.href);
      if(!cleaned){a.removeAttribute('href');a.removeAttribute('target');a.setAttribute('aria-disabled','true');a.title='Only direct official HTTPS source links are published.';a.dataset.sourceChecked='';return;}
      a.href=cleaned;a.dataset.sourceChecked=a.getAttribute('href');a.rel='noopener noreferrer';a.removeAttribute('data-event');
+     if(a.closest('.header-actions, .video-platform-links, .source-links'))return;
      var tag=label(cleaned),existing=a.querySelector('.source-label');
      if(existing){existing.textContent=' ['+tag+']';return;}
      if(!a.textContent.includes('['+tag+']')){var span=document.createElement('span');span.className='source-label';span.textContent=' ['+tag+']';a.appendChild(span);}

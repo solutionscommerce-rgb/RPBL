@@ -14,12 +14,12 @@
     },
     {
       "id": "using-ai",
-      "name": "Using AI with RP",
-      "description": "Structured AI Powered Mindset tutorials played in-app from original video files, plus links to free external AI tools (no paid AI API built into this release)."
+      "name": "Using AI for RP",
+      "description": "Practical tutorials for using AI in everyday life with RP."
     },
     {
       "id": "diagnosis-treatments",
-      "name": "Diagnosis and Finding Treatments",
+      "name": "Diagnosis & Treatments",
       "description": "Navigating specialist assessment, genetic testing, centre contact, appointment preparation, and understanding approved treatments versus clinical trials."
     }
   ],

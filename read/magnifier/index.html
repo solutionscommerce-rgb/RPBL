@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magnifier — RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Free in-browser magnifier for people with low vision. Zoom into any part of a web page or image, with adjustable magnification levels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="/assets/css/review.css?v=35">
+<script src="/assets/js/video-links.js?v=35"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="brand" href="/" aria-label="RP Beyond Limits home">
+      <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+      <span>RP BEYOND LIMITS</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Switch to dark mode" title="Dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn" type="button" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Larger text" title="Larger text">A+</button>
+      <a class="icon-btn" href="https://m.me/RPBeyondLimits" target="_blank" rel="noopener noreferrer" aria-label="Message us on Facebook (opens in a new tab)" title="Message us on Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.8 1.3 5.3 3.4 7v3.3l3.2-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-4.1 10-9.1S17.5 2 12 2zm1 12-2.6-2.8L5.5 14l5.3-5.6 2.7 2.8 4.9-2.8L13 14z"/></svg></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Treatments</a></li><li><a href="/discover/">Search</a></li><li><a href="/learn/">Learn</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/organize/">Profile</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li></ul></div>
+<main id="main">
+
+<section class="container">
+  <nav aria-label="Breadcrumb"><a href="/read/">← Reading tools</a></nav>
+  <h1>Magnifier</h1>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:65ch">Use your device camera as a live magnifier. Adjust zoom, contrast and brightness. Freeze frame for easier reading.</p>
+
+  <div class="alert alert-info" id="cam-permission-notice">
+    <strong>Permission required:</strong> Your browser will ask to use the camera. The video stream stays on your device — it is not recorded or uploaded. If you previously denied access, you'll need to reset the camera permission in your browser settings (site information → Permissions → Camera → Allow).
+  </div>
+
+  <div class="alert alert-error" id="cam-error" style="display:none" role="alert"></div>
+
+  <fieldset class="fieldset">
+    <legend class="legend">Magnifier controls</legend>
+    <div class="form-group">
+      <label for="zoom">Zoom: <output for="zoom" id="zoom-out">2.0×</output></label>
+      <input id="zoom" type="range" min="1" max="6" step="0.1" value="2" style="width:100%">
+    </div>
+    <div class="form-group">
+      <label for="brightness">Brightness: <output for="brightness" id="brightness-out">100%</output></label>
+      <input id="brightness" type="range" min="50" max="200" step="5" value="100" style="width:100%">
+    </div>
+    <div class="form-group">
+      <label for="invert">Color mode (high contrast)</label>
+      <select id="invert"><option value="0">Normal</option><option value="1">Inverted (white on black)</option><option value="2">Yellow on black</option></select>
+    </div>
+    <div style="display:flex;gap:var(--sp-3);flex-wrap:wrap">
+      <button class="btn btn-primary" id="start-cam" type="button">▶ Start camera</button>
+      <button class="btn btn-secondary" id="freeze-btn" type="button" disabled>❄ Freeze frame</button>
+      <button class="btn btn-secondary" id="flip-btn" type="button" disabled> Flip camera</button>
+      <button class="btn btn-ghost" id="stop-cam" type="button" disabled>■ Stop</button>
+    </div>
+  </fieldset>
+
+  <div id="cam-container" style="position:relative;background:#000;border-radius:var(--r-md);overflow:hidden;min-height:320px;display:flex;align-items:center;justify-content:center">
+    <video id="cam-video" autoplay playsinline muted style="max-width:100%;max-height:65vh;display:none;object-fit:contain" aria-label="Live camera magnifier preview"></video>
+    <canvas id="cam-canvas" style="display:none;max-width:100%;object-fit:contain" aria-label="Frozen camera frame"></canvas>
+    <p id="cam-placeholder" style="color:#fff;padding:var(--sp-5);text-align:center">
+      <strong>Magnifier is ready.</strong><br>
+      Press <kbd>Start camera</kbd> to begin.<br>
+      <span style="font-size:0.85rem;opacity:0.7">Browser will ask permission to use your camera.</span>
+    </p>
+    <div id="cam-loading" style="display:none;position:absolute;inset:0;background:rgba(0,0,0,0.7);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div class="spinner" style="border-color:#333;border-top-color:#c9a227"></div>
+      <p style="margin-top:var(--sp-3)">Requesting camera permission…</p>
+    </div>
+  </div>
+
+  <div class="card mt-4" style="font-size:0.92rem">
+    <h3 style="margin-top:0">Tips for using the magnifier</h3>
+    <ul style="margin:0;padding-left:var(--sp-5);color:var(--text-muted)">
+      <li><strong>Hold the device steady</strong> — small movements are amplified at high zoom.</li>
+      <li><strong>Increase brightness</strong> for printed text on dark paper.</li>
+      <li><strong>Yellow on black</strong> mode is often easier on the eyes for long reading.</li>
+      <li><strong>Freeze frame</strong> to capture and read a section without holding the camera still.</li>
+      <li><strong>Press Esc</strong> or click Stop to release the camera when you're done.</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+(function(){
+  const video = document.getElementById("cam-video");
+  const canvas = document.getElementById("cam-canvas");
+  const ph = document.getElementById("cam-placeholder");
+  const loading = document.getElementById("cam-loading");
+  const container = document.getElementById("cam-container");
+  const startBtn = document.getElementById("start-cam");
+  const stopBtn = document.getElementById("stop-cam");
+  const freezeBtn = document.getElementById("freeze-btn");
+  const flipBtn = document.getElementById("flip-btn");
+  const zoom = document.getElementById("zoom");
+  const brightness = document.getElementById("brightness");
+  const invert = document.getElementById("invert");
+  const zoomOut = document.getElementById("zoom-out");
+  const brOut = document.getElementById("brightness-out");
+  const errorBox = document.getElementById("cam-error");
+  let stream = null; let frozen = false; let currentFacing = "environment";
+
+  function showError(msg, hint) {
+    errorBox.innerHTML = "<strong>" + msg + "</strong>" + (hint ? "<br>" + hint : "");
+    errorBox.style.display = "block";
+    setTimeout(function(){ errorBox.style.display = "none"; errorBox.innerHTML = ""; }, 8000);
+  }
+  function hideError() { errorBox.style.display = "none"; errorBox.innerHTML = ""; }
+
+  function applyFilters() {
+    const inv = invert.value;
+    let filterStr = "brightness(" + brightness.value + "%) ";
+    if (inv === "1") filterStr += "invert(1) ";
+    if (inv === "2") filterStr += "sepia(1) hue-rotate(180deg) invert(1) ";
+    video.style.filter = filterStr;
+    canvas.style.filter = filterStr;
+    if (inv === "2") { video.style.background = "#000"; }
+    else { video.style.background = "#000"; }
+  }
+  function applyTransform() {
+    const z = parseFloat(zoom.value);
+    video.style.transform = "scale(" + z + ")";
+    canvas.style.transform = "scale(" + z + ")";
+  }
+  zoom.addEventListener("input", function(){ zoomOut.textContent = parseFloat(zoom.value).toFixed(1) + "×"; applyTransform(); });
+  brightness.addEventListener("input", function(){ brOut.textContent = brightness.value + "%"; applyFilters(); });
+  invert.addEventListener("change", applyFilters);
+
+  async function startCamera(facing) {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      showError("Camera not supported", "Your browser doesn't support camera access. Try the latest Chrome, Firefox, Safari, or Edge over HTTPS.");
+      return;
+    }
+    loading.style.display = "flex";
+    hideError();
+    try {
+      // Stop existing stream if any
+      if (stream) {
+        stream.getTracks().forEach(function(t){ t.stop(); });
+        stream = null;
+      }
+      stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: facing, width: { ideal: 1920 }, height: { ideal: 1080 } },
+        audio: false
+      });
+      video.srcObject = stream;
+      video.style.display = "block";
+      video.style.transformOrigin = "center";
+      ph.style.display = "none";
+      loading.style.display = "none";
+      startBtn.disabled = true;
+      stopBtn.disabled = false;
+      freezeBtn.disabled = false;
+      flipBtn.disabled = false;
+      applyFilters();
+      applyTransform();
+    } catch (e) {
+      loading.style.display = "none";
+      let hint = "";
+      if (e.name === "NotAllowedError" || e.name === "PermissionDeniedError") {
+        hint = "Camera permission was denied. To enable: click the camera icon in your browser's address bar → Allow → Reload page. On mobile: check Settings → Site permissions → Camera.";
+      } else if (e.name === "NotFoundError" || e.name === "DevicesNotFoundError") {
+        hint = "No camera device found. Connect a webcam or use a device with a built-in camera.";
+      } else if (e.name === "NotReadableError") {
+        hint = "Camera is being used by another application. Close other video apps (Zoom, Teams, etc.) and try again.";
+      } else if (e.name === "OverconstrainedError") {
+        // Try without facingMode constraint
+        hint = "Trying alternative camera configuration…";
+        try {
+          stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+          video.srcObject = stream;
+          video.style.display = "block";
+          ph.style.display = "none";
+          loading.style.display = "none";
+          startBtn.disabled = true;
+          stopBtn.disabled = false;
+          freezeBtn.disabled = false;
+          applyFilters();
+          applyTransform();
+          return;
+        } catch (e2) {
+          hint = "Could not start any camera: " + e2.message;
+        }
+      } else if (window.location.protocol !== "https:") {
+        hint = "Camera requires HTTPS. This site is loaded over " + window.location.protocol + " — please use the https:// URL.";
+      } else {
+        hint = "Error: " + (e.message || e.name) + ". If this persists, try a different browser or check your camera hardware.";
+      }
+      showError("Could not access camera", hint);
+    }
+  }
+
+  startBtn.addEventListener("click", function(){ startCamera(currentFacing); });
+
+  flipBtn.addEventListener("click", function(){
+    currentFacing = (currentFacing === "environment") ? "user" : "environment";
+    if (stream) startCamera(currentFacing);
+  });
+
+  stopBtn.addEventListener("click", function(){
+    if (stream) { stream.getTracks().forEach(function(t){ t.stop(); }); stream = null; }
+    video.style.display = "none"; canvas.style.display = "none"; ph.style.display = "block";
+    startBtn.disabled = false; stopBtn.disabled = true; freezeBtn.disabled = true; flipBtn.disabled = true;
+    frozen = false; freezeBtn.textContent = "❄ Freeze frame";
+  });
+
+  freezeBtn.addEventListener("click", function(){
+    if (!stream) return;
+    if (!frozen) {
+      // BUG FIX: set canvas dimensions BEFORE getting context (otherwise context resets)
+      const vw = video.videoWidth || 640;
+      const vh = video.videoHeight || 480;
+      canvas.width = vw;
+      canvas.height = vh;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(video, 0, 0, vw, vh);
+      video.style.display = "none"; canvas.style.display = "block";
+      freezeBtn.textContent = "▶ Resume"; frozen = true;
+    } else {
+      video.style.display = "block"; canvas.style.display = "none";
+      freezeBtn.textContent = "❄ Freeze frame"; frozen = false;
+    }
+  });
+
+  // ESC key stops the camera
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && stream) {
+      stopBtn.click();
+    }
+  });
+
+  // Clean up on page unload
+  window.addEventListener("beforeunload", function(){
+    if (stream) { stream.getTracks().forEach(function(t){ t.stop(); }); }
+  });
+})();
+</script>
+</main>
+<footer class="site-footer" role="contentinfo"><div class="container"><p><strong>RP Beyond Limits</strong><br>Practical information and support for life with RP.</p><nav aria-label="Footer"><a href="/about/contact/">Help &amp; Contact</a> · <a href="/about/accessibility/">Accessibility</a> · <a href="/about/privacy/">Privacy</a></nav><p>© 2026 RP Beyond Limits</p></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+<script src="/assets/js/app.js" defer></script>
+</body>
+</html>

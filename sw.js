@@ -1,8 +1,8 @@
 /* Public app shell and explicitly saved pages. Never cache eligibility answers or private APIs. */
-const CACHE = 'rpbbl-v34';
+const CACHE = 'rpbbl-v35';
 const SAVED = 'rpbl-saved-pages-v1';
 const INDEX = '/_offline/saved-index';
-const SHELL = ['/', '/saved/', '/offline.html', '/eligibility/', '/learn/genetic-testing/', '/about/transparency/', '/manifest.json', '/assets/css/styles.css', '/assets/css/treatments.css', '/assets/css/mobile-access.css', '/assets/js/app.js', '/assets/js/touch-reader.js', '/assets/js/source-policy.js', '/assets/js/offline-pages.js', '/assets/js/treatment-rules.js', '/assets/js/treatment-content.js', '/assets/js/eligibility-rules.js', '/assets/js/eligibility.js', '/assets/js/treatments.js', '/assets/img/logo.png', '/assets/img/icon-192.png'];
+const SHELL = ['/assets/css/review.css', '/assets/js/video-links.js', '/assets/js/treatment-home.js', '/assets/js/guided-search.js', '/', '/saved/', '/offline.html', '/eligibility/', '/learn/genetic-testing/', '/about/transparency/', '/manifest.json', '/assets/css/styles.css', '/assets/css/treatments.css', '/assets/css/mobile-access.css', '/assets/js/app.js', '/assets/js/touch-reader.js', '/assets/js/source-policy.js', '/assets/js/offline-pages.js', '/assets/js/treatment-rules.js', '/assets/js/treatment-content.js', '/assets/js/eligibility-rules.js', '/assets/js/eligibility.js', '/assets/js/treatments.js', '/assets/img/logo.png', '/assets/img/icon-192.png'];
 const EDITORIAL = ['/assets/data/today_treatments.json', '/assets/data/curated_trials.json', '/assets/data/treatments_catalog.json'];
 const PUBLIC_DATA = ['/assets/data/videos.json', '/assets/data/learning_catalog.json', '/assets/data/trials.json', '/assets/data/trial_details.json', '/assets/data/trial_sites.json', '/assets/data/directory.json', '/assets/data/filters.json', '/assets/data/resources.json', '/assets/data/stats.json', '/assets/data/top_picks.json', '/assets/data/daily_living_tools.json'];
 self.addEventListener('install', e => {
@@ -24,6 +24,7 @@ async function savePage(value,title){
     if(api&&api.ok&&(api.headers.get('Content-Type')||'').includes('application/json'))await cache.put('/api/today',await snapshot(api));
     else if(!api||api.status===404||(api.ok&&!(api.headers.get('Content-Type')||'').includes('application/json')))datasets.push('/assets/data/today_treatments.json','/assets/data/curated_trials.json');
     else throw new Error('Verified treatment information is unavailable. Try saving again later.');
+    datasets.push('/assets/data/treatments_catalog.json');
   }
   if(u.pathname.startsWith('/learn'))datasets.push('/assets/data/videos.json','/assets/data/learning_catalog.json');
   if(u.pathname.startsWith('/discover/trials'))datasets.push('/assets/data/trials.json','/assets/data/trial_details.json','/assets/data/trial_sites.json');

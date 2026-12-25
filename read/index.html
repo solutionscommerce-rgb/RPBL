@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reading Tools — RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Reading accessibility tools for people with low vision. In-browser magnifier, OCR for printed text, and text-to-speech â€” all without leaving your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="/assets/css/review.css?v=35">
+<script src="/assets/js/video-links.js?v=35"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="brand" href="/" aria-label="RP Beyond Limits home">
+      <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+      <span>RP BEYOND LIMITS</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Switch to dark mode" title="Dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn" type="button" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Larger text" title="Larger text">A+</button>
+      <a class="icon-btn" href="https://m.me/RPBeyondLimits" target="_blank" rel="noopener noreferrer" aria-label="Message us on Facebook (opens in a new tab)" title="Message us on Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.8 1.3 5.3 3.4 7v3.3l3.2-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-4.1 10-9.1S17.5 2 12 2zm1 12-2.6-2.8L5.5 14l5.3-5.6 2.7 2.8 4.9-2.8L13 14z"/></svg></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Treatments</a></li><li><a href="/discover/">Search</a></li><li><a href="/learn/">Learn</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/organize/">Profile</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li></ul></div>
+<main id="main">
+
+<section class="container">
+  <h1>Reading Tools</h1>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:65ch">Browser-supported magnification, OCR, text-to-speech and contrast tools — no app install required.</p>
+
+  <div class="tool-grid">
+    <a class="tool-card" href="/read/magnifier/">
+      <div class="tool-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      <h3>Magnifier</h3>
+      <p>Live camera magnification with contrast controls and freeze frame.</p>
+    </a>
+    <a class="tool-card" href="/read/ocr/">
+      <div class="tool-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></div>
+      <h3>OCR</h3>
+      <p>Read printed text aloud from photos — letters, bills, labels.</p>
+    </a>
+    <a class="tool-card" href="/read/tts/">
+      <div class="tool-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></div>
+      <h3>Read aloud</h3>
+      <p>Built-in text-to-speech for any web page — adjustable rate and voice.</p>
+    </a>
+    <a class="tool-card" href="/settings/">
+      <div class="tool-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6m11-11h-6M7 12H1m17.5-6.5L14 10m-7 4l-4.5 4.5M19.5 19.5L15 15m-7-7L3.5 3.5"/></svg></div>
+      <h3>Contrast</h3>
+      <p>High-contrast mode, dark mode, large-text mode for the whole site.</p>
+    </a>
+  </div>
+
+  <div class="alert alert-info mt-5">
+    <strong>Privacy:</strong> Reading tools run entirely in your browser. OCR text and camera content never leave your device. We do not log, store or transmit what you read.
+  </div>
+
+  <div class="alert alert-warning mt-5">
+    <strong>Important:</strong> OCR is approximate. Do not use it to identify medication, interpret prescriptions or make clinical decisions. Always verify printed text with a human reader or the issuing provider.
+  </div>
+</section>
+</main>
+<footer class="site-footer" role="contentinfo"><div class="container"><p><strong>RP Beyond Limits</strong><br>Practical information and support for life with RP.</p><nav aria-label="Footer"><a href="/about/contact/">Help &amp; Contact</a> · <a href="/about/accessibility/">Accessibility</a> · <a href="/about/privacy/">Privacy</a></nav><p>© 2026 RP Beyond Limits</p></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+<script src="/assets/js/app.js" defer></script>
+</body>
+</html>

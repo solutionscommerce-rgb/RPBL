@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {render,allowed}=require('../assets/js/video-links.js');
+const both=render({facebook_url:'https://www.facebook.com/RPBeyondLimits/videos/123456789/',youtube_id:'abcdefghijk'});
+assert(both.indexOf('Watch on Facebook')<both.indexOf('Watch on YouTube'));
+assert(!render({youtube_id:'abcdefghijk'}).includes('Watch on Facebook'));
+assert.equal(allowed('https://www.facebook.com/RPBeyondLimits/','facebook'),'');
+assert.equal(allowed('javascript:alert(1)','facebook'),'');
+assert.equal(allowed('https://facebook.com.evil.test/videos/123/','facebook'),'');
+assert(!render({facebook_url:'https://facebook.com/RPBeyondLimits/'}).includes('<a '));
+console.log('PASS: platform ordering, missing matches, and URL validation');

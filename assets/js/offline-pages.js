@@ -8,7 +8,7 @@
  }
  function init(){
    var main=document.querySelector('main');if(!main)return;
-   var bar=document.createElement('div');bar.className='offline-toolbar container';bar.dataset.noRead='';bar.innerHTML='<button type="button" class="btn btn-secondary" id="save-page-offline">Save page offline</button> <a href="/saved/">Saved pages</a><span id="offline-save-status" role="status"></span>';main.prepend(bar);
+   var bar=document.createElement('div');bar.className='offline-toolbar container';bar.dataset.noRead='';bar.innerHTML='<button type="button" class="btn btn-secondary" id="save-page-offline">Save page offline</button> <a href="/saved/">Saved pages</a><span id="offline-save-status" role="status"></span>';main.append(bar);
    bar.querySelector('button').addEventListener('click',async function(e){
      var status=bar.querySelector('[role="status"]');e.target.disabled=true;status.textContent='Saving page and reading assets…';
      try{await request('SAVE_PAGE',{url:location.href,title:document.title});status.textContent=location.pathname.startsWith('/eligibility')?'Questionnaire saved. Your answers and result were not saved.':'Page saved for offline reading. Videos and external sources need a connection.';}

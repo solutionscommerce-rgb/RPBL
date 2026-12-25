@@ -4,32 +4,28 @@
   "disclaimer": "RP Beyond Limits does not hold stock, process checkout, or share your health data with sellers. Links open official manufacturer or specialist low-vision marketplaces in a new tab where you can verify live pricing, regional shipping, and return policies.",
   "categories": [
     {
-      "id": "all",
-      "label": "All Top Picks (18)"
-    },
-    {
       "id": "mobility",
-      "label": "Mobility (3)"
+      "label": "Mobility"
     },
     {
       "id": "glare-lighting",
-      "label": "Glare & Lighting (3)"
+      "label": "Glare & Lighting"
     },
     {
       "id": "magnification",
-      "label": "Magnification (3)"
+      "label": "Magnification"
     },
     {
       "id": "home-daily",
-      "label": "Home & Daily Tasks (3)"
+      "label": "Home & Daily Tasks"
     },
     {
       "id": "free-apps",
-      "label": "Free Assistive Apps (3)"
+      "label": "Digital Tools"
     },
     {
       "id": "marketplaces",
-      "label": "Specialist Marketplaces (3)"
+      "label": "Specialist Marketplaces"
     }
   ],
   "items": [
@@ -336,6 +332,38 @@
         {
           "label": "Visit MaxiAids",
           "url": "https://www.maxiaids.com/"
+        }
+      ]
+    },
+    {
+      "id": "digital-google-gemini-free-web",
+      "name": "Google Gemini (Free Web)",
+      "category": "free-apps",
+      "icon": "app",
+      "tagline": "External free web AI assistant for summarising text or drafting emails.",
+      "rp_benefit": "Use the tutorials in Learn to explore practical tasks.",
+      "region_note": "Check the provider for supported devices and countries.",
+      "pricing_note": "Free option available; provider terms apply.",
+      "links": [
+        {
+          "label": "Open tool",
+          "url": "https://gemini.google.com/"
+        }
+      ]
+    },
+    {
+      "id": "digital-chatgpt-free-web",
+      "name": "ChatGPT (Free Web)",
+      "category": "free-apps",
+      "icon": "app",
+      "tagline": "External AI assistant for everyday questions, writing and learning.",
+      "rp_benefit": "Use the tutorials in Learn to explore practical tasks.",
+      "region_note": "Check the provider for supported devices and countries.",
+      "pricing_note": "Free option available; provider terms apply.",
+      "links": [
+        {
+          "label": "Open tool",
+          "url": "https://chatgpt.com/"
         }
       ]
     }

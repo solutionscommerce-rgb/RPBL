@@ -1282,7 +1282,7 @@
 
       load();
     }
-    return { init };
+    return { init, buildCard };
   })();
 
   // -------------------------------------------------- Resource detail page
@@ -1565,6 +1565,7 @@
         <h3 style="margin-top:var(--sp-3);font-size:1.1rem;line-height:1.35"><button type="button" class="video-play-btn" data-embed="${escapeHtml(embedUrl)}" data-title="${escapeHtml(v.title)}" data-yt-url="${escapeHtml(ytUrl)}" style="background:none;border:none;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:none">${escapeHtml(v.title)}</button></h3>
         ${v.description ? `<p class="card-meta" style="display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${escapeHtml(v.description)}</p>` : ""}
         ${dateStr ? `<p class="card-meta" style="font-size:0.85rem">Published ${dateStr}</p>` : ""}
+        ${window.VideoLinks ? window.VideoLinks.render(v) : ""}
       </div>`;
     }
 
@@ -2314,6 +2315,6 @@
   } else { init(); }
 
   // expose for debugging & page scripts
-  global.RPBL = { A11Y, TTS, API, Analytics, AppShortcut, safeUrl, announce: UIFeedback.announce, copyText: UIFeedback.copyText };
+  global.RPBL = { Directory, StaticData, A11Y, TTS, API, Analytics, AppShortcut, safeUrl, announce: UIFeedback.announce, copyText: UIFeedback.copyText };
 
 })(window);
