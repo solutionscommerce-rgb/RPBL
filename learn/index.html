@@ -12,12 +12,14 @@
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
-<meta name="description" content="Organised Retinitis Pigmentosa learning tracks: Daily Life with RP, Accessibility, Using AI with RP, and Diagnosis &amp; Treatments.">
+<meta name="description" content="Organised Retinitis Pigmentosa learning tracks: Daily Life with RP, Accessibility, Using AI for RP, and Diagnosis &amp; Treatments.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/styles.css?v=34">
-<link rel="stylesheet" href="/assets/css/mobile-access.css?v=34">
+<link rel="stylesheet" href="/assets/css/styles.css?v=35">
+<link rel="stylesheet" href="/assets/css/mobile-access.css?v=35">
+<link rel="stylesheet" href="/assets/css/review.css?v=35">
+<script src="/assets/js/video-links.js?v=35"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -29,9 +31,9 @@
         <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
         <span>RP BEYOND LIMITS</span>
       </a>
-      <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
+      <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
       <div class="header-actions">
-        <a class="icon-btn" href="/settings/" aria-label="Accessibility settings" title="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a>
+        <a class="icon-btn" href="https://m.me/RPBeyondLimits" target="_blank" rel="noopener noreferrer" aria-label="Message us on Facebook (opens in a new tab)" title="Message us on Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.8 1.3 5.3 3.4 7v3.3l3.2-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-4.1 10-9.1S17.5 2 12 2zm1 12-2.6-2.8L5.5 14l5.3-5.6 2.7 2.8 4.9-2.8L13 14z"/></svg></a>
         <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       </div>
     </div>
@@ -44,25 +46,18 @@
         <button type="button" class="a11y-pill" name="textSize" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Toggle larger text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg><span class="a11y-label-full">Text Size</span><span class="a11y-label-short">Text +</span></button>
         <button type="button" class="a11y-pill" name="contrast" data-a11y-toggle="contrast" data-a11y-value="high" aria-label="Toggle high contrast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor"/></svg><span class="a11y-label-full">High Contrast</span><span class="a11y-label-short">Contrast</span></button>
         <button type="button" class="a11y-pill" name="invert" data-a11y-toggle="invert" data-a11y-value="smart" aria-label="Toggle smart colour inversion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg><span class="a11y-label-full">Smart Invert</span><span class="a11y-label-short">Invert</span></button>
-      <button type="button" class="a11y-pill" data-tts-trigger aria-expanded="false" aria-controls="rpbl-tts-panel" aria-label="Read Aloud Off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="a11y-label-full">Read Aloud Off</span><span class="a11y-label-short">Read Off</span></button></div>
+      <button type="button" class="a11y-pill" data-tts-trigger aria-expanded="false" aria-controls="rpbl-tts-panel" aria-label="Read Aloud Off" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="a11y-label-full">Read Aloud Off</span><span class="a11y-label-short">Read Aloud Off</span></button></div>
     </div>
   </div>
 </header>
-<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Today</a></li><li><a href="/treatments/">Treatments</a></li><li><a href="/discover/trials/">Trials</a></li><li><a href="/eligibility/">Eligibility</a></li><li><a href="/learn/">Learn</a></li><li><a href="/discover/">Find specialists</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/tools/">Daily Living Tools</a></li><li><a href="/saved/">Saved pages</a></li><li><a href="/organize/">Profile</a></li><li><a href="/settings/">Accessibility settings</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li><li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li></ul></div>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Treatments</a></li><li><a href="/discover/">Search</a></li><li><a href="/learn/">Learn</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/organize/">Profile</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li></ul></div>
 
 <main id="main">
 <section class="container">
   <h1>Learning Centre</h1>
-  <p style="color:var(--text-muted);font-size:1.05rem;max-width:70ch">Organised Retinitis Pigmentosa education across four clear tracks. Filter by category or keyword to browse playlists and watch videos directly in-app.</p>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:70ch">Practical videos to help you understand RP and manage everyday life.</p>
 
-  <div class="a11y-bar">
-    <span class="a11y-label">Quick adjustments:</span>
-    <button type="button" name="theme" data-a11y-toggle="theme" data-a11y-value="dark">Dark mode</button>
-    <button type="button" name="textSize" data-a11y-toggle="textSize" data-a11y-value="large">Larger text</button>
-    <button type="button" name="textSize" data-a11y-toggle="textSize" data-a11y-value="xlarge">Extra-large text</button>
-    <button type="button" name="contrast" data-a11y-toggle="contrast" data-a11y-value="high">High contrast</button>
-    <button type="button" name="invert" data-a11y-toggle="invert" data-a11y-value="smart">Smart inversion</button>
-  </div>
+  
 
   <!-- Filter search within Learning Centre -->
   <div class="form-group" style="max-width:560px">
@@ -71,12 +66,12 @@
   </div>
 
   <!-- 4 Required Learning Categories -->
-  <div class="tab-bar" role="tablist" aria-label="Learning Centre categories" id="learn-category-tabs">
-    <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-learn-cat="all">All 4 Tracks</button>
-    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-learn-cat="daily-life">Daily Life with RP</button>
-    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-learn-cat="accessibility">Accessibility</button>
-    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-learn-cat="using-ai">Using AI with RP</button>
-    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-learn-cat="diagnosis-treatments">Diagnosis &amp; Treatments</button>
+  <div class="category-blocks" role="group" aria-label="Learning Centre categories" id="learn-category-tabs">
+    
+    <button type="button" class="tab-btn" aria-pressed="false" data-learn-cat="daily-life">Daily Life with RP</button>
+    <button type="button" class="tab-btn" aria-pressed="false" data-learn-cat="accessibility">Accessibility</button>
+    <button type="button" class="tab-btn" aria-pressed="false" data-learn-cat="using-ai">Using AI for RP</button>
+    <button type="button" class="tab-btn" aria-pressed="false" data-learn-cat="diagnosis-treatments">Diagnosis &amp; Treatments</button>
   </div>
 
   <div id="learn-category-intro" class="alert alert-info" hidden></div>
@@ -98,11 +93,7 @@
   <div id="organised-videos-grid" class="card-grid card-grid-3" aria-live="polite"></div>
 
   <!-- Free External AI Tools -->
-  <section id="free-ai-tools-box" class="card mt-6" hidden>
-    <h2>Free External AI Tools</h2>
-    <p style="color:var(--text-muted);margin-bottom:var(--sp-3)">Open these free external AI and visual-assistance tools directly:</p>
-    <div id="free-ai-tools-list" class="card-grid card-grid-2"></div>
-  </section>
+  
 
   <!-- Honest Upcoming Original-File Courses -->
   <details class="card mt-6" id="upcoming-courses-details">
@@ -116,7 +107,7 @@
 (function () {
   var catalog = null;
   var videoFeed = null;
-  var activeCat = "all";
+  var activeCat = "daily-life";
   var searchQuery = "";
 
   function esc(s) {
@@ -132,6 +123,7 @@
   }
 
   function renderAll() {
+    document.querySelectorAll("[data-learn-cat]").forEach(function(b){var on=b.dataset.learnCat===activeCat;b.classList.toggle("is-active",on);b.setAttribute("aria-pressed",String(on));});
     var intro = document.getElementById("learn-category-intro");
     var plGrid = document.getElementById("organised-playlists-grid");
     var plCount = document.getElementById("organised-playlists-count");
@@ -211,7 +203,7 @@
             '<div style="padding:var(--sp-3);display:flex;flex-direction:column;gap:6px;flex:1">' +
               '<span class="chip" style="align-self:flex-start">' + esc(catLabel) + '</span>' +
               '<h3 style="font-size:1.02rem;line-height:1.35;margin:0"><a href="' + esc(watchHref) + '" style="text-decoration:none;color:inherit">' + esc(v.title) + '</a></h3>' +
-              (dateStr ? '<p class="card-meta" style="margin:auto 0 0;font-size:0.85rem">Published ' + esc(dateStr) + '</p>' : '') +
+              (dateStr ? '<p class="card-meta" style="margin:auto 0 0;font-size:0.85rem">Published ' + esc(dateStr) + '</p>' : '') + window.VideoLinks.render(v) +
             '</div>' +
           '</article>';
         }).join("");
@@ -250,7 +242,7 @@
       document.querySelectorAll("[data-learn-cat]").forEach(function (b) {
         var on = b === btn;
         b.classList.toggle("is-active", on);
-        b.setAttribute("aria-selected", String(on));
+        b.setAttribute("aria-pressed", String(on));
       });
       renderAll();
     });
@@ -276,47 +268,11 @@
 </script>
 </main>
 
-<footer class="site-footer" role="contentinfo">
-<div class="container"><aside class="noncommercial-policy" aria-label="Noncommercial treatment policy"><p>RP Beyond Limits is not for commercial purpose. We do not take sponsored placements or affiliate commissions.</p><a href="/about/transparency/">How we make money: We don’t from treatments · How we choose Top 10</a></aside></div>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <h4>RP Beyond Limits</h4>
-        <p style="color:rgba(255,255,255,0.75);font-size:0.9rem">A global directory of Retinitis Pigmentosa specialists, clinical trials, and practical accessibility tools for people with low vision.</p>
-        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem">© 2026 RP Beyond Limits.</p>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="/today/">Today</a></li>
-          <li><a href="/discover/">Search Specialists</a></li>
-          <li><a href="/discover/trials/">Treatments &amp; Clinical Trials</a></li>
-          <li><a href="/learn/">Learn</a></li>
-          <li><a href="/top-picks/">Top Picks</a></li>
-          <li><a href="/tools/">Daily Living Tools</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Account &amp; Support</h4>
-        <ul>
-          <li><a href="/organize/">Profile</a></li>
-          <li><a href="/settings/">Accessibility Settings</a></li>
-          <li><a href="/about/contact/">Help &amp; Contact</a></li>
-          <li><a href="/about/">About</a></li>
-          <li><a href="/about/privacy/">Privacy</a></li>
-          <li><a href="/about/accessibility/">Accessibility Statement</a></li>
-          <li><a href="/assets/RP-Beyond-Limits-App.html" data-install-app>Save App to Home Screen</a></li>
-          <li><a href="/admin/">Admin Console</a></li>
-        </ul>
-      </div>
-    </div>
-    <p style="color:rgba(255,255,255,0.45);font-size:0.82rem;margin-top:var(--sp-5)">Listing is informational only. It does not imply endorsement or treatment recommendation. Always verify details directly with the provider.</p>
-  </div>
-</footer>
-<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-7 9 7v11H3z"/></svg><span>Today</span></a></li><li><a href="/treatments/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg><span>Treatments</span></a></li><li><a href="/discover/trials/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3v7L4 20h16l-5-10V3"/></svg><span>Trials</span></a></li><li><a href="/eligibility/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg><span>Eligibility</span></a></li><li><a href="/learn/" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v16H4zM13 4h7v16h-7z"/></svg><span>Learn</span></a></li></ul></nav>
-<script src="/assets/js/source-policy.js?v=34" defer></script>
-<script src="/assets/js/touch-reader.js?v=34" defer></script>
-<script src="/assets/js/offline-pages.js?v=34" defer></script>
-<script src="/assets/js/app.js?v=34" defer></script>
+<footer class="site-footer" role="contentinfo"><div class="container"><p><strong>RP Beyond Limits</strong><br>Practical information and support for life with RP.</p><nav aria-label="Footer"><a href="/about/contact/">Help &amp; Contact</a> · <a href="/about/accessibility/">Accessibility</a> · <a href="/about/privacy/">Privacy</a></nav><p>© 2026 RP Beyond Limits</p></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+<script src="/assets/js/source-policy.js?v=35" defer></script>
+<script src="/assets/js/touch-reader.js?v=35" defer></script>
+<script src="/assets/js/offline-pages.js?v=35" defer></script>
+<script src="/assets/js/app.js?v=35" defer></script>
 </body>
 </html>
