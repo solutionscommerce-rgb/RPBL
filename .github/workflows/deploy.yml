@@ -10,8 +10,8 @@ jobs:
   test-and-deploy:
     runs-on: ubuntu-latest
     env:
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_ORG_ID: team_M83VEuD4ACNiEkEV3f1jxweb
+      VERCEL_PROJECT_ID: prj_WgHjNsPBQiuC7vEnDeDI0IJfT1rI
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -27,11 +27,8 @@ jobs:
       - name: Install Vercel CLI
         run: npm install --global vercel@latest
 
-      - name: Pull Vercel environment info
-        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
-
-      - name: Build project artifacts
-        run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
-
       - name: Deploy production build to Vercel
-        run: vercel deploy --prebuilt --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
+        run: |
+          TOKEN=$(printf '%s' "${{ secrets.VERCEL_TOKEN }}" | tr -d '[:space:]')
+          vercel project ls --scope abmc2 --token="$TOKEN"
+          vercel deploy --prod --yes --scope abmc2 --token="$TOKEN"
