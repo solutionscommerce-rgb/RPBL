@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Read aloud — RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Free text-to-speech tool. Paste any text and have it read aloud with adjustable speed and voice. Works entirely in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="/assets/css/review.css?v=35">
+<script src="/assets/js/video-links.js?v=35"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="brand" href="/" aria-label="RP Beyond Limits home">
+      <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+      <span>RP BEYOND LIMITS</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Switch to dark mode" title="Dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn" type="button" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Larger text" title="Larger text">A+</button>
+      <a class="icon-btn" href="https://m.me/RPBeyondLimits" target="_blank" rel="noopener noreferrer" aria-label="Message us on Facebook (opens in a new tab)" title="Message us on Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.8 1.3 5.3 3.4 7v3.3l3.2-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-4.1 10-9.1S17.5 2 12 2zm1 12-2.6-2.8L5.5 14l5.3-5.6 2.7 2.8 4.9-2.8L13 14z"/></svg></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Treatments</a></li><li><a href="/discover/">Search</a></li><li><a href="/learn/">Learn</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/organize/">Profile</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li></ul></div>
+<main id="main">
+
+<section class="container">
+  <nav aria-label="Breadcrumb"><a href="/read/">← Reading tools</a></nav>
+  <h1>Read aloud</h1>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:65ch">Paste text or pick any text on this site and have it read aloud. Uses your browser's built-in speech.</p>
+
+  <fieldset class="fieldset">
+    <legend class="legend">Read aloud</legend>
+    <div class="form-group">
+      <label for="tts-text">Text to read</label>
+      <textarea id="tts-text" rows="6" placeholder="Paste text here, or use the 'Read selected text' button after highlighting text on this page."></textarea>
+    </div>
+    <div class="form-group">
+      <label for="tts-voice">Voice</label>
+      <select id="tts-voice"></select>
+    </div>
+    <div class="form-group">
+      <label for="tts-rate">Rate: <output for="tts-rate" id="tts-rate-out">1.0×</output></label>
+      <input id="tts-rate" type="range" min="0.5" max="2" step="0.05" value="1" style="width:100%">
+    </div>
+    <div style="display:flex;gap:var(--sp-3);flex-wrap:wrap">
+      <button class="btn btn-primary" id="tts-play" type="button">Play</button>
+      <button class="btn btn-secondary" id="tts-pause" type="button" disabled>Pause</button>
+      <button class="btn btn-danger" id="tts-stop" type="button" disabled>Stop</button>
+    </div>
+  </fieldset>
+  <script>
+  (function(){
+    const voiceSel = document.getElementById("tts-voice");
+    const rate = document.getElementById("tts-rate");
+    const text = document.getElementById("tts-text");
+    const play = document.getElementById("tts-play");
+    const pause = document.getElementById("tts-pause");
+    const stop = document.getElementById("tts-stop");
+    const rateOut = document.getElementById("tts-rate-out");
+    function loadVoices(){
+      const vs = speechSynthesis.getVoices();
+      voiceSel.innerHTML = vs.map(function(v){return '<option value="'+v.name+'">'+v.name+' ('+v.lang+')</option>'}).join("");
+    }
+    if (speechSynthesis) {
+      speechSynthesis.onvoiceschanged = loadVoices; loadVoices();
+    }
+    rate.addEventListener("input", function(){ rateOut.textContent = parseFloat(rate.value).toFixed(1) + "×"; });
+    play.addEventListener("click", function(){
+      const t = text.value.trim() || (window.getSelection ? window.getSelection().toString() : "");
+      if (!t) { alert("Type text or select text on this page first."); return; }
+      const u = new SpeechSynthesisUtterance(t);
+      u.rate = parseFloat(rate.value);
+      const vn = voiceSel.value; if (vn) {
+        const v = speechSynthesis.getVoices().find(function(v){return v.name === vn;});
+        if (v) u.voice = v;
+      }
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+      pause.disabled = false; stop.disabled = false;
+    });
+    pause.addEventListener("click", function(){
+      if (speechSynthesis.paused) { speechSynthesis.resume(); pause.textContent = "Pause"; }
+      else { speechSynthesis.pause(); pause.textContent = "Resume"; }
+    });
+    stop.addEventListener("click", function(){ speechSynthesis.cancel(); pause.disabled = true; stop.disabled = true; pause.textContent = "Pause"; });
+  })();
+  </script>
+</section>
+</main>
+<footer class="site-footer" role="contentinfo"><div class="container"><p><strong>RP Beyond Limits</strong><br>Practical information and support for life with RP.</p><nav aria-label="Footer"><a href="/about/contact/">Help &amp; Contact</a> · <a href="/about/accessibility/">Accessibility</a> · <a href="/about/privacy/">Privacy</a></nav><p>© 2026 RP Beyond Limits</p></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+<script src="/assets/js/app.js" defer></script>
+</body>
+</html>
