@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-text-size="normal" data-contrast="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OCR — RP Beyond Limits</title>
+<meta name="theme-color" content="#1a237e">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta name="description" content="Free OCR tool for printed text. Take a photo or upload an image and have the text read aloud. Everything runs in your browser â€” no image leaves your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="/assets/css/review.css?v=35">
+<script src="/assets/js/video-links.js?v=35"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a class="brand" href="/" aria-label="RP Beyond Limits home">
+      <span class="brand-logo"><img src="/assets/img/logo.png" alt="RP Beyond Limits" width="36" height="36"></span>
+      <span>RP BEYOND LIMITS</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-a11y-toggle="theme" data-a11y-value="dark" aria-label="Switch to dark mode" title="Dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn" type="button" data-a11y-toggle="textSize" data-a11y-value="large" aria-label="Larger text" title="Larger text">A+</button>
+      <a class="icon-btn" href="https://m.me/RPBeyondLimits" target="_blank" rel="noopener noreferrer" aria-label="Message us on Facebook (opens in a new tab)" title="Message us on Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.8 1.3 5.3 3.4 7v3.3l3.2-1.8c1.1.3 2.2.5 3.4.5 5.5 0 10-4.1 10-9.1S17.5 2 12 2zm1 12-2.6-2.8L5.5 14l5.3-5.6 2.7 2.8 4.9-2.8L13 14z"/></svg></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden><ul><li><a href="/">Treatments</a></li><li><a href="/discover/">Search</a></li><li><a href="/learn/">Learn</a></li><li><a href="/top-picks/">Top Picks</a></li><li><a href="/organize/">Profile</a></li><li><a href="/about/contact/">Help &amp; Contact</a></li></ul></div>
+<main id="main">
+
+<section class="container">
+  <nav aria-label="Breadcrumb"><a href="/read/">← Reading tools</a></nav>
+  <h1>OCR — Read printed text</h1>
+  <p style="color:var(--text-muted);font-size:1.05rem;max-width:65ch">Take a photo of printed text and have it read aloud. Everything runs in your browser — no image leaves your device.</p>
+
+  <div class="alert alert-warning">
+    <strong>Important:</strong> OCR is approximate. Do not use it to identify medication, interpret prescriptions or make clinical decisions. Always verify printed text with a human reader.
+  </div>
+
+  <fieldset class="fieldset">
+    <legend class="legend">Upload or capture photo</legend>
+    <div id="drop-zone" style="border:2px dashed var(--border-strong);border-radius:var(--r-md);padding:var(--sp-6);text-align:center;background:var(--surface-2);cursor:pointer;transition:all 0.2s" role="button" tabindex="0" aria-label="Click to upload photo, or drag and drop an image here">
+      <p style="margin:0;font-size:1.1rem;font-weight:600;color:var(--navy-800)">📷 Drop a photo here or click to choose</p>
+      <p style="margin:var(--sp-2) 0 0;color:var(--text-muted);font-size:0.92rem">Take a photo with your camera or upload from your device</p>
+      <input id="ocr-file" type="file" accept="image/*" capture="environment" style="display:none">
+    </div>
+    <div class="form-group" style="margin-top:var(--sp-3)">
+      <label for="ocr-lang">Language</label>
+      <select id="ocr-lang">
+        <option value="eng">English</option>
+        <option value="spa">Spanish</option>
+        <option value="fra">French</option>
+        <option value="deu">German</option>
+        <option value="por">Portuguese</option>
+        <option value="ita">Italian</option>
+        <option value="nld">Dutch</option>
+        <option value="rus">Russian</option>
+        <option value="chi_sim">Chinese (simplified)</option>
+        <option value="jpn">Japanese</option>
+        <option value="kor">Korean</option>
+        <option value="ara">Arabic</option>
+        <option value="hin">Hindi</option>
+        <option value="urd">Urdu</option>
+      </select>
+    </div>
+    <div style="display:flex;gap:var(--sp-3);flex-wrap:wrap;margin-top:var(--sp-3)">
+      <button class="btn btn-primary" id="ocr-run" type="button" disabled>📖 Read text</button>
+      <button class="btn btn-secondary" id="ocr-speak" type="button" disabled>🔊 Read aloud</button>
+      <button class="btn btn-ghost" id="ocr-clear" type="button">✕ Clear</button>
+    </div>
+  </fieldset>
+
+  <h2 class="mt-5">Photo preview</h2>
+  <div id="ocr-preview" style="background:var(--surface-2);border-radius:var(--r-md);padding:var(--sp-4);min-height:160px;display:flex;align-items:center;justify-content:center;color:var(--text-muted)">
+    Your photo will appear here.
+  </div>
+
+  <h2 class="mt-5">Recognised text</h2>
+  <div id="ocr-progress" style="display:none;margin-bottom:var(--sp-3)">
+    <div style="background:var(--surface-2);border-radius:var(--r-pill);overflow:hidden;height:8px">
+      <div id="ocr-progress-bar" style="background:var(--gold-500);height:100%;width:0%;transition:width 0.3s"></div>
+    </div>
+    <p id="ocr-progress-text" style="font-size:0.85rem;color:var(--text-muted);margin:var(--sp-1) 0 0">Starting…</p>
+  </div>
+  <div id="ocr-output" class="alert alert-info" style="min-height:80px" aria-live="polite">Recognised text will appear here.</div>
+
+  <div id="ocr-tesseract-error" class="alert alert-error" style="display:none;margin-top:var(--sp-3)"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"
+          onerror="document.getElementById('ocr-tesseract-error').style.display='block';document.getElementById('ocr-tesseract-error').innerHTML='<strong>Could not load OCR engine.</strong> The Tesseract.js library failed to load from the CDN. This may be due to a network restriction or Content Security Policy. Check your connection and try again, or use the Magnifier tool instead.';"></script>
+  <script>
+  (function(){
+    const file = document.getElementById("ocr-file");
+    const dropZone = document.getElementById("drop-zone");
+    const run = document.getElementById("ocr-run");
+    const speak = document.getElementById("ocr-speak");
+    const clear = document.getElementById("ocr-clear");
+    const preview = document.getElementById("ocr-preview");
+    const output = document.getElementById("ocr-output");
+    const langSel = document.getElementById("ocr-lang");
+    const progress = document.getElementById("ocr-progress");
+    const progressBar = document.getElementById("ocr-progress-bar");
+    const progressText = document.getElementById("ocr-progress-text");
+    let imgURL = null; let lastText = "";
+
+    function handleFile(f) {
+      if (!f || !f.type.startsWith("image/")) {
+        output.textContent = "Please select an image file (JPG, PNG, or WEBP).";
+        return;
+      }
+      if (imgURL) URL.revokeObjectURL(imgURL);
+      imgURL = URL.createObjectURL(f);
+      preview.innerHTML = '<img src="' + imgURL + '" alt="Uploaded photo" style="max-width:100%;border-radius:var(--r-sm)">';
+      run.disabled = false;
+      speak.disabled = true;
+      output.textContent = 'Press "Read text" to recognise text from this image.';
+    }
+
+    file.addEventListener("change", function(){
+      if (file.files[0]) handleFile(file.files[0]);
+    });
+    dropZone.addEventListener("click", function(){ file.click(); });
+    dropZone.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); file.click(); }
+    });
+    dropZone.addEventListener("dragover", function(e){
+      e.preventDefault();
+      dropZone.style.borderColor = "var(--gold-500)";
+      dropZone.style.background = "var(--gold-100)";
+    });
+    dropZone.addEventListener("dragleave", function(e){
+      e.preventDefault();
+      dropZone.style.borderColor = "var(--border-strong)";
+      dropZone.style.background = "var(--surface-2)";
+    });
+    dropZone.addEventListener("drop", function(e){
+      e.preventDefault();
+      dropZone.style.borderColor = "var(--border-strong)";
+      dropZone.style.background = "var(--surface-2)";
+      if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+    });
+
+    run.addEventListener("click", async function(){
+      if (!imgURL) return;
+      if (typeof Tesseract === "undefined") {
+        output.textContent = "OCR engine (Tesseract.js) failed to load. Check your network connection and refresh the page.";
+        return;
+      }
+      run.disabled = true; run.textContent = "📖 Reading…";
+      progress.style.display = "block";
+      progressBar.style.width = "0%";
+      progressText.textContent = "Starting OCR engine…";
+      output.textContent = "";
+      try {
+        const r = await Tesseract.recognize(imgURL, langSel.value || "eng", {
+          logger: function(m){
+            if (m.status === "recognizing text") {
+              const pct = Math.round(m.progress * 100);
+              progressBar.style.width = pct + "%";
+              progressText.textContent = "Recognising text… " + pct + "%";
+            } else if (m.status) {
+              progressText.textContent = m.status.charAt(0).toUpperCase() + m.status.slice(1) + "…";
+              if (m.progress) progressBar.style.width = Math.round(m.progress * 100) + "%";
+            }
+          }
+        });
+        lastText = (r.data.text || "").trim();
+        progressBar.style.width = "100%";
+        progressText.textContent = "Done";
+        setTimeout(function(){ progress.style.display = "none"; }, 1500);
+        output.textContent = lastText || "No text recognised. Try a clearer photo with better lighting and contrast.";
+        speak.disabled = !lastText;
+      } catch (e) {
+        progress.style.display = "none";
+        output.textContent = "Couldn't read this image. Try a clearer photo with better lighting, more contrast, and the text filling most of the frame.";
+      } finally {
+        run.disabled = false; run.textContent = "📖 Read text";
+      }
+    });
+    speak.addEventListener("click", function(){
+      if (!lastText) return;
+      const u = new SpeechSynthesisUtterance(lastText);
+      u.rate = 0.95; u.lang = langSel.value;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+      speak.textContent = "⏸ Pause";
+      u.onend = function(){ speak.textContent = "🔊 Read aloud"; };
+    });
+    clear.addEventListener("click", function(){
+      file.value = ""; if (imgURL) URL.revokeObjectURL(imgURL); imgURL = null; lastText = "";
+      preview.innerHTML = "Your photo will appear here.";
+      output.textContent = "Recognised text will appear here.";
+      progress.style.display = "none";
+      run.disabled = true; speak.disabled = true;
+    });
+  })();
+  </script>
+</section>
+</main>
+<footer class="site-footer" role="contentinfo"><div class="container"><p><strong>RP Beyond Limits</strong><br>Practical information and support for life with RP.</p><nav aria-label="Footer"><a href="/about/contact/">Help &amp; Contact</a> · <a href="/about/accessibility/">Accessibility</a> · <a href="/about/privacy/">Privacy</a></nav><p>© 2026 RP Beyond Limits</p></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation"><ul><li><a href="/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Treatments</span></a></li><li><a href="/discover/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a></li><li><a href="/learn/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4h8v16H3zM13 4h8v16h-8z"/></svg><span>Learn</span></a></li><li><a href="/top-picks/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg><span>Top Picks</span></a></li><li><a href="/organize/"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><span>Profile</span></a></li></ul></nav>
+<script src="/assets/js/app.js" defer></script>
+</body>
+</html>
