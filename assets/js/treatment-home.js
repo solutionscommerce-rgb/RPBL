@@ -24,6 +24,14 @@
     const pending=live.treatments.filter(window.TreatmentRules.treatment).filter(t=>t.status==='Awaiting / Filed'&&/\bFDA\b/i.test(t.regulator));
     document.getElementById('awaiting-details').innerHTML=pending.map(window.TreatmentContent.card).join('')||'<p>No confirmed FDA decisions are currently pending in this directory.</p>';
     const updates=(catalog.latest_updates||[]).filter(u=>u.published!==false&&u.date&&u.headline).sort((a,b)=>b.date.localeCompare(a.date));
-    document.getElementById('latest-treatment-updates').innerHTML=updates.map(u=>'<article class="card"><time>'+esc(u.date)+'</time><h3>'+esc(u.headline)+'</h3><p>'+esc(u.significance||u.summary||'')+'</p>'+(valid(u.source_url)?'<a href="'+esc(valid(u.source_url))+'" target="_blank" rel="noopener noreferrer">Read source</a>':'')+'</article>').join('')||'<p>No published updates are available yet.</p>';
+    const published=updates.map(u=>'<article class="card"><time>'+esc(u.date)+'</time><h3>'+esc(u.headline)+'</h3><p>'+esc(u.significance||u.summary||'')+'</p>'+(valid(u.source_url)?'<a href="'+esc(valid(u.source_url))+'" target="_blank" rel="noopener noreferrer">Read source</a>':'')+'</article>').join('');
+    const target=document.getElementById('latest-treatment-updates');
+    target.innerHTML=published+'<div id="official-registry-updates"><p>Checking official trial records…</p></div>';
+    fetch('/api/treatment_updates').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+      const items=Array.isArray(data.items)?data.items:[];
+      document.getElementById('official-registry-updates').innerHTML='<h3>Recent changes to official trial records</h3><p>These dates show when a trial record changed. They do not mean a treatment was approved or that new results were published.</p>'+(
+        items.map(item=>'<article class="card"><time>'+esc(item.date)+'</time><h4>'+esc(item.title)+'</h4><p>Registry status: '+esc(item.status)+'.</p><a href="'+esc(valid(item.sourceUrl))+'" target="_blank" rel="noopener noreferrer">View official trial record</a></article>').join('')||'<p>No recent RP trial-record changes are available.</p>'
+      )+'<p><a href="https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products" target="_blank" rel="noopener noreferrer">FDA approved cell and gene therapies</a> · <a href="https://www.ema.europa.eu/en/medicines" target="_blank" rel="noopener noreferrer">European medicine decisions</a></p>';
+    }).catch(()=>{document.getElementById('official-registry-updates').innerHTML='<p>Official trial records are temporarily unavailable. <a href="https://clinicaltrials.gov/search?cond=Retinitis%20Pigmentosa" target="_blank" rel="noopener noreferrer">Search ClinicalTrials.gov directly</a>.</p>';});
   }).catch(()=>{['approved-details','awaiting-details','latest-treatment-updates'].forEach(id=>document.getElementById(id).textContent='Could not load this information. Please reconnect and reload.');});
 })();
