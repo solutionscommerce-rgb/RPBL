@@ -1,17 +1,16 @@
-name: Deploy RP Beyond Limits to Vercel
+name: CI Checks
 
 on:
   push:
     branches:
       - main
-  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
 
 jobs:
-  test-and-deploy:
+  test:
     runs-on: ubuntu-latest
-    env:
-      VERCEL_ORG_ID: team_M83VEuD4ACNiEkEV3f1jxweb
-      VERCEL_PROJECT_ID: prj_WgHjNsPBQiuC7vEnDeDI0IJfT1rI
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,13 +21,4 @@ jobs:
           node-version: "24"
 
       - name: Run automated site checks
-        run: npm test
-
-      - name: Install Vercel CLI
-        run: npm install --global vercel@latest
-
-      - name: Deploy production build to Vercel
-        run: |
-          TOKEN=$(printf '%s' "${{ secrets.VERCEL_TOKEN }}" | tr -d '[:space:]')
-          vercel project ls --scope abmc2 --token="$TOKEN"
-          vercel deploy --prod --yes --scope abmc2 --token="$TOKEN"
+        run: npm test && node scripts/test-mobile-review.js
